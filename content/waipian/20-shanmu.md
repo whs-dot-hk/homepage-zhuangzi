@@ -329,7 +329,7 @@ audio = "/media/zhuangzi/ch20/s042.mp3"
 [[extra.sentences]]
 id = 43
 zh = "蹇裳躩步，執彈而留之；覩一蟬，方得美蔭而忘其身；螳蜋執翳而搏之，見得而忘其形；異鵲從而利之，見利而忘其真。莊周怵然，曰：「噫！"
-jyutping = "hin1 soeng4 fok3 bou6, zap1 daan6 ji4 lau4 zi1; dou2 jat1 sim4, fong1 dak1 mei5 jam3 ji4 mong4 kei4 san1; tong4 long4 zap1 ai3 ji4 bok3 zi1, gin3 dak1 ji4 mong4 kei4 jing4; ji6 zoek3 cung4 ji4 lei6 zi1, gin3 lei6 ji4 mong4 kei4 zan1. zong1 zau1 zeot1 jin4, jyut6: ji1!"
+jyutping = "hin1 soeng4 fok3 bou6, zap1 daan6 ji4 lau4 zi1; dou2 jat1 sim4, fong1 dak1 mei5 jam3 ji4 mong4 kei4 san1; tong4 long4 zap1 ai3 ji4 bok3 zi1, gin3 dak1 ji4 mong4 kei4 jing4; ji6 zoek3 cung4 ji4 lei6 zi1, gin3 lei6 ji4 mong4 kei4 zan1. zong1 zau1 seot1 jin4, jyut6: ji1!"
 yue = "於是莊周拉高衫尾躡手躡腳咁行前，攞起彈弓準備伺機射隻大鵲。佢一路埋伏一路望，見到一隻蟬，啱啱搵到片涼爽樹蔭乘涼就忘記咗自身安全；後面有隻螳螂匿喺樹葉蔭蔽處準備撲上去捉隻蟬，只顧住眼前嘅獵物就忘記咗自己身處險境；而嗰隻怪喜鵲又從後面飛落嚟想食隻螳螂，見到利益就忘記咗自己真性命！莊周見到呢幕即刻嚇一跳，醒悟大叫：「哎呀！"
 audio = "/media/zhuangzi/ch20/s043.mp3"
 

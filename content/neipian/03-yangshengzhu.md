@@ -42,14 +42,14 @@ audio = "/media/zhuangzi/ch03/s001.mp3"
 [[extra.sentences]]
 id = 2
 zh = "為善無近名，為惡無近刑，緣督以為經，可以保身，可以全生，可以養親，可以盡年。"
-jyutping = "wai4 sin6 mou4 gan6 ming4, wai4 ok3 mou4 gan6 jing4, jyun4 duk1 ji5 wai4 ging1, ho2 ji5 bou2 san1, ho2 ji5 cyun4 sang1, ho2 ji5 joeng6 can1, ho2 ji5 zeon6 nin4."
+jyutping = "wai4 sin6 mou4 gan6 ming4, wai4 ok3 mou4 gan6 jing4, jyun4 duk1 ji5 wai4 ging1, ho2 ji5 bou2 san1, ho2 ji5 cyun4 sang1, ho2 ji5 joeng5 can1, ho2 ji5 zeon6 nin4."
 yue = "做善事唔好貪圖名聲，做壞事亦唔好觸犯刑罰，要順應住自然中正嘅脈絡（「督」指人身背後正中嘅督脈，比喻不偏不倚嘅中道）嚟作為處世常法。咁樣做，就可以保全身體，完整保存生命本真，可以奉養雙親，亦都可以享盡天年。"
 audio = "/media/zhuangzi/ch03/s002.mp3"
 
 [[extra.sentences]]
 id = 3
 zh = "庖丁為文惠君解牛，手之所觸，肩之所倚，足之所履，膝之所踦，砉然嚮然，奏刀騞然，莫不中音，合於桑林之舞，乃中經首之會。文惠君曰：「譆！"
-jyutping = "paau4 ding1 wai6 man4 wai6 gwan1 gaai2 ngau4, sau2 zi1 so2 cuk1, gin1 zi1 so2 ji2, zuk1 zi1 so2 lei5, sat1 zi1 so2 ji2, waak6 jin4 hoeng2 jin4, zau3 dou1 waak6 jin4, mok6 bat1 zung3 jam1, hap6 jyu1 song1 lam4 zi1 mou5, naai5 zung3 ging1 sau2 zi1 wui6. man4 wai6 gwan1 jyut6: hei1!"
+jyutping = "paau4 ding1 wai6 man4 wai6 gwan1 gaai2 ngau4, sau2 zi1 so2 zuk1, gin1 zi1 so2 ji2, zuk1 zi1 so2 lei5, sat1 zi1 so2 ji2, waak6 jin4 hoeng2 jin4, zau3 dou1 waak6 jin4, mok6 bat1 zung3 jam1, hap6 jyu1 song1 lam4 zi1 mou5, naai5 zung3 ging1 sau2 zi1 wui6. man4 wai6 gwan1 jyut6: hei1!"
 yue = "廚師丁（庖丁）幫文惠君（梁惠王）劏牛，佢隻手掂到嘅地方、膊頭挨住嘅位置、雙腳踩實嘅支點、膝頭頂住嘅部位，皮骨分離發出「砉」嘅響聲，進刀嗰陣發出「騞」嘅劃破聲，冇一下唔符合音樂節拍，簡直拍得住《桑林》舞曲嘅旋律，又啱晒《經首》樂章嘅節奏。文惠君讚嘆話：「嘩！"
 audio = "/media/zhuangzi/ch03/s003.mp3"
 
@@ -84,7 +84,7 @@ audio = "/media/zhuangzi/ch03/s007.mp3"
 [[extra.sentences]]
 id = 8
 zh = "雖然，每至於族，吾見其難為，怵然為戒，視為止，行為遲，動刀甚微，謋然已解，如土委地，提刀而立，為之四顧，為之躊躇滿志，善刀而藏之。」"
-jyutping = "seoi1 jin4, mui5 zi3 jyu1 zuk6, ng4 gin3 kei4 naan4 wai4, zeot1 jin4 wai6 gaai3, si6 wai6 zi2, hang4 wai6 ci4, dung6 dou1 sam6 mei4, waak6 jin4 ji5 gaai2, jyu4 tou2 wai2 dei6, tai4 dou1 ji4 laap6, wai6 zi1 sei3 gu3, wai6 zi1 cau4 cyu4 mun5 zi3, sin6 dou1 ji4 cong4 zi1."
+jyutping = "seoi1 jin4, mui5 zi3 jyu1 zuk6, ng4 gin3 kei4 naan4 wai4, seot1 jin4 wai4 gaai3, si6 wai4 zi2, hang4 wai4 ci4, dung6 dou1 sam6 mei4, waak6 jin4 ji5 gaai2, jyu4 tou2 wai2 dei6, tai4 dou1 ji4 laap6, wai6 zi1 sei3 gu3, wai6 zi1 cau4 cyu4 mun5 zi3, sin6 dou1 ji4 cong4 zi1."
 yue = "雖然係咁，每次遇到筋骨交錯聚集嘅複雜部位（「族」），我睇到佢難處理，都會特別警惕戒慎，目光專注凝定唔敢周圍望，動作放慢落嚟，落刀極之輕微細緻，跟住『謋』一聲成塊肉同骨就已經拆解開，好似泥土散落喺地上咁自然。嗰陣我企起身拎住把刀，望吓四圍，內心感到舒泰自得、心滿意足（「躊躇滿志」），然後將把刀抹乾淨收埋好。」"
 audio = "/media/zhuangzi/ch03/s008.mp3"
 

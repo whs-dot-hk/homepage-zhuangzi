@@ -126,7 +126,7 @@ audio = "/media/zhuangzi/ch19/s013.mp3"
 [[extra.sentences]]
 id = 14
 zh = "仲尼適楚，出於林中，見痀僂者承蜩，猶掇之也。仲尼曰：「子巧乎！有道邪？」曰：「我有道也。"
-jyutping = "zung6 nei4 sik1 co2, ceot1 jyu1 lam4 zung1, gin3 keoi1 leoi5 ze2 sing4 tiu4, jau4 zyut3 zi1 jaa5. zung6 nei4 jyut6: zi2 haau2 fu4! jau5 dou6 je4? jyut6: ngo5 jau5 dou6 jaa5."
+jyutping = "zung6 nei4 sik1 co2, ceot1 jyu1 lam4 zung1, gin3 geoi2 leoi5 ze2 sing4 tiu4, jau4 zyut3 zi1 jaa5. zung6 nei4 jyut6: zi2 haau2 fu4! jau5 dou6 je4? jyut6: ngo5 jau5 dou6 jaa5."
 yue = "孔子去楚國，經過樹林嗰陣，見到一位駝背老人家喺度用竹竿黏蟬，就好似喺地下用手執嘢咁輕鬆。孔子問佢話：「先生你咁巧手呀！係咪有啲咩特別門道㗎？」老人家答話：「我係有門道嘅。"
 audio = "/media/zhuangzi/ch19/s014.mp3"
 
@@ -147,7 +147,7 @@ audio = "/media/zhuangzi/ch19/s016.mp3"
 [[extra.sentences]]
 id = 17
 zh = "孔子顧謂弟子曰：「用志不分，乃凝於神，其痀僂丈人之謂乎！」"
-jyutping = "hung2 zi2 gu3 wai6 dai6 zi2 jyut6: jung6 zi3 bat1 fan1, naai5 jing4 jyu1 san4, kei4 keoi1 leoi5 zoeng6 jan4 zi1 wai6 fu4!"
+jyutping = "hung2 zi2 gu3 wai6 dai6 zi2 jyut6: jung6 zi3 bat1 fan1, naai5 jing4 jyu1 san4, kei4 geoi2 leoi5 zoeng6 jan4 zi1 wai6 fu4!"
 yue = "孔子回頭對弟子講：「專心一意而唔分神，精神就會凝聚到出神入化嘅境地，講嘅大概就係呢位駝背老人家喇！」"
 audio = "/media/zhuangzi/ch19/s017.mp3"
 
@@ -343,21 +343,21 @@ audio = "/media/zhuangzi/ch19/s044.mp3"
 [[extra.sentences]]
 id = 45
 zh = "梓慶削木為鐻，鐻成，見者驚猶鬼神。魯侯見而問焉，曰：「子何術以為焉？」對曰：「臣，工人，何術之有？雖然，有一焉。"
-jyutping = "zi2 hing3 soek3 muk6 wai4 geoi6, geoi6 sing4, gin3 ze2 ging1 jau4 gwai2 san4. lou5 hau4 gin3 ji4 man6 jin4, jyut6: zi2 ho4 seot6 ji5 wai4 jin4? deoi3 jyut6: san4, gung1 jan4, ho4 seot6 zi1 jau5? seoi1 jin4, jau5 jat1 jin4."
+jyutping = "zi2 hing3 soek3 muk6 wai4 geoi3, geoi3 sing4, gin3 ze2 ging1 jau4 gwai2 san4. lou5 hau4 gin3 ji4 man6 jin4, jyut6: zi2 ho4 seot6 ji5 wai4 jin4? deoi3 jyut6: san4, gung1 jan4, ho4 seot6 zi1 jau5? seoi1 jin4, jau5 jat1 jin4."
 yue = "木匠梓慶削木頭整咗一個掛鐘磬嘅木架（鐻），整好之後，見到嘅人都驚歎好似鬼神造出嚟咁精妙。魯侯見到之後問佢：「你係用咩巧妙技術整出嚟㗎？」梓慶答：「臣下只係個普通工匠，邊有咩神奇技術呀？雖然係咁，不過都真係有一點心得。"
 audio = "/media/zhuangzi/ch19/s045.mp3"
 
 [[extra.sentences]]
 id = 46
 zh = "臣將為鐻，未嘗敢以耗氣也，必齊以靜心。齊三日，而不敢懷慶賞爵祿；齊五日，不敢懷非譽巧拙；齊七日，輒然忘吾有四枝形體也。"
-jyutping = "san4 zoeng1 wai4 geoi6, mei6 soeng4 gam2 ji5 hou3 hei3 jaa5, bit1 zaai1 ji5 zing6 sam1. zaai1 saam1 jat6, ji4 bat1 gam2 waai4 hing3 soeng2 zoek3 luk6; zaai1 ng5 jat6, bat1 gam2 waai4 fei1 jyu6 haau2 zyut3; zaai1 cat1 jat6, zip3 jin4 mong4 ng4 jau5 sei3 zi1 jing4 tai2 jaa5."
+jyutping = "san4 zoeng1 wai4 geoi3, mei6 soeng4 gam2 ji5 hou3 hei3 jaa5, bit1 zaai1 ji5 zing6 sam1. zaai1 saam1 jat6, ji4 bat1 gam2 waai4 hing3 soeng2 zoek3 luk6; zaai1 ng5 jat6, bat1 gam2 waai4 fei1 jyu6 haau2 zyut3; zaai1 cat1 jat6, zip3 jin4 mong4 ng4 jau5 sei3 zi1 jing4 tai2 jaa5."
 yue = "臣下每次準備整鐻嘅時候，都唔敢隨便消耗自己嘅元氣，一定要齋戒嚟令心神平靜。齋戒三日，心裡面唔敢再諗獎賞、官爵同俸祿；齋戒五日，唔敢再掛住別人嘅批評讚美或者手藝係咪巧妙笨拙；齋戒到第七日，就會忽然間連自己有四肢同身體都完全忘記埋。"
 audio = "/media/zhuangzi/ch19/s046.mp3"
 
 [[extra.sentences]]
 id = 47
 zh = "當是時也，無公朝，其巧專而外滑消，然後入山林，觀天性，形軀至矣，然後成見鐻，然後加手焉，不然則已，則以天合天。器之所以疑神者，其是與？」"
-jyutping = "dong1 si6 si4 jaa5, mou4 gung1 ciu4, kei4 haau2 zyun1 ji4 ngoi6 gwat1 siu1, jin4 hau6 jap6 saan1 lam4, gun1 tin1 sing3, jing4 keoi1 zi3 ji5, jin4 hau6 sing4 jin6 geoi6, jin4 hau6 gaa1 sau2 jin4, bat1 jin4 zak1 ji5, zak1 ji5 tin1 hap6 tin1. hei3 zi1 so2 ji5 ji4 san4 ze2, kei4 si6 jyu4?"
+jyutping = "dong1 si6 si4 jaa5, mou4 gung1 ciu4, kei4 haau2 zyun1 ji4 ngoi6 gwat1 siu1, jin4 hau6 jap6 saan1 lam4, gun1 tin1 sing3, jing4 keoi1 zi3 ji5, jin4 hau6 sing4 jin6 geoi3, jin4 hau6 gaa1 sau2 jin4, bat1 jin4 zak1 ji5, zak1 ji5 tin1 hap6 tin1. hei3 zi1 so2 ji5 ji4 san4 ze2, kei4 si6 jyu4?"
 yue = "喺呢個時候，心目中連朝廷同國君都唔復存在，我嘅技藝高度專一，外面一切干擾紛亂全部消除，然後先走入山林，觀察樹木天然嘅材質本性；等到遇到形體紋理最完美合適嘅木料，腦海入面即刻浮現出成個鐻嘅完整樣貌，然後先動手雕刻；如果搵唔到合適材料就寧願罷手。咁樣做，其實就係用自己純粹自然嘅天性，去契合木材天然嘅本性。件器物之所以令人覺得好似鬼神所造，大概就係呢個原因啩？」"
 audio = "/media/zhuangzi/ch19/s047.mp3"
 

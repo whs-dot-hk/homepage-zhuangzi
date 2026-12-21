@@ -175,7 +175,7 @@ audio = "/media/zhuangzi/ch27/s020.mp3"
 [[extra.sentences]]
 id = 21
 zh = "大白若辱，盛德若不足。」陽子居蹵然變容，曰：「敬聞命矣！」"
-jyutping = "daai6 baak6 joek6 juk6, sing6 dak1 joek6 bat1 zuk1. joeng4 zi2 geoi1 cuk1 jin4 bin3 jung4, jyut6: ging3 man4 ming6 ji5!"
+jyutping = "daai6 baak6 joek6 juk6, sing6 dak1 joek6 bat1 zuk1. joeng4 zi2 geoi1 zuk1 jin4 bin3 jung4, jyut6: ging3 man4 ming6 ji5!"
 yue = "最潔白光亮嘅嘢，望落反而好似帶有污垢（「大白若辱」）；修養德行最深厚嘅人，表現出嚟反而好似好謙卑唔夠咁（「盛德若不足」）。」陽子居聽完即刻神色驟變、肅然起敬（「蹵然變容」，「蹵」音促），講話：「我謹記老師嘅教誨喇！」"
 audio = "/media/zhuangzi/ch27/s021.mp3"
 

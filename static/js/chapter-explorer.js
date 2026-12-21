@@ -210,7 +210,7 @@
   {
     "n": 10,
     "zh": "胠篋",
-    "jp": "keoi1 haap6",
+    "jp": "keoi1 hip3",
     "subtitle": "拆穿制度面具：越講仁義，大盜越猖狂？",
     "div": "外篇",
     "stratum": "原始派",

@@ -140,7 +140,7 @@ audio = "/media/zhuangzi/ch05/s015.mp3"
 [[extra.sentences]]
 id = 16
 zh = "吾與夫子遊，十九年矣，而未嘗知吾介者也。今子與我遊於形骸之內，而子索我於形骸之外，不亦過乎？」子產蹵然，改容更貌，曰：「子無乃稱！」"
-jyutping = "ng4 jyu5 fu1 zi2 jau4, sap6 gau2 nin4 ji5, ji4 mei6 soeng4 zi1 ng4 gaai3 ze2 jaa5. gam1 zi2 jyu5 ngo5 jau4 jyu1 jing4 haai4 zi1 noi6, ji4 zi2 sok3 ngo5 jyu1 jing4 haai4 zi1 ngoi6, bat1 jik6 gwo3 fu4? zi2 caan2 cuk1 jin4, goi2 jung4 gang1 maau6, jyut6: zi2 mou4 naai5 cing1!"
+jyutping = "ng4 jyu5 fu1 zi2 jau4, sap6 gau2 nin4 ji5, ji4 mei6 soeng4 zi1 ng4 gaai3 ze2 jaa5. gam1 zi2 jyu5 ngo5 jau4 jyu1 jing4 haai4 zi1 noi6, ji4 zi2 sok3 ngo5 jyu1 jing4 haai4 zi1 ngoi6, bat1 jik6 gwo3 fu4? zi2 caan2 zuk1 jin4, goi2 jung4 gang1 maau6, jyut6: zi2 mou4 naai5 cing1!"
 yue = "我跟隨老師遊學十九年嚟，老師從來冇令我覺得自己係個斷腳嘅殘疾人。而家你明明同我一齊喺精神大道（「形骸之內」）入面交遊求學，你卻反過嚟喺外在嘅形體同官爵（「形骸之外」）度要求我避讓，唔係太過錯謬喇咩？」子產聽完即刻顯得局促不安，面色同神態都即刻改過嚟，連聲講：「你唔好再講落去喇！」"
 audio = "/media/zhuangzi/ch05/s016.mp3"
 

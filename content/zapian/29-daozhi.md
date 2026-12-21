@@ -434,7 +434,7 @@ audio = "/media/zhuangzi/ch29/s057.mp3"
 [[extra.sentences]]
 id = 58
 zh = "此其所以論長生安體樂意之道，不亦遠乎？慘怛之疾，恬愉之安，不監於體；怵惕之恐，欣懽之喜，不監於心；知為為而不知所以為，是以貴為天子，富有天下，而不免於患也。」"
-jyutping = "ci2 kei4 so2 ji5 leon6 coeng4 sang1 on1 tai2 lok6 ji3 zi1 dou6, bat1 jik6 jyun5 fu4? caam2 daat3 zi1 zat6, tim4 jyu4 zi1 on1, bat1 gaam1 jyu1 tai2; zeot1 tik1 zi1 hung2, jan1 fun1 zi1 hei2, bat1 gaam1 jyu1 sam1; zi1 wai4 wai4 ji4 bat1 zi1 so2 ji5 wai4, si6 ji5 gwai3 wai4 tin1 zi2, fu3 jau5 tin1 haa6, ji4 bat1 min5 jyu1 waan6 jaa5."
+jyutping = "ci2 kei4 so2 ji5 leon6 coeng4 sang1 on1 tai2 lok6 ji3 zi1 dou6, bat1 jik6 jyun5 fu4? caam2 daat3 zi1 zat6, tim4 jyu4 zi1 on1, bat1 gaam1 jyu1 tai2; seot1 tik1 zi1 hung2, jan1 fun1 zi1 hei2, bat1 gaam1 jyu1 sam1; zi1 wai4 wai4 ji4 bat1 zi1 so2 ji5 wai4, si6 ji5 gwai3 wai4 tin1 zi2, fu3 jau5 tin1 haa6, ji4 bat1 min5 jyu1 waan6 jaa5."
 yue = "佢哋咁樣去講咩叫長壽、安身、樂意之道，唔係差咗十萬八千里咩？身體究竟係痛苦病患定係恬靜安逸，佢哋唔識體察；內心究竟係驚恐不安定係歡欣喜悅，佢哋亦唔識反省；只係盲目知道去做、去搏命爭取，卻完全唔知道自己究竟係為乜而做。所以就算尊貴到做咗天子，富有到擁有成個天下，依然係逃唔過禍患！」"
 audio = "/media/zhuangzi/ch29/s058.mp3"
 

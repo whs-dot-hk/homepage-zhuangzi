@@ -49,7 +49,7 @@ audio = "/media/zhuangzi/ch13/s002.mp3"
 [[extra.sentences]]
 id = 3
 zh = "聖人之靜也，非曰「靜也善，故靜也」，萬物無足以鐃心者，故靜也。水靜，則明燭鬚眉，平中準，大匠取法焉。水靜猶明，而況精神？聖人之心，靜乎！天地之鑒也，萬物之鏡也！"
-jyutping = "sing3 jan4 zi1 zing6 jaa5, fei1 jyut6 zing6 jaa5 sin6, gu3 zing6 jaa5, maan6 mat6 mou4 zuk1 ji5 naau4 sam1 ze2, gu3 zing6 jaa5. seoi2 zing6, zak1 ming4 zuk1 sou1 mei4, ping4 zung3 zeon2, daai6 zoeng6 ceoi2 faat3 jin4. seoi2 zing6 jau4 ming4, ji4 fong3 zing1 san4? sing3 jan4 zi1 sam1, zing6 fu4! tin1 dei6 zi1 gaam3 jaa5, maan6 mat6 zi1 geng3 jaa5!"
+jyutping = "sing3 jan4 zi1 zing6 jaa5, fei1 jyut6 zing6 jaa5 sin6, gu3 zing6 jaa5, maan6 mat6 mou4 zuk1 ji5 naau4 sam1 ze2, gu3 zing6 jaa5. seoi2 zing6, zak1 ming4 zuk1 sou1 mei4, ping4 zung3 zeon2, daai6 zoeng6 ceoi2 faat3 jin4. seoi2 zing6 jau4 ming4, ji4 fong3 zing1 san4? sing3 jan4 zi1 sam1, zing6 fu4! tin1 dei6 zi1 gaam3 jaa5, maan6 mat6 zi1 ging3 jaa5!"
 yue = "聖人能夠保持安靜，並唔係因為心諗「安靜係好事，所以我先至靜」，而係外在萬物根本冇嘢足以擾亂（鐃，通「撓」）佢嘅內心，所以自然安靜。水流靜止嘅時候，就會清澈到連人嘅鬚眉都照得一清二楚，水面平直得完全合乎水平準繩，連高明嘅工匠都要攞佢做標準。水靜止尚且咁清明，更何況係人嘅精神境界呢？聖人嘅心靈實在係寧靜呀！佢正正就係照見天地嘅大明鏡、反映萬物實相嘅鏡子！"
 audio = "/media/zhuangzi/ch13/s003.mp3"
 

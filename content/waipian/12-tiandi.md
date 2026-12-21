@@ -245,7 +245,7 @@ audio = "/media/zhuangzi/ch12/s030.mp3"
 [[extra.sentences]]
 id = 31
 zh = "老聃曰：「是胥易技係，勞形怵心者也。執留之狗成思，猨狙之便自山林來。"
-jyutping = "lou5 daam1 jyut6: si6 seoi1 jik6 gei6 hai6, lou4 jing4 zeot1 sam1 ze2 jaa5. zap1 lau4 zi1 gau2 sing4 si1, jyun4 zeoi1 zi1 bin6 zi6 saan1 lam4 loi4."
+jyutping = "lou5 daam1 jyut6: si6 seoi1 jik6 gei6 hai6, lou4 jing4 seot1 sam1 ze2 jaa5. zap1 lau4 zi1 gau2 sing4 si1, jyun4 zeoi1 zi1 bin6 zi6 saan1 lam4 loi4."
 yue = "老聃話：「呢啲只不過係好似小吏忙於簿書、工匠被技藝捆綁，勞累形體、驚擾心神嘅人罷了！善於捉野貓狐狸嘅獵狗，正因為有技能先被關住而憂愁；靈活敏捷嘅猿猴，正因為聰明身手好先會由山林被捉出嚟囚禁。」"
 audio = "/media/zhuangzi/ch12/s031.mp3"
 

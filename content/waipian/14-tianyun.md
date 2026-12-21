@@ -182,14 +182,14 @@ audio = "/media/zhuangzi/ch14/s021.mp3"
 [[extra.sentences]]
 id = 22
 zh = "師金曰：「夫芻狗之未陳也，盛以篋衍，巾以文繡，尸祝齋戒以將之。及其已陳也，行者踐其首脊，蘇者取而爨之而已。"
-jyutping = "si1 gam1 jyut6: fu4 co1 gau2 zi1 mei6 can4 jaa5, sing4 ji5 haap6 jin2, gan1 ji5 man4 sau3, si1 zuk1 zaai1 gaai3 ji5 zoeng1 zi1. kap6 kei4 ji5 can4 jaa5, hang4 ze2 cin5 kei4 sau2 zek3, sou1 ze2 ceoi2 ji4 cyun3 zi1 ji4 ji5."
+jyutping = "si1 gam1 jyut6: fu4 co1 gau2 zi1 mei6 can4 jaa5, sing4 ji5 hip3 jin2, gan1 ji5 man4 sau3, si1 zuk1 zaai1 gaai3 ji5 zoeng1 zi1. kap6 kei4 ji5 can4 jaa5, hang4 ze2 cin5 kei4 sau2 zek3, sou1 ze2 ceoi2 ji4 cyun3 zi1 ji4 ji5."
 yue = "師金答：「祭祀用嘅草紮狗（芻狗），喺未擺出嚟祭神之前，會用竹箱裝好，用繡花巾蓋住，負責祭祀嘅尸祝仲要齋戒沐浴先至恭敬捧出嚟。但等到祭禮完咗、陳設過之後，過路嘅人會踐踏佢嘅頭同脊背，執柴草嘅人（蘇者）會執佢返去燒柴煮飯就算。"
 audio = "/media/zhuangzi/ch14/s022.mp3"
 
 [[extra.sentences]]
 id = 23
 zh = "將復取而盛以篋衍，巾以文繡，遊居寢臥其下，彼不得夢，必且數眯焉。"
-jyutping = "zoeng1 fuk6 ceoi2 ji4 sing4 ji5 haap6 jin2, gan1 ji5 man4 sau3, jau4 geoi1 cam2 ngo6 kei4 haa6, bei2 bat1 dak1 mung6, bit1 ce2 sok3 mai5 jin4."
+jyutping = "zoeng1 fuk6 ceoi2 ji4 sing4 ji5 hip3 jin2, gan1 ji5 man4 sau3, jau4 geoi1 cam2 ngo6 kei4 haa6, bei2 bat1 dak1 mung6, bit1 ce2 sok3 mai5 jin4."
 yue = "如果有人仲執返隻已經用過嘅草狗，再裝入竹箱、蓋上繡花巾，日日喺佢下面起居睡眠，咁佢唔發噩夢（得夢），就一定會成日畀鬼壓床、夢魘驚醒（數眯）。"
 audio = "/media/zhuangzi/ch14/s023.mp3"
 
@@ -399,7 +399,7 @@ audio = "/media/zhuangzi/ch14/s052.mp3"
 [[extra.sentences]]
 id = 53
 zh = "其知憯於𧓽蠆之尾、鮮規之獸，莫得安其性命之情者，而猶自以為聖人，不可恥乎？其無恥也！」子貢蹵蹵然，立不安。"
-jyutping = "kei4 zi3 caam2 jyu1 hit3 caai3 zi1 mei5, sin1 kwai1 zi1 sau3, mok6 dak1 on1 kei4 sing3 ming6 zi1 cing4 ze2, ji4 jau4 zi6 ji5 wai4 sing3 jan4, bat1 ho2 ci2 fu4? kei4 mou4 ci2 jaa5! zi2 gung3 cuk1 cuk1 jin4, laap6 bat1 on1."
+jyutping = "kei4 zi3 caam2 jyu1 hit3 caai3 zi1 mei5, sin1 kwai1 zi1 sau3, mok6 dak1 on1 kei4 sing3 ming6 zi1 cing4 ze2, ji4 jau4 zi6 ji5 wai4 sing3 jan4, bat1 ho2 ci2 fu4? kei4 mou4 ci2 jaa5! zi2 gung3 zuk1 zuk1 jin4, laap6 bat1 on1."
 yue = "佢哋嘅智巧比毒蠍毒蜂（𧓽蠆）嘅尾針同埋兇猛細小嘅毒獸（鮮規之獸）仲要毒辣慘痛，搞到天下萬物冇一樣能夠安頓自己自然性命嘅實情，但竟然仲自以為係聖人，唔覺得羞恥咩？簡直係不知廉恥！」子貢聽到成個人局促不安（蹵蹵然），企都企唔穩。"
 audio = "/media/zhuangzi/ch14/s053.mp3"
 

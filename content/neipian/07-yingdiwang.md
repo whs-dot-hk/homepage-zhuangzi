@@ -91,14 +91,14 @@ audio = "/media/zhuangzi/ch07/s008.mp3"
 [[extra.sentences]]
 id = 9
 zh = "陽子居見老聃，曰：「有人於此，嚮疾彊梁，物徹疏明，學道不勌。如是者，可比明王乎？」老聃曰：「是於聖人也，胥易技係，勞形怵心者也。"
-jyutping = "joeng4 zi2 geoi1 gin3 lou5 daam1, jyut6: jau5 jan4 jyu1 ci2, hoeng3 zat6 koeng4 loeng4, mat6 cit3 so1 ming4, hok6 dou6 bat1 gyun6. jyu4 si6 ze2, ho2 bei2 ming4 wong4 fu4? lou5 daam1 jyut6: si6 jyu1 sing3 jan4 jaa5, seoi1 jik6 gei6 hai6, lou4 jing4 zeot1 sam1 ze2 jaa5."
+jyutping = "joeng4 zi2 geoi1 gin3 lou5 daam1, jyut6: jau5 jan4 jyu1 ci2, hoeng3 zat6 koeng4 loeng4, mat6 cit3 so1 ming4, hok6 dou6 bat1 gyun6. jyu4 si6 ze2, ho2 bei2 ming4 wong4 fu4? lou5 daam1 jyut6: si6 jyu1 sing3 jan4 jaa5, seoi1 jik6 gei6 hai6, lou4 jing4 seot1 sam1 ze2 jaa5."
 yue = "陽子居（楊朱）去見老聃（老子），問佢：「假如呢度有個人，反應敏捷果斷（嚮疾彊梁）、睇事物通透精明（物徹疏明），而且學習道理從唔疲倦。似呢種人，可唔可以比得上賢明嘅帝王呢？」老聃話：「呢種人同真正嘅聖人比起來，只不過好似忙於文書政務嘅小吏、受技藝規條束縛嘅工匠，純粹係一個令身體勞累、心神憂懼不安（勞形怵心）嘅人咋！"
 audio = "/media/zhuangzi/ch07/s009.mp3"
 
 [[extra.sentences]]
 id = 10
 zh = "且也虎豹之文來田，猨狙之便執，犛之狗來藉。如是者，可比明王乎？」陽子居蹵然曰：「敢問明王之治？」"
-jyutping = "ce2 jaa5 fu2 paau3 zi1 man4 loi4 tin4, jyun4 zeoi1 zi1 bin6 zap1, mou4 zi1 gau2 loi4 zik6. jyu4 si6 ze2, ho2 bei2 ming4 wong4 fu4? joeng4 zi2 geoi1 cuk1 jin4 jyut6: gam2 man6 ming4 wong4 zi1 zi6?"
+jyutping = "ce2 jaa5 fu2 paau3 zi1 man4 loi4 tin4, jyun4 zeoi1 zi1 bin6 zap1, mou4 zi1 gau2 loi4 zik6. jyu4 si6 ze2, ho2 bei2 ming4 wong4 fu4? joeng4 zi2 geoi1 zuk1 jin4 jyut6: gam2 man6 ming4 wong4 zi1 zi6?"
 yue = "「而且你睇下，老虎同豹就係因為身上靚麗嘅花紋先會招嚟獵人追捕（來田），馬騮就係因為身手敏捷而被捉住，善捕獵嘅狗亦因為本領過人先至惹嚟被人用繩索套頸（藉）。似呢種靠才能招禍嘅人，點可以比得上明王呢？」陽子居聽完即刻神色不安、肅然變容（蹵然）問道：「敢問真正明王係點樣治理天下㗎？」"
 audio = "/media/zhuangzi/ch07/s010.mp3"
 
@@ -189,7 +189,7 @@ audio = "/media/zhuangzi/ch07/s022.mp3"
 [[extra.sentences]]
 id = 23
 zh = "體盡無窮，而遊無朕，盡其所受乎天，而無見得，亦虛而已。至人之用心若鏡，不將不迎，應而不藏，故能勝物而不傷。"
-jyutping = "tai2 zeon6 mou4 kung4, ji4 jau4 mou4 zam6, zeon6 kei4 so2 sau6 fu4 tin1, ji4 mou4 gin3 dak1, jik6 heoi1 ji4 ji5. zi3 jan4 zi1 jung6 sam1 joek6 geng3, bat1 zoeng1 bat1 jing4, jing3 ji4 bat1 cong4, gu3 nang4 sing3 mat6 ji4 bat1 soeng1."
+jyutping = "tai2 zeon6 mou4 kung4, ji4 jau4 mou4 zam6, zeon6 kei4 so2 sau6 fu4 tin1, ji4 mou4 gin3 dak1, jik6 heoi1 ji4 ji5. zi3 jan4 zi1 jung6 sam1 joek6 ging3, bat1 zoeng1 bat1 jing4, jing3 ji4 bat1 cong4, gu3 nang4 sing3 mat6 ji4 bat1 soeng1."
 yue = "要親身體悟無窮無盡嘅大道，悠遊於毫無痕跡可尋嘅境界（遊無朕），盡情發揮上天賦予自己嘅本性而唔覺得自己有咩功勞收穫（無見得），講到底就係一個「虛」字罷了。至高境界嘅聖人運用心智就好似一面鏡一樣：事物走咗唔去追戀，未嚟到唔去刻意迎接（不將不迎），如實映照回應外物而唔喺心底留存執著（應而不藏），所以能夠應對駕馭萬物而唔會令自己心神受傷。"
 audio = "/media/zhuangzi/ch07/s023.mp3"
 

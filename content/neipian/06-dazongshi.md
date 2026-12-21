@@ -259,7 +259,7 @@ audio = "/media/zhuangzi/ch06/s032.mp3"
 [[extra.sentences]]
 id = 33
 zh = "曲僂發背，上有五管，頤隱於齊，肩高於頂，句贅指天，陰陽之氣有沴。其心閒而無事，跰𨇤而鑑于井，曰：「嗟乎！夫造物者又將以予為此拘拘也！」"
-jyutping = "kuk1 leoi5 faat3 bui3, soeng6 jau5 ng5 gun2, ji4 jan2 jyu1 ci4, gin1 gou1 jyu1 ding2, gau1 zeoi6 zi2 tin1, jam1 joeng4 zi1 hei3 jau5 leoi6. kei4 sam1 haan4 ji4 mou4 si6, pin4 sin1 ji4 gaam3 jyu1 zing2, jyut6: ze1 fu4! fu4 zou6 mat6 ze2 jau6 zoeng1 ji5 jyu4 wai4 ci2 keoi1 keoi1 jaa5!"
+jyutping = "kuk1 leoi5 faat3 bui3, soeng6 jau5 ng5 gun2, ji4 jan2 jyu1 ci4, gin1 gou1 jyu1 ding2, ngau1 zeoi6 zi2 tin1, jam1 joeng4 zi1 hei3 jau5 leoi6. kei4 sam1 haan4 ji4 mou4 si6, pin4 sin1 ji4 gaam3 jyu1 zing2, jyut6: ze1 fu4! fu4 zou6 mat6 ze2 jau6 zoeng1 ji5 jyu4 wai4 ci2 keoi1 keoi1 jaa5!"
 yue = "（原來子輿生到）背脊嚴重彎曲駝起，五臟腧穴向上突現，下巴幾乎埋咗入去肚臍（「齊」同臍）度，膊頭高過個頭頂，頭頸彎到連後腦髮髻都指住個天，體內陰陽之氣嚴重失調紊亂。但係佢內心依然安閒坦然、當冇事發生過一樣，拐下拐下咁行去井邊照水睇自己個樣，讚嘆話：「嘩！造物主竟然又將我整成咁樣攣縮畸形嘅模樣呀！」"
 audio = "/media/zhuangzi/ch06/s033.mp3"
 
@@ -483,7 +483,7 @@ audio = "/media/zhuangzi/ch06/s064.mp3"
 [[extra.sentences]]
 id = 65
 zh = "曰：「回忘禮樂矣。」曰：「可矣，猶未也。」它日復見，曰：「回益矣。」曰：「何謂也？」曰：「回坐忘矣。」仲尼蹵然曰：「何謂坐忘？」"
-jyutping = "jyut6: wui4 mong4 lai5 ngok6 ji5. jyut6: ho2 ji5, jau4 mei6 jaa5. taa1 jat6 fuk6 gin3, jyut6: wui4 jik1 ji5. jyut6: ho4 wai6 jaa5? jyut6: wui4 zo6 mong4 ji5. zung6 nei4 cuk1 jin4 jyut6: ho4 wai6 zo6 mong4?"
+jyutping = "jyut6: wui4 mong4 lai5 ngok6 ji5. jyut6: ho2 ji5, jau4 mei6 jaa5. taa1 jat6 fuk6 gin3, jyut6: wui4 jik1 ji5. jyut6: ho4 wai6 jaa5? jyut6: wui4 zo6 mong4 ji5. zung6 nei4 zuk1 jin4 jyut6: ho4 wai6 zo6 mong4?"
 yue = "顏回答：「我連外在嘅『禮樂』規範都忘記埋喇。」孔子話：「好得喇，但係仲未徹底到頂。」又過咗幾日顏回再嚟見孔子，話：「我顏回又有進步喇。」孔子問：「今次又點講呀？」顏回答：「我達到『坐忘』嘅境界喇。」孔子即刻神色驚異動容咁問：「咩叫做『坐忘』呀？」"
 audio = "/media/zhuangzi/ch06/s065.mp3"
 

@@ -567,7 +567,7 @@ audio = "/media/zhuangzi/ch24/s076.mp3"
 [[extra.sentences]]
 id = 77
 zh = "句踐也，以甲楯三千，棲於會稽。唯種也能知亡之所以存，唯種也不知其身之所以愁。故曰：鴟目有所適，鶴脛有所節，解之也悲。"
-jyutping = "gau1 cin5 jaa5, ji5 gaap3 seon5 saam1 cin1, cai1 jyu1 kui2 kai1. wai4 zung2 jaa5 nang4 zi1 mong4 zi1 so2 ji5 cyun4, wai4 zung2 jaa5 bat1 zi1 kei4 san1 zi1 so2 ji5 sau4. gu3 jyut6: ci1 muk6 jau5 so2 sik1, hok6 hing5 jau5 so2 zit3, gaai2 zi1 jaa5 bei1."
+jyutping = "ngau1 cin5 jaa5, ji5 gaap3 seon5 saam1 cin1, cai1 jyu1 kui2 kai1. wai4 zung2 jaa5 nang4 zi1 mong4 zi1 so2 ji5 cyun4, wai4 zung2 jaa5 bat1 zi1 kei4 san1 zi1 so2 ji5 sau4. gu3 jyut6: ci1 muk6 jau5 so2 sik1, hok6 hing5 jau5 so2 zit3, gaai2 zi1 jaa5 bei1."
 yue = "越王勾踐曾經帶住三千披甲持盾嘅士兵，退守困喺會稽山。只有大夫文種知道點樣喺亡國危機之中圖存復國，偏偏文種唔知道點樣保全自己免於憂患而被殺！所以話：貓頭鷹對眼有佢適合睇嘢嘅光線（夜視），白鶴雙腳有佢適合嘅長度（長脛），如果強行改變或剪短佢就會好悲慘。"
 audio = "/media/zhuangzi/ch24/s077.mp3"
 

@@ -8,7 +8,7 @@ template = "chapter.html"
 [extra]
 chapter_num = 10
 chapter_zh = "胠篋"
-title_jyutping = "keoi1 haap6"
+title_jyutping = "keoi1 hip3"
 division_slug = "waipian"
 division_zh = "外篇"
 stratum = "原始派"
@@ -35,14 +35,14 @@ a = "根據陳鼓應等現代學者研究，〈胠篋〉屬於莊學後學當中
 [[extra.sentences]]
 id = 1
 zh = "將為胠篋探囊發匱之盜而為守備，則必攝緘縢，固扃鐍，此世俗之所謂知也。"
-jyutping = "zoeng1 wai6 keoi1 haap6 taam3 nong4 faat3 gwai6 zi1 dou6 ji4 wai4 sau2 bei6, zak1 bit1 sip3 gaam1 tang4, gu3 gwing1 kyut3, ci2 sai3 zuk6 zi1 so2 wai6 zi3 jaa5."
+jyutping = "zoeng1 wai6 keoi1 hip3 taam3 nong4 faat3 gwai6 zi1 dou6 ji4 wai4 sau2 bei6, zak1 bit1 sip3 gaam1 tang4, gu3 gwing1 kyut3, ci2 sai3 zuk6 zi1 so2 wai6 zi3 jaa5."
 yue = "為咗防備嗰啲從側面撬開箱篋（胠篋）、伸手入袋摸嘢（探囊）、打開櫃桶（發匱）嘅賊仔而做好防禦準備，就一定會綁實繩索（攝緘縢）、鎖緊門閂同鎖扣（固扃鐍），呢啲就係世俗人所講嘅聰明。"
 audio = "/media/zhuangzi/ch10/s001.mp3"
 
 [[extra.sentences]]
 id = 2
 zh = "然而巨盜至，則負匱揭篋擔囊而趨，唯恐緘縢扃鐍之不固也。然則向之所謂知者，不乃為大盜積者也？"
-jyutping = "jin4 ji4 geoi6 dou6 zi3, zak1 fu6 gwai6 kit3 haap6 daam1 nong4 ji4 ceoi1, wai4 hung2 gaam1 tang4 gwing1 kyut3 zi1 bat1 gu3 jaa5. jin4 zak1 hoeng3 zi1 so2 wai6 zi3 ze2, bat1 naai5 wai6 daai6 dou6 zik1 ze2 jaa5?"
+jyutping = "jin4 ji4 geoi6 dou6 zi3, zak1 fu6 gwai6 kit3 hip3 daam1 nong4 ji4 ceoi1, wai4 hung2 gaam1 tang4 gwing1 kyut3 zi1 bat1 gu3 jaa5. jin4 zak1 hoeng3 zi1 so2 wai6 zi3 ze2, bat1 naai5 wai6 daai6 dou6 zik1 ze2 jaa5?"
 yue = "但係當真正嘅大盜一嚟到，就會孭起個櫃、扛起個箱、挑起個袋快步走人，甚至仲驚你條繩綁得唔夠實、個鎖扣鎖得唔夠穩陣添。既然係咁，以前人哋所講嘅嗰種聰明，豈唔係啱啱幫大盜預先儲起啲財寶咩？"
 audio = "/media/zhuangzi/ch10/s002.mp3"
 

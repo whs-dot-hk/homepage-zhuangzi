@@ -217,7 +217,7 @@ audio = "/media/zhuangzi/ch17/s026.mp3"
 [[extra.sentences]]
 id = 27
 zh = "騏驥驊騮，一日而馳千里，捕鼠不如狸狌，言殊技也。鴟鵂夜撮蚤，察豪末，晝出，瞋目而不見丘山，言殊性也。故曰：蓋師是而無非，師治而無亂乎！"
-jyutping = "kei4 kei3 waa4 lau4, jat1 jat6 ji4 ci4 cin1 lei5, bou6 syu2 bat1 jyu4 lei4 sang1, jin4 syu4 gei6 jaa5. ci1 jau1 je6 cyut3 zou2, caat3 hou4 mut6, zau3 ceot1, can1 muk6 ji4 bat1 gin3 jau1 saan1, jin4 syu4 sing3 jaa5. gu3 jyut6: hap6 si1 si6 ji4 mou4 fei1, si1 zi6 ji4 mou4 lyun6 fu4!"
+jyutping = "kei4 kei3 waa4 lau4, jat1 jat6 ji4 ci4 cin1 lei5, bou6 syu2 bat1 jyu4 lei4 sing1, jin4 syu4 gei6 jaa5. ci1 jau1 je6 cyut3 zou2, caat3 hou4 mut6, zau3 ceot1, can1 muk6 ji4 bat1 gin3 jau1 saan1, jin4 syu4 sing3 jaa5. gu3 jyut6: hap6 si1 si6 ji4 mou4 fei1, si1 zi6 ji4 mou4 lyun6 fu4!"
 yue = "「好似騏驥、驊騮呢啲千里名馬，一日可以奔馳千里，但講到捉老鼠就遠遠唔及野貓同黃鼠狼（狸狌），呢個係講緊技能各有專長；貓頭鷹（鴟鵂）喺夜晚可以睇清並捉到極細嘅跳蚤，明察秋毫，但日頭走出嚟就算擘大對眼連座大山都睇唔見，呢個係講緊本性各有局限。所以世人成日話：『點解唔只效法「正確」而徹底廢除「錯誤」，只追求「太平」而消滅「動亂」呢？』」"
 audio = "/media/zhuangzi/ch17/s027.mp3"
 
@@ -294,14 +294,14 @@ audio = "/media/zhuangzi/ch17/s037.mp3"
 [[extra.sentences]]
 id = 38
 zh = "夔憐蚿，蚿憐蛇，蛇憐風，風憐目，目憐心。夔謂蚿曰：「吾以一足趻踔而行，予無如矣。今子之使萬足，獨奈何？」蚿曰：「不然。子不見夫唾者乎？"
-jyutping = "kwai4 lin4 jin4, jin4 lin4 se4, se4 lin4 fung1, fung1 lin4 muk6, muk6 lin4 sam1. kwai4 wai6 jin4 jyut6: ng4 ji5 jat1 zuk1 cam2 coek3 ji4 hang4, jyu4 mou4 jyu4 ji5. gam1 zi2 zi1 si2 maan6 zuk1, duk6 noi6 ho4? jin4 jyut6: bat1 jin4. zi2 bat1 gin3 fu4 to3 ze2 fu4?"
+jyutping = "kwai4 lin4 jyun4, jyun4 lin4 se4, se4 lin4 fung1, fung1 lin4 muk6, muk6 lin4 sam1. kwai4 wai6 jyun4 jyut6: ng4 ji5 jat1 zuk1 cam2 coek3 ji4 hang4, jyu4 mou4 jyu4 ji5. gam1 zi2 zi1 si2 maan6 zuk1, duk6 noi6 ho4? jyun4 jyut6: bat1 jin4. zi2 bat1 gin3 fu4 to3 ze2 fu4?"
 yue = "傳說中一隻腳嘅神獸夔羨慕百足蟲蚿，蚿羨慕蛇，蛇羨慕風，風羨慕眼睛，眼睛羨慕心靈。夔對蚿講：「我靠一隻腳單腳跳住行，已經自覺簡單到無與倫比喇。而家你要同時控制咁多隻腳，究竟點樣先協調到㗎？」蚿答：「唔係你想咁嘅。你冇見過人吐口水咩？」"
 audio = "/media/zhuangzi/ch17/s038.mp3"
 
 [[extra.sentences]]
 id = 39
 zh = "噴則大者如珠，小者如霧，雜而下者，不可勝數也。今予動吾天機，而不知其所以然。」蚿謂蛇曰：「吾以眾足行，而不及子之無足，何也？」"
-jyutping = "pan3 zak1 daai6 ze2 jyu4 zyu1, siu2 ze2 jyu4 mou6, zaap6 ji4 haa6 ze2, bat1 ho2 sing1 sou2 jaa5. gam1 jyu4 dung6 ng4 tin1 gei1, ji4 bat1 zi1 kei4 so2 ji5 jin4. jin4 wai6 se4 jyut6: ng4 ji5 zung3 zuk1 hang4, ji4 bat1 kap6 zi2 zi1 mou4 zuk1, ho4 jaa5?"
+jyutping = "pan3 zak1 daai6 ze2 jyu4 zyu1, siu2 ze2 jyu4 mou6, zaap6 ji4 haa6 ze2, bat1 ho2 sing1 sou2 jaa5. gam1 jyu4 dung6 ng4 tin1 gei1, ji4 bat1 zi1 kei4 so2 ji5 jin4. jyun4 wai6 se4 jyut6: ng4 ji5 zung3 zuk1 hang4, ji4 bat1 kap6 zi2 zi1 mou4 zuk1, ho4 jaa5?"
 yue = "「一口噴出嚟，大滴嘅似珍珠，細粒嘅似水霧，大大小小夾雜住一齊跌落嚟，根本多到數唔清。我而家只係順應自己天生嘅自然機能（天機）去郁動，其實連我自己都唔知點解會咁自然㗎。」跟住蚿又問蛇：「我靠咁多隻腳行路，竟然仲跑唔贏你條一隻腳都冇嘅蛇，究竟係點解呢？」"
 audio = "/media/zhuangzi/ch17/s039.mp3"
 

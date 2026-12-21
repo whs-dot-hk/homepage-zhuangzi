@@ -259,7 +259,7 @@ audio = "/media/zhuangzi/ch21/s032.mp3"
 [[extra.sentences]]
 id = 33
 zh = "宋元君將畫圖，眾史皆至，受揖而立，舐筆和墨，在外者半。有一史後至者，儃儃然不趨，受揖不立，因之舍。公使人視之，則解衣槃礴，臝。君曰：「可矣，是真畫者也！」"
-jyutping = "sung3 jyun4 gwan1 zoeng1 waak6 tou4, zung3 si2 gaai1 zi3, sau6 jap1 ji4 laap6, saai5 bat1 wo4 mak6, zoi6 ngoi6 ze2 bun3. jau5 jat1 si2 hau6 zi3 ze2, sin4 sin4 jin4 bat1 ceoi1, sau6 jap1 bat1 laap6, jan1 zi1 se3. gung1 si2 jan4 si6 zi1, zak1 gaai2 ji1 pun4 bok6, lo2. gwan1 jyut6: ho2 ji5, si6 zan1 waak6 ze2 jaa5!"
+jyutping = "sung3 jyun4 gwan1 zoeng1 waak6 tou4, zung3 si2 gaai1 zi3, sau6 jap1 ji4 laap6, saai5 bat1 wo4 mak6, zoi6 ngoi6 ze2 bun3. jau5 jat1 si2 hau6 zi3 ze2, taan2 taan2 jin4 bat1 ceoi1, sau6 jap1 bat1 laap6, jan1 zi1 se3. gung1 si2 jan4 si6 zi1, zak1 gaai2 ji1 pun4 bok6, lo2. gwan1 jyut6: ho2 ji5, si6 zan1 waak6 ze2 jaa5!"
 yue = "宋元君打算叫人畫畫，眾多畫師都趕到，行禮拜見之後企埋一邊肅立，個個舔濕毛筆、調和墨汁，人數多到有一半企出門外。有一位遲到嘅畫師，神態悠閒散漫唔急步趨走，行禮拜見之後亦唔企喺度等，就咁返去館舍。宋元君派人去偷睇佢做緊咩，原來佢除低件衫、盤膝張腳坐喺度，仲赤裸上身。宋元君話：「得喇，呢個先至係真正嘅畫師呀！」"
 audio = "/media/zhuangzi/ch21/s033.mp3"
 
@@ -287,7 +287,7 @@ audio = "/media/zhuangzi/ch21/s036.mp3"
 [[extra.sentences]]
 id = 37
 zh = "諸夫夫蹵然曰：「先君王也。」文王曰：「然則卜之？」諸夫夫曰：「先君之命，王其無它，又何卜焉？」遂迎臧丈人而授之政。典法無更，偏令無出。"
-jyutping = "zyu1 fu1 fu1 cuk1 jin4 jyut6: sin1 gwan1 wong4 jaa5. man4 wong4 jyut6: jin4 zak1 buk1 zi1? zyu1 fu1 fu1 jyut6: sin1 gwan1 zi1 ming6, wong4 kei4 mou4 taa1, jau6 ho4 buk1 jin4? seoi6 jing4 zong1 zoeng6 jan4 ji4 sau6 zi1 zing3. din2 faat3 mou4 gang1, pin1 ling6 mou4 ceot1."
+jyutping = "zyu1 fu1 fu1 zuk1 jin4 jyut6: sin1 gwan1 wong4 jaa5. man4 wong4 jyut6: jin4 zak1 buk1 zi1? zyu1 fu1 fu1 jyut6: sin1 gwan1 zi1 ming6, wong4 kei4 mou4 taa1, jau6 ho4 buk1 jin4? seoi6 jing4 zong1 zoeng6 jan4 ji4 sau6 zi1 zing3. din2 faat3 mou4 gang1, pin1 ling6 mou4 ceot1."
 yue = "眾位大夫即刻肅然起敬咁話：「呢位正正係先君王（文王父親季歷）嘅顯靈呀！」周文王問：「咁要唔要占卜吓先呢？」眾位大夫答：「既然係先君王嘅命令，大王唔使再有其他猶豫啦，仲占卜嚟做咩呢？」於是迎請臧地老人家出山，將國政交託畀佢。但佢執政期間，原有嘅典章法度一條都冇改過，亦冇頒布任何偏頗特別嘅政令。"
 audio = "/media/zhuangzi/ch21/s037.mp3"
 
@@ -336,7 +336,7 @@ audio = "/media/zhuangzi/ch21/s043.mp3"
 [[extra.sentences]]
 id = 44
 zh = "御寇伏地，汗流至踵。伯昏無人曰：「夫至人者，上闚青天，下潛黃泉，揮斥八極，神氣不變。今汝怵然有恂目之志，爾於中也，殆矣夫！」"
-jyutping = "jyu6 kau3 fuk6 dei6, hon6 lau4 zi3 zung2. baak3 fan1 mou4 jan4 jyut6: fu4 zi3 jan4 ze2, soeng6 kwai1 cing1 tin1, haa6 cim4 wong4 cyun4, fai1 cik1 baat3 gik6, san4 hei3 bat1 bin3. gam1 jyu5 zeot1 jin4 jau5 seon1 muk6 zi1 zi3, ji5 jyu1 zung3 jaa5, toi5 ji5 fu4!"
+jyutping = "jyu6 kau3 fuk6 dei6, hon6 lau4 zi3 zung2. baak3 fan1 mou4 jan4 jyut6: fu4 zi3 jan4 ze2, soeng6 kwai1 cing1 tin1, haa6 cim4 wong4 cyun4, fai1 cik1 baat3 gik6, san4 hei3 bat1 bin3. gam1 jyu5 seot1 jin4 jau5 seon1 muk6 zi1 zi3, ji5 jyu1 zung3 jaa5, toi5 ji5 fu4!"
 yue = "列御寇嚇到趴喺地下，冷汗直頭流到落腳跟。伯昏無人話：「真正嘅至人，精神可以上望青天，下潛黃泉，縱放自如於天地八方極遠之處，而神氣完全唔會改變。而家你嚇到心神不安、眼花頭暈，你對於射中目標（或者保持內心安定），實在太危險、太差得遠喇！」"
 audio = "/media/zhuangzi/ch21/s044.mp3"
 

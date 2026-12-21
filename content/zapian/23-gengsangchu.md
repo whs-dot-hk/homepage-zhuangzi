@@ -105,7 +105,7 @@ audio = "/media/zhuangzi/ch23/s010.mp3"
 [[extra.sentences]]
 id = 11
 zh = "南榮趎蹵然正坐曰：「若趎之年者已長矣，將惡乎託業以及此言邪？」庚桑子曰：「全汝形，抱汝生，無使汝思慮營營。若此三年，則可以及此言也。」"
-jyutping = "naam4 wing4 zyu1 cuk1 jin4 zing3 zo6 jyut6: joek6 zyu1 zi1 nin4 ze2 ji5 zoeng2 ji5, zoeng1 wu1 fu4 tok3 jip6 ji5 kap6 ci2 jin4 je4? gang1 song1 zi2 jyut6: cyun4 jyu5 jing4, pou5 jyu5 sang1, mou4 si2 jyu5 si1 leoi6 jing4 jing4. joek6 ci2 saam1 nin4, zak1 ho2 ji5 kap6 ci2 jin4 jaa5."
+jyutping = "naam4 wing4 zyu1 zuk1 jin4 zing3 zo6 jyut6: joek6 zyu1 zi1 nin4 ze2 ji5 zoeng2 ji5, zoeng1 wu1 fu4 tok3 jip6 ji5 kap6 ci2 jin4 je4? gang1 song1 zi2 jyut6: cyun4 jyu5 jing4, pou5 jyu5 sang1, mou4 si2 jyu5 si1 leoi6 jing4 jing4. joek6 ci2 saam1 nin4, zak1 ho2 ji5 kap6 ci2 jin4 jaa5."
 yue = "南榮趎神色恭敬而緊張咁坐直身話：「好似我南榮趎年紀已經咁大，應該將心思寄託喺邊種修養功夫上，先至可以達到你講嘅呢種境界呢？」庚桑子話：「保全你嘅形體，守住你嘅生命本真，唔好俾你嘅心思意念成日胡思亂想、營營役役。照咁樣修養三年，就可以達到我講嘅境界喇。」"
 audio = "/media/zhuangzi/ch23/s011.mp3"
 

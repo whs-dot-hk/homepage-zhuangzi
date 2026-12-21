@@ -63,7 +63,7 @@ audio = "/media/zhuangzi/ch01/s004.mp3"
 [[extra.sentences]]
 id = 5
 zh = "覆杯水於坳堂之上，則芥為之舟，置杯焉則膠，水淺而舟大也。"
-jyutping = "fuk1 bui1 seoi2 jyu1 aau1 tong4 zi1 soeng6, zak1 gaai3 wai4 zi1 zau1, zi3 bui1 jin4 zak1 gaau1, seoi2 cin2 ji4 zau1 daai6 jaa5."
+jyutping = "fuk1 bui1 seoi2 jyu1 aau3 tong4 zi1 soeng6, zak1 gaai3 wai4 zi1 zau1, zi3 bui1 jin4 zak1 gaau1, seoi2 cin2 ji4 zau1 daai6 jaa5."
 yue = "如果倒一杯水喺廳堂地面凹咗落去嘅低窪處，一棵細草就可以當船仔浮喺上面；但如果擺隻水杯落去，隻杯就會黏實郁唔到，原因好簡單：水太淺而隻船太大。"
 audio = "/media/zhuangzi/ch01/s005.mp3"
 
@@ -259,7 +259,7 @@ audio = "/media/zhuangzi/ch01/s032.mp3"
 [[extra.sentences]]
 id = 33
 zh = "莊子曰：「子獨不見狸狌乎？卑身而伏，以候敖者，東西跳梁，不避高下，中於機辟，死於罔罟。"
-jyutping = "zong1 zi2 jyut6: zi2 duk6 bat1 gin3 lei4 sang1 fu4? bei1 san1 ji4 fuk6, ji5 hau6 ngou4 ze2, dung1 sai1 tiu3 loeng4, bat1 bei6 gou1 haa6, zung3 jyu1 gei1 pik1, sei2 jyu1 mong5 gu2."
+jyutping = "zong1 zi2 jyut6: zi2 duk6 bat1 gin3 lei4 sing1 fu4? bei1 san1 ji4 fuk6, ji5 hau6 ngou4 ze2, dung1 sai1 tiu3 loeng4, bat1 bei6 gou1 haa6, zung3 jyu1 gei1 pik1, sei2 jyu1 mong5 gu2."
 yue = "莊子回答話：「你唔通冇見過野貓同黃鼠狼（狸狌）點捕獵咩？佢哋壓低身軀伏喺度，專等四圍遊蕩嘅小動物經過，成日東跳西跳，唔理高定低去追逐獵物，結果好容易踩中獵人嘅機關陷阱（機辟），最後死喺羅網入面（罔罟）。"
 audio = "/media/zhuangzi/ch01/s033.mp3"
 

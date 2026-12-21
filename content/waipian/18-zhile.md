@@ -231,7 +231,7 @@ audio = "/media/zhuangzi/ch18/s028.mp3"
 [[extra.sentences]]
 id = 29
 zh = "列子行食於道，從見百歲髑髏，攓蓬而指之，曰：「唯予與汝，知而未嘗死，未嘗生也。汝果養乎？予果歡乎？"
-jyutping = "lit6 zi2 hang4 sik6 jyu1 dou6, cung4 gin3 baak3 seoi3 duk6 lau4, hin1 pung4 ji4 zi2 zi1, jyut6: wai4 jyu4 jyu5 jyu5, zi1 ji4 mei6 soeng4 sei2, mei6 soeng4 sang1 jaa5. jyu5 gwo2 joeng6 fu4? jyu4 gwo2 fun1 fu4?"
+jyutping = "lit6 zi2 hang4 sik6 jyu1 dou6, cung4 gin3 baak3 seoi3 duk6 lau4, hin1 pung4 ji4 zi2 zi1, jyut6: wai4 jyu4 jyu5 jyu5, zi1 ji4 mei6 soeng4 sei2, mei6 soeng4 sang1 jaa5. jyu5 gwo2 joeng5 fu4? jyu4 gwo2 fun1 fu4?"
 yue = "列子喺路上邊行邊食嘢，喺路邊見到一個百年老骷髏頭，於是撥開野草（攓蓬）指住佢話：「只有我同你先至明白，原來你同我從來都未曾真正死過，亦都從來未曾真正生過（氣聚氣散而已）。你做骷髏係咪真係覺得憂苦（養，通「恙」）？我做活人又係咪真係咁歡樂呢？"
 audio = "/media/zhuangzi/ch18/s029.mp3"
 

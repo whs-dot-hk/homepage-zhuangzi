@@ -126,7 +126,7 @@ audio = "/media/zhuangzi/ch26/s013.mp3"
 [[extra.sentences]]
 id = 14
 zh = "生不布施，死何含珠為？』」「接其鬢，擪其顪，儒以金椎控其頤，徐別其頰，無傷口中珠。」"
-jyutping = "sang1 bat1 bou3 si1, sei2 ho4 ham4 zyu1 wai4? zip3 kei4 ban3, jaap3 kei4 fui3, jyu4 ji5 gam1 ceoi4 hung3 kei4 ji4, ceoi4 bit6 kei4 gaap3, mou4 soeng1 hau2 zung1 zyu1."
+jyutping = "sang1 bat1 bou3 si1, sei2 ho4 ham4 zyu1 wai4? zip3 kei4 ban3, jip3 kei4 fui3, jyu4 ji5 gam1 ceoi4 hung3 kei4 ji4, ceoi4 bit6 kei4 gaap3, mou4 soeng1 hau2 zung1 zyu1."
 yue = "在生嗰陣唔肯佈施救濟窮人，死咗又何必含住粒寶珠喺口度呢？』」大儒隨即指示：「快啲按住死人兩邊鬢髮，撳實佢下巴啲鬍鬚，用金屬鎚仔輕輕敲開佢下顎，再慢慢撬開佢兩邊面頰，記住千祈唔好整花佢口入面粒靚珠呀！」"
 audio = "/media/zhuangzi/ch26/s014.mp3"
 
