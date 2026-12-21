@@ -18,7 +18,11 @@
       "@type": "Person",
       "name": {{ config.extra.author_name | json_encode | safe }},
       "jobTitle": {{ config.extra.author_role | json_encode | safe }},
-      "url": "{{ config.extra.site_url }}/about/"
+      "url": "{{ config.extra.site_url }}/about/",
+      "sameAs": [
+        "{{ config.extra.parent_site_url }}",
+        "{{ config.extra.author_youtube }}"
+      ]
     }
   },
   {
@@ -30,100 +34,153 @@
       "name": "Zhuang Zhou (莊周)"
     },
     "inLanguage": "zh",
-    "description": "Foundational Warring States Daoist philosophical text comprising 7 Inner Chapters, 15 Outer Chapters, and 11 Miscellaneous Chapters redacted by Guo Xiang."
+    "numberOfPages": 33,
+    "description": "Foundational Warring States philosophical text comprising 7 Inner Chapters, 15 Outer Chapters, and 11 Miscellaneous Chapters redacted by Guo Xiang."
   }
 ]
 </script>
 {% endblock %}
 
 {% block content %}
-<section class="home-hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div>
-        <p class="eyebrow">Bilingual Classical Commentary &amp; Applied Daoist Psychology · Hong Kong</p>
-        <h1 class="hero-title">Reading the Complete <em>Zhuangzi</em> for Cognitive Freedom, Unforced Mastery, and Modern Sanity</h1>
-        <p class="hero-deck">
-          A rigorous, non-mystical companion to all 33 chapters of the <em>Zhuangzi</em> (<span lang="zh-Hant">《莊子》</span>)—pairing character-level Classical Chinese glosses and 1,700 years of Chinese commentary with actionable frameworks for flow performance (<span lang="zh-Hant">無為</span>), perspective-shifting (<span lang="zh-Hant">齊物</span>), and immunity to burnout (<span lang="zh-Hant">無用之用</span>).
+<section class="frontispiece">
+  <div class="wrap">
+    <div class="frontispiece-frame">
+      <div class="frontispiece-lead">
+        <p class="monograph-kicker">Complete 33-Chapter Bilingual Study Edition · Hong Kong</p>
+        <h1 class="monograph-headline">The Complete <em>Zhuangzi</em> (<span lang="zh-Hant" class="nowrap">《莊子》</span>), Read With Philological Rigor and Modern Cognitive Clarity</h1>
+        <p class="monograph-subhead">
+          Original chapter-by-chapter Classical Chinese commentary across all 7 Inner, 15 Outer, and 11 Miscellaneous chapters—connecting traditional commentators (Guo Xiang, Cheng Xuanying, Hanshan Deqing, Wang Fuzhi) with practical frameworks for unforced skill (<span lang="zh-Hant">無為</span>), perspective-shifting (<span lang="zh-Hant">齊物</span>), and burnout immunity (<span lang="zh-Hant">無用之用</span>).
         </p>
-        <div class="hero-quick-tracks" aria-label="Quick entry points">
-          <a class="track-chip" href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">Start with Ch. 1: <em>Xiaoyaoyou</em> →</a>
-          <a class="track-chip" href="/chapter-explorer/">Browse All 33 Chapters →</a>
-          <a class="track-chip" href="/applied-practice/usefulness-of-uselessness-burnout-career-optionality/">Burnout &amp; The Useless Tree →</a>
+
+        <div class="curriculum-tracks" aria-label="Three guided starting tracks">
+          <a class="curriculum-step" href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">
+            <span class="step-num">Track 01 · Canonical Core</span>
+            <strong>Start at Chapter 1: <em>Xiaoyaoyou</em></strong>
+            <span>Read the 7 Inner Chapters in sequence →</span>
+          </a>
+          <a class="curriculum-step" href="/applied-practice/cook-ding-wuwei-vs-modern-flow-state-skill-mastery/">
+            <span class="step-num">Track 02 · Modern Practice</span>
+            <strong>Flow, Choking &amp; Burnout Protocols</strong>
+            <span>Cook Ding, Empty Boat &amp; Useless Tree →</span>
+          </a>
+          <a class="curriculum-step" href="/chapter-explorer/">
+            <span class="step-num">Track 03 · Full Concordance</span>
+            <strong>All 33 Chapters &amp; Dilemma Finder</strong>
+            <span>Filter by Hanzi, stratum, or life problem →</span>
+          </a>
         </div>
       </div>
 
-      <aside class="scholar-card" aria-label="Editorial Method and Base Editions">
-        <div class="scholar-card-head">
-          <span class="author-avatar" aria-hidden="true" lang="zh-Hant">黃</span>
-          <div>
-            <h2>{{ config.extra.author_name }}</h2>
-            <p class="scholar-card-role">{{ config.extra.author_role }} · {{ config.extra.author_location }}</p>
+      <aside class="bamboo-folio" aria-label="Canonical Classical Passage Spotlight">
+        <div class="folio-inner">
+          <div class="folio-top">
+            <span class="folio-label">Canonical Maxim · Ch. 3 <em>Yangshengzhu</em></span>
+            <span class="folio-seal" lang="zh-Hant">內篇</span>
           </div>
-        </div>
-        <p>
-          Every essay on <code>zhuangzi.whs.hk</code> works directly from Guo Qingfan's <em>Collected Explanations of the Zhuangzi</em> (<span lang="zh-Hant">郭慶藩《莊子集釋》</span>), comparing Guo Xiang, Cheng Xuanying, Hanshan Deqing, and Wang Fuzhi before translating Warring States arguments into concrete decision habits.
-        </p>
-        <div class="scholar-links">
-          <a href="/about/">Base Editions &amp; Author Bio →</a>
-          <a href="/editorial-policy/">Translation Methodology →</a>
+          <blockquote class="folio-zh" lang="zh-Hant">
+            彼節者有間，而刀刃者無厚；以無厚入有間，恢恢乎其於遊刃必有餘地矣。
+          </blockquote>
+          <p class="folio-py">Bǐ jié zhě yǒu jiàn, ér dāorèn zhě wú hòu; yǐ wú hòu rù yǒu jiàn, huīhuī hū qí yú yóurèn bì yǒu yúdì yǐ.</p>
+          <p class="folio-en">
+            “Those joints have spaces, while the blade’s edge has zero thickness. Insert what has zero thickness into where there is space—vast indeed is the room to spare for the wandering blade.”
+          </p>
+          <div class="folio-foot">
+            <span>Verified against Guo Qingfan’s <em>Zhuangzi Jishi</em> (<span lang="zh-Hant">《莊子集釋》</span>)</span>
+            <a href="/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/">Study Ch. 3 →</a>
+          </div>
         </div>
       </aside>
     </div>
 
-    <div class="pillars-grid" aria-label="Four core study desks">
-      {% for cat in config.extra.categories %}
-      {% set cat_sec = get_section(path=cat.slug ~ "/_index.md") %}
-      <a class="pillar-box" href="/{{ cat.slug }}/">
-        <div>
-          <div class="pillar-top-row">
-            <span class="eyebrow" style="margin-bottom:0;">{{ cat.eyebrow }}</span>
-            <span class="pillar-zh" lang="zh-Hant">{{ cat.zh }}</span>
-          </div>
-          <h3>{{ cat.title }}</h3>
-          <p>{{ cat.desc }}</p>
-        </div>
-        <span class="pillar-foot">{{ cat_sec.pages | length }} In-Depth Guides →</span>
-      </a>
-      {% endfor %}
-    </div>
+    <nav class="neipian-spine" aria-label="Direct index of the Seven Inner Chapters">
+      <div class="spine-head">
+        <span class="monograph-kicker" style="margin:0;">The Authentic Core of Zhuang Zhou (<span lang="zh-Hant">莊周內篇七章</span>)</span>
+        <a href="/inner-chapters/">Inner Chapters Overview →</a>
+      </div>
+      <div class="spine-grid">
+        <a class="spine-cell" href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">
+          <span class="spine-ch">Ch. 01</span>
+          <strong lang="zh-Hant">逍遙遊</strong>
+          <span>Xiaoyaoyou · Free Wandering</span>
+        </a>
+        <a class="spine-cell" href="/inner-chapters/qiwulun-equalizing-assessments-of-things-chapter-2/">
+          <span class="spine-ch">Ch. 02</span>
+          <strong lang="zh-Hant">齊物論</strong>
+          <span>Qiwulun · Equalizing Things</span>
+        </a>
+        <a class="spine-cell" href="/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/">
+          <span class="spine-ch">Ch. 03</span>
+          <strong lang="zh-Hant">養生主</strong>
+          <span>Yangshengzhu · Cook Ding</span>
+        </a>
+        <a class="spine-cell" href="/inner-chapters/renjianshi-in-the-human-world-chapter-4/">
+          <span class="spine-ch">Ch. 04</span>
+          <strong lang="zh-Hant">人間世</strong>
+          <span>Renjianshi · Mind-Fasting</span>
+        </a>
+        <a class="spine-cell" href="/inner-chapters/dechongfu-markers-of-full-virtue-chapter-5/">
+          <span class="spine-ch">Ch. 05</span>
+          <strong lang="zh-Hant">德充符</strong>
+          <span>Dechongfu · Inner Wholeness</span>
+        </a>
+        <a class="spine-cell" href="/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/">
+          <span class="spine-ch">Ch. 06</span>
+          <strong lang="zh-Hant">大宗師</strong>
+          <span>Dazongshi · Sitting &amp; Forgetting</span>
+        </a>
+        <a class="spine-cell" href="/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/">
+          <span class="spine-ch">Ch. 07</span>
+          <strong lang="zh-Hant">應帝王</strong>
+          <span>Yingdiwang · Mirror &amp; Hundun</span>
+        </a>
+      </div>
+    </nav>
   </div>
 </section>
 
-<div class="container">
-  <aside class="tool-callout" aria-label="Interactive 33-Chapter Concordance and Dilemma Finder">
-    <div>
-      <span class="eyebrow">Interactive Bilingual Concordance + Real-Life Dilemma Matcher</span>
-      <h2>Complete 33-Chapter <em>Zhuangzi</em> Explorer &amp; Reading Path Builder</h2>
-      <p>
-        Filter all 7 Inner, 15 Outer, and 11 Miscellaneous chapters by authorship stratum (Zhuang Zhou, Primitivist, Yangist, Syncretist), search Pinyin/Hanzi concepts, or match modern work and life dilemmas—burnout, high-stakes choking, conflict, grief—to exact passages.
-      </p>
-    </div>
-    <a class="btn-primary" href="/chapter-explorer/">Open 33-Chapter Explorer →</a>
-  </aside>
-
+<div class="wrap">
+  {% set numerals = ["壹", "貳", "叁", "肆"] %}
   {% for cat in config.extra.categories %}
   {% set cat_sec = get_section(path=cat.slug ~ "/_index.md") %}
   {% if cat_sec.pages %}
-  <section class="section-block" aria-labelledby="heading-{{ cat.slug }}">
-    <div class="section-head">
-      <div>
-        <span class="eyebrow" style="margin-bottom:0.2rem;">{{ cat.eyebrow }} · <span lang="zh-Hant">{{ cat.zh }}</span></span>
-        <h2 id="heading-{{ cat.slug }}" class="section-title">
+  <section class="desk-ledger-section" aria-labelledby="desk-{{ cat.slug }}">
+    <div class="desk-split">
+      <header class="desk-rail">
+        <div class="desk-numeral-row">
+          <span class="desk-numeral" lang="zh-Hant">{{ numerals[loop.index0] }}</span>
+          <span class="desk-eyebrow">{{ cat.eyebrow }}</span>
+        </div>
+        <h2 id="desk-{{ cat.slug }}" class="desk-heading">
           <a href="/{{ cat.slug }}/">{{ cat.title }}</a>
+          <span class="desk-heading-zh" lang="zh-Hant">{{ cat.zh }}</span>
         </h2>
+        <p class="desk-summary">{{ cat.desc }}</p>
+        <a class="desk-all-btn" href="/{{ cat.slug }}/">Read all {{ cat_sec.pages | length }} guides in {{ cat.title }} →</a>
+      </header>
+
+      <div class="ledger-grid">
+        {% for page in cat_sec.pages | reverse %}
+        {% if loop.index <= 6 %}
+        {% include "partials/article-card.html" %}
+        {% endif %}
+        {% endfor %}
       </div>
-      <a class="section-more-link" href="/{{ cat.slug }}/">View all {{ cat_sec.pages | length }} essays in {{ cat.title }} →</a>
-    </div>
-    <div class="cards-grid cards-grid-3">
-      {% for page in cat_sec.pages %}
-      {% if loop.index <= 6 %}
-      {% include "partials/article-card.html" %}
-      {% endif %}
-      {% endfor %}
     </div>
   </section>
   {% endif %}
   {% endfor %}
+
+  <aside class="concordance-plate" aria-label="Interactive 33-Chapter Concordance and Dilemma Matcher">
+    <div class="plate-inner">
+      <div>
+        <span class="monograph-kicker">Interactive Bilingual Reference &amp; Cognitive Matcher</span>
+        <h2>Explore All 33 Chapters by Authorship Stratum, Parable, or Modern Dilemma</h2>
+        <p>
+          Search across all 7 Inner, 15 Outer, and 11 Miscellaneous chapters by Hanzi, Pinyin, or philosophical school (Zhuang Zhou, Primitivist, Yangist, Huang-Lao Syncretist)—or select a modern pressure pattern (burnout, high-stakes choking, conflict, grief) to jump straight to the primary Classical Chinese text.
+        </p>
+      </div>
+      <a class="plate-cta" href="/chapter-explorer/">Launch 33-Chapter Concordance →</a>
+    </div>
+  </aside>
 </div>
 {% endblock %}

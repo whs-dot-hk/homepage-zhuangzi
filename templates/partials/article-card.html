@@ -1,21 +1,21 @@
 {% set item = card_page | default(value=page) %}
-<article class="article-card">
-  <div>
-    <div class="card-meta-top">
-      {% if item.extra.category_slug %}
-      <a class="cat-badge" href="/{{ item.extra.category_slug }}/">{{ item.extra.category }}</a>
-      {% endif %}
+<article class="ledger-entry">
+  <div class="ledger-entry-top">
+    <div class="ledger-tags">
       {% if item.extra.chinese_focus %}
-      <span class="zh-tag" lang="zh-Hant">{{ item.extra.chinese_focus }}</span>
+      <span class="slip-tag" lang="zh-Hant">{{ item.extra.chinese_focus }}</span>
+      {% elif item.extra.category %}
+      <span class="slip-tag">{{ item.extra.category }}</span>
       {% endif %}
+      <span class="read-time">{{ item.reading_time }} min read</span>
     </div>
-    <h3 class="card-title">
+    <h3 class="ledger-title">
       <a href="{{ item.permalink | safe }}">{{ item.title }}</a>
     </h3>
-    <p class="card-desc">{{ item.description }}</p>
+    <p class="ledger-excerpt">{{ item.description }}</p>
   </div>
-  <div class="card-foot">
-    <span>By {{ config.extra.author_name }} · <time datetime="{{ item.date | date(format='%Y-%m-%d') }}">{{ item.date | date(format="%b %e, %Y") }}</time></span>
-    <span>{{ item.reading_time }} min read</span>
+  <div class="ledger-meta">
+    <span><time datetime="{{ item.date | date(format='%Y-%m-%d') }}">{{ item.date | date(format="%b %e, %Y") }}</time>{% if item.extra.key_concepts %} · {{ item.extra.key_concepts }}{% endif %}</span>
+    <a class="ledger-arrow" href="{{ item.permalink | safe }}" aria-hidden="true" tabindex="-1">Read →</a>
   </div>
 </article>

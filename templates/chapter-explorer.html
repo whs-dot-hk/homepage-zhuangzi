@@ -2,8 +2,10 @@
 
 {% block title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
 {% block description %}{{ section.description }}{% endblock %}
-{% block og_title %}{{ section.title }} — {{ config.title }}{% endblock %}
+{% block og_title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
 {% block og_description %}{{ section.description }}{% endblock %}
+{% block tw_title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
+{% block tw_description %}{{ section.description }}{% endblock %}
 
 {% block head %}
 <script type="application/ld+json">
@@ -12,7 +14,7 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ config.extra.site_url }}/" },
+      { "@type": "ListItem", "position": 1, "name": "Zhuangzi Home", "item": "{{ config.extra.site_url }}/" },
       { "@type": "ListItem", "position": 2, "name": "33-Chapter Concordance & Dilemma Finder", "item": "{{ config.extra.site_url }}/chapter-explorer/" }
     ]
   },
@@ -36,29 +38,29 @@
 {% endblock %}
 
 {% block content %}
-<header class="category-hero">
-  <div class="container">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a>
-      <span aria-hidden="true">/</span>
+<header class="desk-banner">
+  <div class="wrap">
+    <nav class="crumb-trail" aria-label="Breadcrumb">
+      <a href="/">Zhuangzi</a>
+      <span aria-hidden="true">·</span>
       <span>Interactive Reference</span>
-      <span aria-hidden="true">/</span>
-      <span>33-Chapter Concordance &amp; Dilemma Finder</span>
+      <span aria-hidden="true">·</span>
+      <span>33-Chapter Concordance</span>
     </nav>
-    <p class="eyebrow">Interactive Bilingual Concordance · Guo Xiang 33-Chapter Recension</p>
-    <h1 class="hero-title">{{ section.title }}</h1>
-    <p class="hero-deck">{{ section.description }}</p>
+    <p class="monograph-kicker">Interactive Bilingual Concordance · Guo Xiang 33-Chapter Recension</p>
+    <h1 class="monograph-headline">{{ section.title }}</h1>
+    <p class="monograph-subhead">{{ section.description }}</p>
   </div>
 </header>
 
-<div class="container" style="padding:1.75rem 0 4rem;">
+<div class="wrap" style="padding:2rem 0 4rem;">
   <section class="dilemma-panel" aria-labelledby="dilemma-heading">
     <div class="dilemma-head">
       <div>
-        <span class="eyebrow" style="margin-bottom:0.2rem;">Applied Cognitive Entry Point</span>
-        <h2 id="dilemma-heading" style="margin:0;font-family:var(--font-serif);font-size:1.45rem;">1. Match a Modern Work or Life Dilemma to Exact <em>Zhuangzi</em> Passages</h2>
+        <span class="monograph-kicker" style="margin-bottom:0.25rem;">Applied Cognitive Diagnostic</span>
+        <h2 id="dilemma-heading" class="tool-panel-title">1. Match a Modern Work or Life Dilemma to Exact <em>Zhuangzi</em> Passages</h2>
       </div>
-      <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">Select a problem pattern to surface the Classical Chinese mechanism and primary source chapter:</p>
+      <p style="margin:0;font-size:0.89rem;color:var(--ink-soft);">Select a pressure pattern to surface the Classical Chinese mechanism and primary source chapter:</p>
     </div>
 
     <div class="dilemma-buttons" id="dilemma-buttons" role="tablist" aria-label="Select a real-life dilemma">
@@ -88,9 +90,9 @@
 
   <section class="explorer-panel" aria-labelledby="concordance-heading">
     <div class="explorer-controls">
-      <div style="margin-bottom:1rem;">
-        <span class="eyebrow" style="margin-bottom:0.2rem;">Complete Textual Architecture (Ch. 1–33)</span>
-        <h2 id="concordance-heading" style="margin:0;font-family:var(--font-serif);font-size:1.45rem;">2. Search &amp; Filter All 33 Chapters of the <em>Zhuangzi</em></h2>
+      <div style="margin-bottom:1.1rem;">
+        <span class="monograph-kicker" style="margin-bottom:0.25rem;">Complete Textual Architecture (Ch. 1–33)</span>
+        <h2 id="concordance-heading" class="tool-panel-title">2. Search &amp; Filter All 33 Chapters of the <em>Zhuangzi</em></h2>
       </div>
 
       <div class="filter-grid">
@@ -147,7 +149,7 @@
     </div>
   </section>
 
-  <article class="prose" style="max-width:52rem;margin-top:3rem;">
+  <article class="reading-sheet entry-prose" style="max-width:54rem;margin-top:2.5rem;">
     {{ section.content | safe }}
   </article>
 </div>

@@ -2,8 +2,10 @@
 
 {% block title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
 {% block description %}{{ section.description }}{% endblock %}
-{% block og_title %}{{ section.title }} — {{ config.title }}{% endblock %}
+{% block og_title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
 {% block og_description %}{{ section.description }}{% endblock %}
+{% block tw_title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
+{% block tw_description %}{{ section.description }}{% endblock %}
 
 {% block head %}
 <script type="application/ld+json">
@@ -12,7 +14,7 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ config.extra.site_url }}/" },
+      { "@type": "ListItem", "position": 1, "name": "Zhuangzi Home", "item": "{{ config.extra.site_url }}/" },
       { "@type": "ListItem", "position": 2, "name": {{ section.title | json_encode | safe }}, "item": "{{ section.permalink | safe }}" }
     ]
   },
@@ -22,6 +24,11 @@
     "name": {{ section.title | json_encode | safe }},
     "description": {{ section.description | json_encode | safe }},
     "url": "{{ section.permalink | safe }}",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Zhuangzi (莊子)",
+      "url": "{{ config.extra.site_url }}/"
+    },
     "author": {
       "@type": "Person",
       "name": {{ config.extra.author_name | json_encode | safe }},
@@ -33,29 +40,29 @@
 {% endblock %}
 
 {% block content %}
-<header class="category-hero">
-  <div class="container">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a>
-      <span aria-hidden="true">/</span>
+<header class="desk-banner">
+  <div class="wrap">
+    <nav class="crumb-trail" aria-label="Breadcrumb">
+      <a href="/">Zhuangzi</a>
+      <span aria-hidden="true">·</span>
       <span>{{ section.title }}</span>
     </nav>
     {% if section.extra.eyebrow %}
-    <p class="eyebrow">{{ section.extra.eyebrow }}</p>
+    <p class="monograph-kicker">{{ section.extra.eyebrow }}</p>
     {% endif %}
-    <h1 class="hero-title">{{ section.title }}</h1>
-    <p class="hero-deck">{{ section.description }}</p>
+    <h1 class="monograph-headline">{{ section.title }}</h1>
+    <p class="monograph-subhead">{{ section.description }}</p>
     {% if section.content %}
-    <div class="prose category-intro">
+    <div class="entry-prose desk-intro-sheet">
       {{ section.content | safe }}
     </div>
     {% endif %}
   </div>
 </header>
 
-<section class="container" style="padding:2.25rem 0 3.25rem;" aria-label="{{ section.title }} essays">
-  <div class="cards-grid cards-grid-3">
-    {% for page in section.pages %}
+<section class="wrap" style="padding:2.5rem 0 3.5rem;" aria-label="{{ section.title }} essays">
+  <div class="ledger-grid ledger-grid-3">
+    {% for page in section.pages | reverse %}
       {% include "partials/article-card.html" %}
     {% endfor %}
   </div>

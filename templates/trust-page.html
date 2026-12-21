@@ -5,27 +5,27 @@
 
 {% block title %}{{ page.title }} — {{ config.title }} (zhuangzi.whs.hk){% endblock %}
 {% block description %}{{ page.description }}{% endblock %}
-{% block og_title %}{{ page.title }} — {{ config.title }}{% endblock %}
+{% block og_title %}{{ page.title }} — {{ config.title }} (zhuangzi.whs.hk){% endblock %}
 {% block og_description %}{{ page.description }}{% endblock %}
 
 {% block content %}
-<div class="container" style="padding:2.5rem 0 4rem;max-width:50rem;">
-  <nav class="trust-nav" aria-label="Publication policies and editorial standards">
-    <a class="trust-pill{% if current_path == '/about/' %} is-active{% endif %}" href="/about/">About &amp; Editions</a>
-    <a class="trust-pill{% if current_path == '/editorial-policy/' %} is-active{% endif %}" href="/editorial-policy/">Editorial Policy</a>
-    <a class="trust-pill{% if current_path == '/contact/' %} is-active{% endif %}" href="/contact/">Contact</a>
-    <a class="trust-pill{% if current_path == '/privacy/' %} is-active{% endif %}" href="/privacy/">Privacy Policy</a>
-    <a class="trust-pill{% if current_path == '/terms/' %} is-active{% endif %}" href="/terms/">Terms &amp; Disclaimer</a>
+<div class="wrap" style="padding:2.5rem 0 4rem;max-width:52rem;">
+  <nav class="governance-tabs" aria-label="Publication policies and editorial standards">
+    <a class="gov-tab{% if current_path == '/about/' %} is-current{% endif %}" href="/about/">About &amp; Editions</a>
+    <a class="gov-tab{% if current_path == '/editorial-policy/' %} is-current{% endif %}" href="/editorial-policy/">Editorial Policy</a>
+    <a class="gov-tab{% if current_path == '/contact/' %} is-current{% endif %}" href="/contact/">Contact</a>
+    <a class="gov-tab{% if current_path == '/privacy/' %} is-current{% endif %}" href="/privacy/">Privacy Policy</a>
+    <a class="gov-tab{% if current_path == '/terms/' %} is-current{% endif %}" href="/terms/">Terms &amp; Disclaimer</a>
   </nav>
 
-  <article>
-    <header class="article-header">
-      <p class="eyebrow">Scholarship Transparency &amp; Publication Governance</p>
-      <h1 class="article-title">{{ page.title }}</h1>
-      <p class="article-deck">{{ page.description }}</p>
+  <article class="reading-sheet">
+    <header style="margin-bottom:1.75rem;padding-bottom:1.35rem;border-bottom:3px double var(--rule-strong);">
+      <p class="monograph-kicker">Scholarship Transparency &amp; Publication Governance</p>
+      <h1 class="essay-h1" style="margin-bottom:0.65rem;">{{ page.title }}</h1>
+      <p class="essay-standfirst" style="margin:0;">{{ page.description }}</p>
     </header>
 
-    <div class="prose">
+    <div class="entry-prose">
       {{ page.content | safe }}
     </div>
   </article>
