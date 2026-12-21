@@ -35,14 +35,14 @@ a = "「莊周夢蝶」唔單止係浪漫想像，更係〈齊物論〉思想嘅
 [[extra.sentences]]
 id = 1
 zh = "南郭子綦隱几而坐，仰天而噓，嗒焉似喪其耦。顏成子游立侍乎前，曰：「何居乎？形固可使如槁木，而心固可使如死灰乎？"
-jyutping = "naam4 gwok3 zi2 kei4 jan2 gei1 ji4 zo6, joeng5 tin1 ji4 heoi1, taap3 jin4 ci5 song3 kei4 ngau5. ngaan4 sing4 zi2 jau4 laap6 si6 fu4 cin4, jyut6: ho4 geoi1 fu4? jing4 gu3 ho2 si2 jyu4 gou2 muk6, ji4 sam1 gu3 ho2 si2 jyu4 sei2 fui1 fu4?"
+jyutping = "naam4 gwok3 zi2 kei4 jan3 gei1 ji4 zo6, joeng5 tin1 ji4 heoi1, taap3 jin4 ci5 song3 kei4 ngau5. ngaan4 sing4 zi2 jau4 laap6 si6 fu4 cin4, jyut6: ho4 geoi1 fu4? jing4 gu3 ho2 si2 jyu4 gou2 muk6, ji4 sam1 gu3 ho2 si2 jyu4 sei2 fui1 fu4?"
 yue = "南郭子綦挨住張矮几坐喺度，仰起頭向天慢慢吐出一口氣，神情散釋出神，好似完全忘記咗同自己相對嘅形骸軀殼（「喪其耦」）。佢嘅弟子顏成子游企喺前面侍候，見到就問：「老師，點解會變成咁嘅呢？身體本來可以做到好似枯木咁一動不動，而內心亦真係可以做到好似冷卻咗嘅死灰咁毫無波瀾咩？"
 audio = "/media/zhuangzi/ch02/s001.mp3"
 
 [[extra.sentences]]
 id = 2
 zh = "今之隱几者，非昔之隱几者也。」子綦曰：「偃，不亦善乎，而問之也！今者吾喪我，汝知之乎？汝聞人籟而未聞地籟，汝聞地籟而未聞天籟夫！」"
-jyutping = "gam1 zi1 jan2 gei1 ze2, fei1 sik1 zi1 jan2 gei1 ze2 jaa5. zi2 kei4 jyut6: jin2, bat1 jik6 sin6 fu4, ji4 man6 zi1 jaa5! gam1 ze2 ng4 song3 ngo5, jyu5 zi1 zi1 fu4? jyu5 man4 jan4 laai6 ji4 mei6 man4 dei6 laai6, jyu5 man4 dei6 laai6 ji4 mei6 man4 tin1 laai6 fu4!"
+jyutping = "gam1 zi1 jan3 gei1 ze2, fei1 sik1 zi1 jan3 gei1 ze2 jaa5. zi2 kei4 jyut6: jin2, bat1 jik6 sin6 fu4, ji4 man6 zi1 jaa5! gam1 ze2 ng4 song3 ngo5, jyu5 zi1 zi1 fu4? jyu5 man4 jan4 laai6 ji4 mei6 man4 dei6 laai6, jyu5 man4 dei6 laai6 ji4 mei6 man4 tin1 laai6 fu4!"
 yue = "今日挨住矮几嘅您，同以前挨住矮几嘅您簡直判若兩人。」子綦答話：「顏偃呀，你呢條問題問得真係好！今日我已經將執著私慾嘅『小我』放低忘掉咗（「吾喪我」），你知唔知呀？你聽過人為吹奏嘅『人籟』，但未聽過大地發出嘅『地籟』；就算你聽過『地籟』，恐怕都未聽過『天籟』呢！」"
 audio = "/media/zhuangzi/ch02/s002.mp3"
 

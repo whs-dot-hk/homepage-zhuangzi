@@ -273,7 +273,7 @@ audio = "/media/zhuangzi/ch19/s034.mp3"
 [[extra.sentences]]
 id = 35
 zh = "桓公曰：「然則有鬼乎？」曰：「有。沈有履，竈有髻。戶內之煩壤，雷霆處之；東北方之下者，倍阿鮭蠪躍之；西北方之下者，則泆陽處之。"
-jyutping = "wun4 gung1 jyut6: jin4 zak1 jau5 gwai2 fu4? jyut6: jau5. cam4 jau5 lei5, zou3 jau5 gai3. wu6 noi6 zi1 faan4 joeng6, leoi4 ting4 cyu2 zi1; dung1 bak1 fong1 zi1 haa6 ze2, pui5 o1 gwai1 lung4 joek3 zi1; sai1 bak1 fong1 zi1 haa6 ze2, zak1 jat6 joeng4 cyu2 zi1."
+jyutping = "wun4 gung1 jyut6: jin4 zak1 jau5 gwai2 fu4? jyut6: jau5. cam4 jau5 lei5, zou3 jau5 gai3. wu6 noi6 zi1 faan4 joeng6, leoi4 ting4 cyu2 zi1; dung1 bak1 fong1 zi1 haa6 ze2, pui5 o1 gwai1 lung4 joek6 zi1; sai1 bak1 fong1 zi1 haa6 ze2, zak1 jat6 joeng4 cyu2 zi1."
 yue = "桓公問：「咁即係究竟有冇鬼㗎？」皇子答：「有。泥水淤積嘅地方有叫『履』嘅鬼怪，廚房爐竈度有叫『髻』嘅神怪；屋企門內垃圾堆積處，有『雷霆』住喺度；東北角牆腳底下，有叫『倍阿鮭蠪』嘅精怪喺度跳躍；西北角牆腳底下，就有叫『泆陽』嘅精怪住喺度。"
 audio = "/media/zhuangzi/ch19/s035.mp3"
 

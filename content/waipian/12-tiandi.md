@@ -154,7 +154,7 @@ audio = "/media/zhuangzi/ch12/s017.mp3"
 [[extra.sentences]]
 id = 18
 zh = "彼且乘人而無天，方且本身而異形，方且尊知而火馳，方且為緒使，方且為物絯，方且四顧而物應，方且應眾宜，方且與物化，而未始有恆，夫何足以配天乎？"
-jyutping = "bei2 ce2 sing4 jan4 ji4 mou4 tin1, fong1 ce2 bun2 san1 ji4 ji6 jing4, fong1 ce2 zyun1 zi3 ji4 fo2 ci4, fong1 ce2 wai6 seoi5 si2, fong1 ce2 wai6 mat6 goi1, fong1 ce2 sei3 gu3 ji4 mat6 jing3, fong1 ce2 jing3 zung3 ji4, fong1 ce2 jyu5 mat6 faa3, ji4 mei6 ci2 jau5 hang4, fu4 ho4 zuk1 ji5 pui3 tin1 fu4?"
+jyutping = "bei2 ce2 sing4 jan4 ji4 mou4 tin1, fong1 ce2 bun2 san1 ji4 ji6 jing4, fong1 ce2 zyun1 zi3 ji4 fo2 ci4, fong1 ce2 wai6 seoi5 si2, fong1 ce2 wai6 mat6 haai5, fong1 ce2 sei3 gu3 ji4 mat6 jing3, fong1 ce2 jing3 zung3 ji4, fong1 ce2 jyu5 mat6 faa3, ji4 mei6 ci2 jau5 hang4, fu4 ho4 zuk1 ji5 pui3 tin1 fu4?"
 yue = "「佢將會一味任用人為而拋棄天道自然，將會以自己為準則去區分萬物差異，將會尊崇心智巧計而好似烈火咁急躁奔馳，將會被繁瑣事端牽著鼻哥走，將會被外物捆綁拘束，將會左顧右盼去勉強應付萬物，將會逐一迎合世俗種種時宜，將會隨外物變化而搖擺不定、始終無固定主宰，又點夠資格配天治天下呢？」"
 audio = "/media/zhuangzi/ch12/s018.mp3"
 
@@ -203,21 +203,21 @@ audio = "/media/zhuangzi/ch12/s024.mp3"
 [[extra.sentences]]
 id = 25
 zh = "堯治天下，伯成子高立為諸侯。堯授舜，舜授禹，伯成子高辭為諸侯而耕。禹往見之，則耕在野。"
-jyutping = "jiu4 zi6 tin1 haa6, baak3 sing4 zi2 gou1 laap6 wai4 zyu1 hau4. jiu4 sau6 seon3, seon3 sau6 jyu5, baak3 sing4 zi2 gou1 ci4 wai4 zyu1 hau4 ji4 gang1. jyu5 wong5 gin3 zi1, zak1 gang1 zoi6 je5."
+jyutping = "jiu4 zi6 tin1 haa6, baak3 sing4 zi2 gou1 laap6 wai4 zyu1 hau4. jiu4 sau6 seon3, seon3 sau6 jyu5, baak3 sing4 zi2 gou1 ci4 wai4 zyu1 hau4 ji4 gaang1. jyu5 wong5 gin3 zi1, zak1 gaang1 zoi6 je5."
 yue = "堯治理天下嗰陣，伯成子高被封立為諸侯。後來堯傳位畀舜，舜又傳位畀大禹，伯成子高就辭去諸侯爵位，返去鄉下耕田。大禹專登去探望佢，見到佢正喺田野間耕作。"
 audio = "/media/zhuangzi/ch12/s025.mp3"
 
 [[extra.sentences]]
 id = 26
 zh = "禹趨就下風，立而問焉，曰：「昔堯治天下，吾子立為諸侯。堯授舜，舜授予，而吾子辭為諸侯而耕。敢問：其故何也？」"
-jyutping = "jyu5 ceoi1 zau6 haa6 fung1, laap6 ji4 man6 jin4, jyut6: sik1 jiu4 zi6 tin1 haa6, ng4 zi2 laap6 wai4 zyu1 hau4. jiu4 sau6 seon3, seon3 sau6 jyu4, ji4 ng4 zi2 ci4 wai4 zyu1 hau4 ji4 gang1. gam2 man6: kei4 gu3 ho4 jaa5?"
+jyutping = "jyu5 ceoi1 zau6 haa6 fung1, laap6 ji4 man6 jin4, jyut6: sik1 jiu4 zi6 tin1 haa6, ng4 zi2 laap6 wai4 zyu1 hau4. jiu4 sau6 seon3, seon3 sau6 jyu4, ji4 ng4 zi2 ci4 wai4 zyu1 hau4 ji4 gaang1. gam2 man6: kei4 gu3 ho4 jaa5?"
 yue = "大禹急步走到下風處站立（以示極度敬重），向佢請教話：「從前堯治理天下，先生你肯出任諸侯；後來堯傳位畀舜，舜又傳位畀我，而先生卻辭去諸侯返嚟耕田。敢問一句，原因係乜嘢呢？」"
 audio = "/media/zhuangzi/ch12/s026.mp3"
 
 [[extra.sentences]]
 id = 27
 zh = "子高曰：「昔堯治天下，不賞而民勸，不罰而民畏。今子賞罰而民且不仁，德自此衰，刑自此立，後世之亂自此始矣！夫子闔行邪？無落吾事！」俋俋乎耕而不顧。"
-jyutping = "zi2 gou1 jyut6: sik1 jiu4 zi6 tin1 haa6, bat1 soeng2 ji4 man4 hyun3, bat1 fat6 ji4 man4 wai3. gam1 zi2 soeng2 fat6 ji4 man4 ce2 bat1 jan4, dak1 zi6 ci2 seoi1, jing4 zi6 ci2 laap6, hau6 sai3 zi1 lyun6 zi6 ci2 ci2 ji5! fu1 zi2 hap6 hang4 je4? mou4 lok6 ng4 si6! jap1 jap1 fu4 gang1 ji4 bat1 gu3."
+jyutping = "zi2 gou1 jyut6: sik1 jiu4 zi6 tin1 haa6, bat1 soeng2 ji4 man4 hyun3, bat1 fat6 ji4 man4 wai3. gam1 zi2 soeng2 fat6 ji4 man4 ce2 bat1 jan4, dak1 zi6 ci2 seoi1, jing4 zi6 ci2 laap6, hau6 sai3 zi1 lyun6 zi6 ci2 ci2 ji5! fu1 zi2 hap6 hang4 je4? mou4 lok6 ng4 si6! jap1 jap1 fu4 gaang1 ji4 bat1 gu3."
 yue = "伯成子高答：「從前堯治理天下，唔使獎賞而百姓自己向善，唔使刑罰而百姓自然敬畏。而家你施行賞罰，百姓反而仲係唔仁厚！道德就從此衰落，刑罰就從此確立，後世嘅大亂就係從此開始！先生你做乜仲唔行呀？唔好耽誤我耕田！」講完就專心低頭繼續耕作，理都唔再理佢。"
 audio = "/media/zhuangzi/ch12/s027.mp3"
 
@@ -301,14 +301,14 @@ audio = "/media/zhuangzi/ch12/s038.mp3"
 [[extra.sentences]]
 id = 39
 zh = "若然者，豈兄堯、舜之教民，溟涬然弟之哉？欲同乎德而心居矣！」"
-jyutping = "joek6 jin4 ze2, hei2 hing1 jiu4, seon3 zi1 gaau3 man4, ming4 hang6 jin4 dai6 zi1 zoi1? juk6 tung4 fu4 dak1 ji4 sam1 geoi1 ji5!"
+jyutping = "joek6 jin4 ze2, hei2 hing1 jiu4, seon3 zi1 gaau3 man4, ming5 hang6 jin4 dai6 zi1 zoi1? juk6 tung4 fu4 dak1 ji4 sam1 geoi1 ji5!"
 yue = "「達到咁樣嘅境界，又點會將堯、舜刻意教化百姓嘅做法當作兄長，而渾然自居細佬咁屈居其下呢（指超越咗堯舜有為教化）？大聖人只求與萬物同歸於大道之德，而內心安居不動罷了！」"
 audio = "/media/zhuangzi/ch12/s039.mp3"
 
 [[extra.sentences]]
 id = 40
 zh = "子貢南遊於楚，反於晉，過漢陰，見一丈人，方將為圃畦，鑿隧而入井，抱甕而出灌，搰搰然用力甚多，而見功寡。"
-jyutping = "zi2 gung3 naam4 jau4 jyu1 co2, faan2 jyu1 zeon3, gwo3 hon3 jam1, gin3 jat1 zoeng6 jan4, fong1 zoeng1 wai4 pou2 kwai4, zok6 seoi6 ji4 jap6 zing2, pou5 ung3 ji4 ceot1 gun3, wat6 wat6 jin4 jung6 lik6 sam6 do1, ji4 jin6 gung1 gwaa2."
+jyutping = "zi2 gung3 naam4 jau4 jyu1 co2, faan2 jyu1 zeon3, gwo3 hon3 jam1, gin3 jat1 zoeng6 jan4, fong1 zoeng1 wai4 pou2 kwai4, zok6 seoi6 ji4 jap6 zeng2, pou5 ung3 ji4 ceot1 gun3, wat6 wat6 jin4 jung6 lik6 sam6 do1, ji4 jin6 gung1 gwaa2."
 yue = "子貢向南遊歷楚國，返回晉國經過漢水南岸時，見到一位老翁正在整修菜園。佢喺井邊挖咗條傾斜地道落井底，雙手抱住個大瓦罌裝滿水行返上嚟淋菜，氣喘吁吁咁用咗好多氣力，但見效好少。"
 audio = "/media/zhuangzi/ch12/s040.mp3"
 

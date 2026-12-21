@@ -217,7 +217,7 @@ audio = "/media/zhuangzi/ch24/s026.mp3"
 [[extra.sentences]]
 id = 27
 zh = "農夫無草萊之事則不比，商賈無市井之事則不比。庶人有旦暮之業則勸，百工有器械之巧則壯。"
-jyutping = "nung4 fu1 mou4 cou2 loi4 zi1 si6 zak1 bat1 bei6, soeng1 gu2 mou4 si5 zing2 zi1 si6 zak1 bat1 bei6. syu3 jan4 jau5 daan3 mou6 zi1 jip6 zak1 hyun3, baak3 gung1 jau5 hei3 haai6 zi1 haau2 zak1 zong3."
+jyutping = "nung4 fu1 mou4 cou2 loi4 zi1 si6 zak1 bat1 bei6, soeng1 gu2 mou4 si5 zeng2 zi1 si6 zak1 bat1 bei6. syu3 jan4 jau5 daan3 mou6 zi1 jip6 zak1 hyun3, baak3 gung1 jau5 hei3 haai6 zi1 haau2 zak1 zong3."
 yue = "農夫如果冇開墾除草嘅農活，就覺得唔安樂（不比）；商人如果冇市場買賣嘅交易，就覺得唔安樂。普通百姓每日有早晚忙於生計嘅事務，就會感到勤奮踏實；各種工匠只要有器械技巧可以施展，精神就會抖擻振作。"
 audio = "/media/zhuangzi/ch24/s027.mp3"
 
@@ -280,7 +280,7 @@ audio = "/media/zhuangzi/ch24/s035.mp3"
 [[extra.sentences]]
 id = 36
 zh = "莊子曰：「齊人蹢子於宋者，其命閽也不以完，其求鈃鍾也以束縛，其求唐子也而未始出域，有遺類矣。"
-jyutping = "zong1 zi2 jyut6: cai4 jan4 zaak6 zi2 jyu1 sung3 ze2, kei4 ming6 fan1 jaa5 bat1 ji5 jyun4, kei4 kau4 jing4 zung1 jaa5 ji5 cuk1 bok3, kei4 kau4 tong4 zi2 jaa5 ji4 mei6 ci2 ceot1 wik6, jau5 wai4 leoi6 ji5."
+jyutping = "zong1 zi2 jyut6: cai4 jan4 zaak6 zi2 jyu1 sung3 ze2, kei4 ming6 fan1 jaa5 bat1 ji5 jyun4, kei4 kau4 jing4 zung1 jaa5 ji5 cuk1 fok3, kei4 kau4 tong4 zi2 jaa5 ji4 mei6 ci2 ceot1 wik6, jau5 wai4 leoi6 ji5."
 yue = "莊子話：「以前有個齊國人把個仔拋棄（蹢）喺宋國，佢搵人睇門口（閽）唔肯用肢體完整嘅人（貪殘疾人唔會走）；佢追求鈃鍾呢類珍貴器皿時用繩綁到實一實，生怕失去；到佢個仔走失咗（唐子），佢去搵返個仔竟然連國境都唔肯出，呢種人簡直完全顛倒事物嘅輕重本末（有遺類矣）！」"
 audio = "/media/zhuangzi/ch24/s036.mp3"
 
@@ -455,7 +455,7 @@ audio = "/media/zhuangzi/ch24/s060.mp3"
 [[extra.sentences]]
 id = 61
 zh = "吾未嘗為牧而牂生於奧，未嘗好田而鶉生於宎，若勿怪，何邪？吾所與吾子遊者，遊於天地。吾與之邀樂於天，吾與之邀食於地。"
-jyutping = "ng4 mei6 soeng4 wai4 muk6 ji4 zong1 sang1 jyu1 ou3, mei6 soeng4 hou3 tin4 ji4 ceon1 sang1 jyu1 jiu2, joek6 mat6 gwaai3, ho4 je4? ng4 so2 jyu5 ng4 zi2 jau4 ze2, jau4 jyu1 tin1 dei6. ng4 jyu5 zi1 jiu1 lok6 jyu1 tin1, ng4 jyu5 zi1 jiu1 sik6 jyu1 dei6."
+jyutping = "ng4 mei6 soeng4 wai4 muk6 ji4 zong1 sang1 jyu1 ou3, mei6 soeng4 hou3 tin4 ji4 seon4 sang1 jyu1 jiu2, joek6 mat6 gwaai3, ho4 je4? ng4 so2 jyu5 ng4 zi2 jau4 ze2, jau4 jyu1 tin1 dei6. ng4 jyu5 zi1 jiu1 lok6 jyu1 tin1, ng4 jyu5 zi1 jiu1 sik6 jyu1 dei6."
 yue = "「我從來冇養過羊，但屋企西南角（奧）竟然生出隻羊乸；我從來唔鍾意打獵，但屋企東南角（宎）竟然生出隻鵪鶉，你唔覺得奇怪，係點解呀？我同我個仔平日一齊遊心嘅地方，係自在嘅天地之間。我同佢向天求取自然之樂，向地求取天然之食。」"
 audio = "/media/zhuangzi/ch24/s061.mp3"
 
@@ -560,7 +560,7 @@ audio = "/media/zhuangzi/ch24/s075.mp3"
 [[extra.sentences]]
 id = 76
 zh = "古之真人，得之也生，失之也死，得之也死，失之也生。藥也，其實堇也，桔梗也，雞壅也，豕零也，是時為帝者也，何可勝言？"
-jyutping = "gu2 zi1 zan1 jan4, dak1 zi1 jaa5 sang1, sat1 zi1 jaa5 sei2, dak1 zi1 jaa5 sei2, sat1 zi1 jaa5 sang1. joek6 jaa5, kei4 sat6 gan2 jaa5, gat1 gang2 jaa5, gai1 jung1 jaa5, ci2 ling4 jaa5, si6 si4 wai4 dai3 ze2 jaa5, ho4 ho2 sing1 jin4?"
+jyutping = "gu2 zi1 zan1 jan4, dak1 zi1 jaa5 sang1, sat1 zi1 jaa5 sei2, dak1 zi1 jaa5 sei2, sat1 zi1 jaa5 sang1. joek6 jaa5, kei4 sat6 gan2 jaa5, git3 gang2 jaa5, gai1 jung1 jaa5, ci2 ling4 jaa5, si6 si4 wai4 dai3 ze2 jaa5, ho4 ho2 sing1 jin4?"
 yue = "古代嘅真人，得道就順生，失時就安死；有時佢認為獲得係死路，失去反而係生機（唔執着於世俗得失生死）。就好似藥材咁：其實烏頭（堇）、桔梗、雞頭實（雞壅）、豬苓（豕零），邊種做主藥（帝）都係睇當時病症需要而定，呢種隨時代謝嘅變化又點講得晒呢？"
 audio = "/media/zhuangzi/ch24/s076.mp3"
 
@@ -581,7 +581,7 @@ audio = "/media/zhuangzi/ch24/s078.mp3"
 [[extra.sentences]]
 id = 79
 zh = "故水之守土也審，影之守人也審，物之守物也審。故目之於明也殆，耳之於聰也殆，心之於殉也殆：凡能，其於府也殆。"
-jyutping = "gu3 seoi2 zi1 sau2 tou2 jaa5 sam2, jing2 zi1 sau2 jan4 jaa5 sam2, mat6 zi1 sau2 mat6 jaa5 sam2. gu3 muk6 zi1 jyu1 ming4 jaa5 toi5, ji5 zi1 jyu1 cung1 jaa5 toi5, sam1 zi1 jyu1 seon6 jaa5 toi5: faan4 nang4, kei4 jyu1 fu2 jaa5 toi5."
+jyutping = "gu3 seoi2 zi1 sau2 tou2 jaa5 sam2, jing2 zi1 sau2 jan4 jaa5 sam2, mat6 zi1 sau2 mat6 jaa5 sam2. gu3 muk6 zi1 jyu1 ming4 jaa5 toi5, ji5 zi1 jyu1 cung1 jaa5 toi5, sam1 zi1 jyu1 seon1 jaa5 toi5: faan4 nang4, kei4 jyu1 fu2 jaa5 toi5."
 yue = "所以水守住泥土先顯得安穩，影子守住形體先顯得不離，萬物守住各自嘅根本大道先至安寧。因此，雙眼如果一味追逐外在光色（明）就會危險，雙耳如果一味追逐外在聲響（聰）就會危險，心神如果一味殉逐外物欲念就會危險：凡係賣弄才能、向外馳求，對身體同精神府庫（府）嚟講都係非常危險嘅！"
 audio = "/media/zhuangzi/ch24/s079.mp3"
 

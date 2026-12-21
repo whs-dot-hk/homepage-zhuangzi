@@ -56,7 +56,7 @@ audio = "/media/zhuangzi/ch17/s003.mp3"
 [[extra.sentences]]
 id = 4
 zh = "北海若曰：「井蛙不可以語於海者，拘於墟也。夏蟲不可以語於冰者，篤於時也。曲士不可以語於道者，束於教也。"
-jyutping = "bak1 hoi2 joek6 jyut6: zing2 waa1 bat1 ho2 ji5 jyu6 jyu1 hoi2 ze2, keoi1 jyu1 heoi1 jaa5. haa6 cung4 bat1 ho2 ji5 jyu6 jyu1 bing1 ze2, duk1 jyu1 si4 jaa5. kuk1 si6 bat1 ho2 ji5 jyu6 jyu1 dou6 ze2, cuk1 jyu1 gaau3 jaa5."
+jyutping = "bak1 hoi2 joek6 jyut6: zeng2 waa1 bat1 ho2 ji5 jyu6 jyu1 hoi2 ze2, keoi1 jyu1 heoi1 jaa5. haa6 cung4 bat1 ho2 ji5 jyu6 jyu1 bing1 ze2, duk1 jyu1 si4 jaa5. kuk1 si6 bat1 ho2 ji5 jyu6 jyu1 dou6 ze2, cuk1 jyu1 gaau3 jaa5."
 yue = "北海若講：「對住井底嘅青蛙唔可以同佢講大海，係因為佢俾狹窄嘅住處困住；對住夏天嘅昆蟲唔可以同佢講冰雪，係因為佢受限於自己短短嘅時令；對住見識偏狹嘅讀書人（曲士）唔可以同佢講大道，係因為佢俾既有嘅教條束縛住。」"
 audio = "/media/zhuangzi/ch17/s004.mp3"
 
@@ -287,7 +287,7 @@ audio = "/media/zhuangzi/ch17/s036.mp3"
 [[extra.sentences]]
 id = 37
 zh = "北海若曰：「牛馬四足，是謂天。落馬首，穿牛鼻，是謂人。故曰：『無以人滅天，無以故滅命，無以得殉名。謹守而勿失，是謂反其真。』」"
-jyutping = "bak1 hoi2 joek6 jyut6: ngau4 maa5 sei3 zuk1, si6 wai6 tin1. lok6 maa5 sau2, cyun1 ngau4 bei6, si6 wai6 jan4. gu3 jyut6: mou4 ji5 jan4 mit6 tin1, mou4 ji5 gu3 mit6 ming6, mou4 ji5 dak1 seon6 ming4. gan2 sau2 ji4 mat6 sat1, si6 wai6 faan2 kei4 zan1."
+jyutping = "bak1 hoi2 joek6 jyut6: ngau4 maa5 sei3 zuk1, si6 wai6 tin1. lok6 maa5 sau2, cyun1 ngau4 bei6, si6 wai6 jan4. gu3 jyut6: mou4 ji5 jan4 mit6 tin1, mou4 ji5 gu3 mit6 ming6, mou4 ji5 dak1 seon1 ming4. gan2 sau2 ji4 mat6 sat1, si6 wai6 faan2 kei4 zan1."
 yue = "北海若答：「牛同馬天生有四隻腳，呢個就叫做『天』（自然）；用馬籠頭套住馬頭（落通「絡」）、用鐵環穿過牛鼻，呢個就叫做『人』（人為）。所以古語話：『唔好用人為嘅造作去毀滅天然本性，唔好用刻意嘅機心去破壞自然天命，亦唔好為咗貪得外物而犧牲自己去做虛名嘅殉葬品。謹慎守住呢點而唔令佢失落，呢個就叫做返歸自己最初嘅本真。』」"
 audio = "/media/zhuangzi/ch17/s037.mp3"
 
@@ -371,14 +371,14 @@ audio = "/media/zhuangzi/ch17/s048.mp3"
 [[extra.sentences]]
 id = 49
 zh = "公子牟隱几大息，仰天而笑曰：「子獨不聞夫埳井之蛙乎？謂東海之鼈曰：『吾樂與！"
-jyutping = "gung1 zi2 mau4 jan3 gei1 taai3 sik1, joeng5 tin1 ji4 siu3 jyut6: zi2 duk6 bat1 man4 fu4 ham2 zing2 zi1 waa1 fu4? wai6 dung1 hoi2 zi1 bit3 jyut6: ng4 lok6 jyu4!"
+jyutping = "gung1 zi2 mau4 jan3 gei1 taai3 sik1, joeng5 tin1 ji4 siu3 jyut6: zi2 duk6 bat1 man4 fu4 ham2 zeng2 zi1 waa1 fu4? wai6 dung1 hoi2 zi1 bit3 jyut6: ng4 lok6 jyu4!"
 yue = "公子牟靠住矮几深深歎咗一口氣，抬頭望天大笑住講：「你難道冇聽過嗰隻喺爛井（埳井）裡面嘅青蛙咩？佢對東海嘅大龜講：『我幾咁快樂呀！』」"
 audio = "/media/zhuangzi/ch17/s049.mp3"
 
 [[extra.sentences]]
 id = 50
 zh = "吾跳梁乎井幹之上，入休乎缺甃之崖，赴水則接掖持頤，蹶泥則沒足滅跗，還虷蟹與科斗，莫吾能若也！且夫擅一壑之水，而跨跱埳井之樂，此亦至矣。"
-jyutping = "ng4 tiu3 loeng4 fu4 zing2 gon3 zi1 soeng6, jap6 jau1 fu4 kyut3 zau3 zi1 ngaai4, fu6 seoi2 zak1 zip3 jik6 ci4 ji4, kyut3 nai4 zak1 mut6 zuk1 mit6 fu1, syun4 hon4 haai5 jyu5 fo1 dau2, mok6 ng4 nang4 joek6 jaa5! ce2 fu4 sin6 jat1 kok3 zi1 seoi2, ji4 kwaa3 zi6 ham2 zing2 zi1 lok6, ci2 jik6 zi3 ji5."
+jyutping = "ng4 tiu3 loeng4 fu4 zeng2 gon3 zi1 soeng6, jap6 jau1 fu4 kyut3 zau3 zi1 ngaai4, fu6 seoi2 zak1 zip3 jik6 ci4 ji4, kyut3 nai4 zak1 mut6 zuk1 mit6 fu1, syun4 hon4 haai5 jyu5 fo1 dau2, mok6 ng4 nang4 joek6 jaa5! ce2 fu4 sin6 jat1 kok3 zi1 seoi2, ji4 kwaa3 zi6 ham2 zeng2 zi1 lok6, ci2 jik6 zi3 ji5."
 yue = "「『我成日喺井口木欄（井幹）上面跳嚟跳去，返落去就喺殘缺嘅井壁磚邊休息；跳落水嗰陣水剛好托住我胳肋底同下巴，踩入爛泥度泥水就剛好浸過我隻腳掌同腳背；望返轉頭睇下身邊啲孑孓、蟹仔同蝌蚪，邊有邊隻及得上我咁自在呀！而且可以獨霸成個水潭，稱霸成口爛井嘅快樂，真係去到頂點喇。』」"
 audio = "/media/zhuangzi/ch17/s050.mp3"
 
@@ -392,7 +392,7 @@ audio = "/media/zhuangzi/ch17/s051.mp3"
 [[extra.sentences]]
 id = 52
 zh = "夫不為頃久推移，不以多少進退者，此亦東海之大樂也。』於是埳井之蛙聞之，適適然驚，規規然自失也。"
-jyutping = "fu4 bat1 wai6 king2 gau2 teoi1 ji4, bat1 ji5 do1 siu2 zeon3 teoi3 ze2, ci2 jik6 dung1 hoi2 zi1 daai6 lok6 jaa5. jyu1 si6 ham2 zing2 zi1 waa1 man4 zi1, sik1 sik1 jin4 ging1, kwai1 kwai1 jin4 zi6 sat1 jaa5."
+jyutping = "fu4 bat1 wai6 king2 gau2 teoi1 ji4, bat1 ji5 do1 siu2 zeon3 teoi3 ze2, ci2 jik6 dung1 hoi2 zi1 daai6 lok6 jaa5. jyu1 si6 ham2 zeng2 zi1 waa1 man4 zi1, sik1 sik1 jin4 ging1, kwai1 kwai1 jin4 zi6 sat1 jaa5."
 yue = "「『唔會因為時間短暫定長久而改變，亦唔會因為水量多定少而增減，呢種先至係東海真正偉大嘅快樂呀。』就喺呢個時候，爛井入面隻青蛙聽完之後，嚇到目瞪口呆，喺狹窄嘅空間入面茫然若失、自慚形穢。」"
 audio = "/media/zhuangzi/ch17/s052.mp3"
 
@@ -406,7 +406,7 @@ audio = "/media/zhuangzi/ch17/s053.mp3"
 [[extra.sentences]]
 id = 54
 zh = "且夫知不知論極妙之言，而自適一時之利者，是非埳井之蛙與？"
-jyutping = "ce2 fu4 zi3 bat1 zi1 leon6 gik6 miu6 zi1 jin4, ji4 zi6 sik1 jat1 si4 zi1 lei6 ze2, si6 fei1 ham2 zing2 zi1 waa1 jyu4?"
+jyutping = "ce2 fu4 zi3 bat1 zi1 leon6 gik6 miu6 zi1 jin4, ji4 zi6 sik1 jat1 si4 zi1 lei6 ze2, si6 fei1 ham2 zeng2 zi1 waa1 jyu4?"
 yue = "「而且你只係識得爭強好勝，根本唔識得探討極致玄妙嘅大道之言，淨係沾沾自喜滿足於一時口舌辯勝嘅小便宜，你呢種人咪正正就係嗰隻爛井青蛙囉？」"
 audio = "/media/zhuangzi/ch17/s054.mp3"
 

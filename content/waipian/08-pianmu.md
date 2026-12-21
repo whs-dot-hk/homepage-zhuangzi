@@ -77,7 +77,7 @@ audio = "/media/zhuangzi/ch08/s006.mp3"
 [[extra.sentences]]
 id = 7
 zh = "彼正正者，不失其性命之情，故合者不為駢，而枝者不為跂，長者不為有餘，短者不為不足。是故，鳧脛雖短，續之則憂，鶴脛雖長，斷之則悲。"
-jyutping = "bei2 zing3 zing3 ze2, bat1 sat1 kei4 sing3 ming6 zi1 cing4, gu3 hap6 ze2 bat1 wai4 pin4, ji4 zi1 ze2 bat1 wai4 kei4, coeng4 ze2 bat1 wai4 jau5 jyu4, dyun2 ze2 bat1 wai4 bat1 zuk1. si6 gu3, fu4 hing5 seoi1 dyun2, zuk6 zi1 zak1 jau1, hok6 hing5 seoi1 coeng4, tyun5 zi1 zak1 bei1."
+jyutping = "bei2 zing3 zing3 ze2, bat1 sat1 kei4 sing3 ming6 zi1 cing4, gu3 hap6 ze2 bat1 wai4 pin4, ji4 zi1 ze2 bat1 wai4 kei4, coeng4 ze2 bat1 wai4 jau5 jyu4, dyun2 ze2 bat1 wai4 bat1 zuk1. si6 gu3, fu4 hing5 seoi1 dyun2, zuk6 zi1 zak1 jau1, hok6 hing5 seoi1 coeng4, dyun6 zi1 zak1 bei1."
 yue = "嗰種真正純全合道嘅境界，係唔會失落自己天賦性命嘅真情實況。所以天生相連嘅唔算多餘連趾，天生分枝嘅唔算多出贅指，長嘅唔算多咗出嚟，短嘅亦唔算有所欠缺。因此，野鴨（鳧）嘅腳雖然短，如果硬係要幫佢駁長，佢反而會痛苦憂愁；仙鶴嘅腳雖然長，如果硬係要幫佢斬短，佢就會悲傷難過。"
 audio = "/media/zhuangzi/ch08/s007.mp3"
 
@@ -126,14 +126,14 @@ audio = "/media/zhuangzi/ch08/s013.mp3"
 [[extra.sentences]]
 id = 14
 zh = "故嘗試論之：自三代以下者，天下莫不以物易其性矣。小人則以身殉利，士則以身殉名，大夫則以身殉家，聖人則以身殉天下。"
-jyutping = "gu3 soeng4 si3 leon6 zi1: zi6 saam1 doi6 ji5 haa6 ze2, tin1 haa6 mok6 bat1 ji5 mat6 jik6 kei4 sing3 ji5. siu2 jan4 zak1 ji5 san1 seon6 lei6, si6 zak1 ji5 san1 seon6 ming4, daai6 fu1 zak1 ji5 san1 seon6 gaa1, sing3 jan4 zak1 ji5 san1 seon6 tin1 haa6."
+jyutping = "gu3 soeng4 si3 leon6 zi1: zi6 saam1 doi6 ji5 haa6 ze2, tin1 haa6 mok6 bat1 ji5 mat6 jik6 kei4 sing3 ji5. siu2 jan4 zak1 ji5 san1 seon1 lei6, si6 zak1 ji5 san1 seon1 ming4, daai6 fu1 zak1 ji5 san1 seon1 gaa1, sing3 jan4 zak1 ji5 san1 seon1 tin1 haa6."
 yue = "所以我試下咁樣評論：自從夏商周三代以後，天下人冇一個唔係用外在事物去交換同毀掉自己嘅本性。普通小人為咗私利犧牲性命（殉利），讀書人（士）為咗名聲犧牲性命，卿大夫為咗家族封邑犧牲性命，就連所謂聖人亦為咗天下社稷犧牲性命。"
 audio = "/media/zhuangzi/ch08/s014.mp3"
 
 [[extra.sentences]]
 id = 15
 zh = "故此數子者，事業不同，名聲異號，其於傷性，以身為殉，一也。臧與穀，二人相與牧羊，而俱亡其羊。問臧奚事，則挾筴讀書；問穀奚事，則博塞以遊。"
-jyutping = "gu3 ci2 sou3 zi2 ze2, si6 jip6 bat1 tung4, ming4 sing1 ji6 hou6, kei4 jyu1 soeng1 sing3, ji5 san1 wai4 seon6, jat1 jaa5. zong1 jyu5 guk1, ji6 jan4 soeng1 jyu5 muk6 joeng4, ji4 keoi1 mong4 kei4 joeng4. man6 zong1 hai4 si6, zak1 hip3 caak3 duk6 syu1; man6 guk1 hai4 si6, zak1 bok3 coi3 ji5 jau4."
+jyutping = "gu3 ci2 sou3 zi2 ze2, si6 jip6 bat1 tung4, ming4 sing1 ji6 hou6, kei4 jyu1 soeng1 sing3, ji5 san1 wai4 seon1, jat1 jaa5. zong1 jyu5 guk1, ji6 jan4 soeng1 jyu5 muk6 joeng4, ji4 keoi1 mong4 kei4 joeng4. man6 zong1 hai4 si6, zak1 hip3 caak3 duk6 syu1; man6 guk1 hai4 si6, zak1 bok3 coi3 ji5 jau4."
 yue = "所以呢幾類人，雖然做嘅事業唔同，外面得到嘅名聲稱號各異，但講到佢哋傷害本性、將自己性命陪葬進去，其實完全一樣。好似臧同穀兩個人一齊去放羊，結果兩個都唔見咗羊。問阿臧當時做緊乜，原來佢夾住竹簡（筴）喺度讀書；問阿穀當時做緊乜，原來佢喺度玩博塞賭博遊戲。"
 audio = "/media/zhuangzi/ch08/s015.mp3"
 
@@ -147,14 +147,14 @@ audio = "/media/zhuangzi/ch08/s016.mp3"
 [[extra.sentences]]
 id = 17
 zh = "二人者，所死不同，其於殘生傷性，均也，奚必伯夷之是，而盜跖之非乎？天下盡殉也。"
-jyutping = "ji6 jan4 ze2, so2 sei2 bat1 tung4, kei4 jyu1 caan4 sang1 soeng1 sing3, gwan1 jaa5, hai4 bit1 baak3 ji4 zi1 si6, ji4 dou6 zik3 zi1 fei1 fu4? tin1 haa6 zeon6 seon6 jaa5."
+jyutping = "ji6 jan4 ze2, so2 sei2 bat1 tung4, kei4 jyu1 caan4 sang1 soeng1 sing3, gwan1 jaa5, hai4 bit1 baak3 ji4 zi1 si6, ji4 dou6 zik3 zi1 fei1 fu4? tin1 haa6 zeon6 seon1 jaa5."
 yue = "佢哋兩個人送命嘅原因唔同，但講到摧殘生命、傷害本性呢一點，係完全一樣嘅，又何必一定話伯夷就啱、盜跖就錯呢？成個天下嘅人根本都係喺度為外物賣命呀！"
 audio = "/media/zhuangzi/ch08/s017.mp3"
 
 [[extra.sentences]]
 id = 18
 zh = "彼其所殉，仁義也，則俗謂之君子；其所殉，貨財也，則俗謂之小人。其殉，一也，則有君子焉，有小人焉。"
-jyutping = "bei2 kei4 so2 seon6, jan4 ji6 jaa5, zak1 zuk6 wai6 zi1 gwan1 zi2; kei4 so2 seon6, fo3 coi4 jaa5, zak1 zuk6 wai6 zi1 siu2 jan4. kei4 seon6, jat1 jaa5, zak1 jau5 gwan1 zi2 jin4, jau5 siu2 jan4 jin4."
+jyutping = "bei2 kei4 so2 seon1, jan4 ji6 jaa5, zak1 zuk6 wai6 zi1 gwan1 zi2; kei4 so2 seon1, fo3 coi4 jaa5, zak1 zuk6 wai6 zi1 siu2 jan4. kei4 seon1, jat1 jaa5, zak1 jau5 gwan1 zi2 jin4, jau5 siu2 jan4 jin4."
 yue = "嗰啲人犧牲自己去追逐嘅如果係仁義，世俗就稱呼佢做「君子」；如果佢犧牲自己去追逐嘅係財貨，世俗就稱呼佢做「小人」。明明「為外物送命」呢件事係完全一樣嘅，世人卻偏要喺入面分出咩叫君子、咩叫小人。"
 audio = "/media/zhuangzi/ch08/s018.mp3"
 

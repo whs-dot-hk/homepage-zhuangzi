@@ -49,7 +49,7 @@ audio = "/media/zhuangzi/ch13/s002.mp3"
 [[extra.sentences]]
 id = 3
 zh = "聖人之靜也，非曰「靜也善，故靜也」，萬物無足以鐃心者，故靜也。水靜，則明燭鬚眉，平中準，大匠取法焉。水靜猶明，而況精神？聖人之心，靜乎！天地之鑒也，萬物之鏡也！"
-jyutping = "sing3 jan4 zi1 zing6 jaa5, fei1 jyut6 zing6 jaa5 sin6, gu3 zing6 jaa5, maan6 mat6 mou4 zuk1 ji5 naau4 sam1 ze2, gu3 zing6 jaa5. seoi2 zing6, zak1 ming4 zuk1 sou1 mei4, ping4 zung3 zeon2, daai6 zoeng6 ceoi2 faat3 jin4. seoi2 zing6 jau4 ming4, ji4 fong3 zing1 san4? sing3 jan4 zi1 sam1, zing6 fu4! tin1 dei6 zi1 gaam3 jaa5, maan6 mat6 zi1 ging3 jaa5!"
+jyutping = "sing3 jan4 zi1 zing6 jaa5, fei1 jyut6 zing6 jaa5 sin6, gu3 zing6 jaa5, maan6 mat6 mou4 zuk1 ji5 naau4 sam1 ze2, gu3 zing6 jaa5. seoi2 zing6, zak1 ming4 zuk1 sou1 mei4, ping4 zung3 zeon2, daai6 zoeng6 ceoi2 faat3 jin4. seoi2 zing6 jau4 ming4, ji4 fong3 zing1 san4? sing3 jan4 zi1 sam1, zing6 fu4! tin1 dei6 zi1 gaam3 jaa5, maan6 mat6 zi1 geng3 jaa5!"
 yue = "聖人能夠保持安靜，並唔係因為心諗「安靜係好事，所以我先至靜」，而係外在萬物根本冇嘢足以擾亂（鐃，通「撓」）佢嘅內心，所以自然安靜。水流靜止嘅時候，就會清澈到連人嘅鬚眉都照得一清二楚，水面平直得完全合乎水平準繩，連高明嘅工匠都要攞佢做標準。水靜止尚且咁清明，更何況係人嘅精神境界呢？聖人嘅心靈實在係寧靜呀！佢正正就係照見天地嘅大明鏡、反映萬物實相嘅鏡子！"
 audio = "/media/zhuangzi/ch13/s003.mp3"
 
@@ -322,7 +322,7 @@ audio = "/media/zhuangzi/ch13/s041.mp3"
 [[extra.sentences]]
 id = 42
 zh = "老子曰：「夫道，於大不終，於小不遺，故萬物備。廣廣乎其無不容也，淵乎其不可測也。形德仁義，神之末也，非至人，孰能定之？"
-jyutping = "lou5 zi2 jyut6: fu4 dou6, jyu1 daai6 bat1 zung1, jyu1 siu2 bat1 wai4, gu3 maan6 mat6 bei6. gwong2 gwong2 fu4 kei4 mou4 bat1 jung4 jaa5, jyun1 fu4 kei4 bat1 ho2 cak1 jaa5. jing4 dak1 jan4 ji6, san4 zi1 mut6 jaa5, fei1 zi3 jan4, suk6 nang4 ding6 zi1?"
+jyutping = "lou5 zi2 jyut6: fu4 dou6, jyu1 daai6 bat1 zung1, jyu1 siu2 bat1 wai4, gu3 maan6 mat6 bei6. gwong2 gwong2 fu4 kei4 mou4 bat1 jung4 jaa5, jyun1 fu4 kei4 bat1 ho2 caak1 jaa5. jing4 dak1 jan4 ji6, san4 zi1 mut6 jaa5, fei1 zi3 jan4, suk6 nang4 ding6 zi1?"
 yue = "老子繼續講：「講到『道』，喺大嘅層面無窮無盡、冇盡頭，喺細微嘅層面亦唔會遺漏任何微塵，所以萬物都完備喺道之中。大道廣闊無邊、冇嘢容納唔到，又深邃莫測到無法估量。表現喺外在嘅法度、德行、仁義，都只係精神大道嘅枝末罷了；如果唔係得道嘅『至人』，邊個能夠穩妥安頓呢啲末節而唔被佢哋反客為主呢？"
 audio = "/media/zhuangzi/ch13/s042.mp3"
 
@@ -364,7 +364,7 @@ audio = "/media/zhuangzi/ch13/s047.mp3"
 [[extra.sentences]]
 id = 48
 zh = "桓公讀書於堂上，輪扁斲輪於堂下，釋椎鑿而上，問桓公曰：「敢問：公之所讀者，何言邪？」公曰：「聖人之言也。」曰：「聖人在乎？」"
-jyutping = "wun4 gung1 duk6 syu1 jyu1 tong4 soeng6, leon4 bin2 zoek3 leon4 jyu1 tong4 haa6, sik1 zeoi1 zok6 ji4 soeng5, man6 wun4 gung1 jyut6: gam2 man6: gung1 zi1 so2 duk6 ze2, ho4 jin4 je4? gung1 jyut6: sing3 jan4 zi1 jin4 jaa5. jyut6: sing3 jan4 zoi6 fu4?"
+jyutping = "wun4 gung1 duk6 syu1 jyu1 tong4 soeng6, leon4 bin2 zoek3 leon4 jyu1 tong4 haa6, sik1 ceoi4 zok6 ji4 soeng5, man6 wun4 gung1 jyut6: gam2 man6: gung1 zi1 so2 duk6 ze2, ho4 jin4 je4? gung1 jyut6: sing3 jan4 zi1 jin4 jaa5. jyut6: sing3 jan4 zoi6 fu4?"
 yue = "齊桓公坐喺大堂上面讀書，有個叫扁嘅車輪師傅（輪扁）喺大堂下面砍削木頭造車輪。輪扁放低鐵錘同鑿子行上大堂，問齊桓公話：「冒昧請問一句，君主你而家讀緊嘅係咩人講嘅說話呀？」桓公答話：「係聖人講嘅說話。」輪扁再問：「咁嗰啲聖人仲喺唔喺度呀？」"
 audio = "/media/zhuangzi/ch13/s048.mp3"
 

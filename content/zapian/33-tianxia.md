@@ -364,7 +364,7 @@ audio = "/media/zhuangzi/ch33/s047.mp3"
 [[extra.sentences]]
 id = 48
 zh = "以濡弱謙下為表，以空虛不毀萬物為實，關尹曰：「在己無居，形物自著。」其動若水，其靜若鏡，其應若響。芴乎若亡，寂乎若清。"
-jyutping = "ji5 jyu4 joek6 him1 haa6 wai4 biu2, ji5 hung1 heoi1 bat1 wai2 maan6 mat6 wai4 sat6, gwaan1 wan5 jyut6: zoi6 gei2 mou4 geoi1, jing4 mat6 zi6 zyu3. kei4 dung6 joek6 seoi2, kei4 zing6 joek6 ging3, kei4 jing3 joek6 hoeng2. mat6 fu4 joek6 mong4, zik6 fu4 joek6 cing1."
+jyutping = "ji5 jyu4 joek6 him1 haa6 wai4 biu2, ji5 hung1 heoi1 bat1 wai2 maan6 mat6 wai4 sat6, gwaan1 wan5 jyut6: zoi6 gei2 mou4 geoi1, jing4 mat6 zi6 zyu3. kei4 dung6 joek6 seoi2, kei4 zing6 joek6 geng3, kei4 jing3 joek6 hoeng2. fat1 fu4 joek6 mong4, zik6 fu4 joek6 cing1."
 yue = "佢哋對外表現出柔順謙卑（濡弱謙下），內裡則以空明虛靜、唔毀傷萬物為實質。關尹講過：「喺自己心內唔執著停留任何成見（在己無居），萬物嘅真實形態就會自然顯現。」佢哋嘅行動好似流水咁順暢，靜止好似明鏡咁澄澈，回應外物好似回聲咁自然；恍惚之間好似唔存在，寂靜之中好似清澈無塵。"
 audio = "/media/zhuangzi/ch33/s048.mp3"
 
@@ -511,7 +511,7 @@ audio = "/media/zhuangzi/ch33/s068.mp3"
 [[extra.sentences]]
 id = 69
 zh = "惠施不能以此自寧，散於萬物而不厭，卒以善辯為名。惜乎，惠施之才！"
-jyutping = "wai6 si1 bat1 nang4 ji5 ci2 zi6 ning4, saan3 jyu1 maan6 mat6 ji4 bat1 jim1, zeot1 ji5 sin6 bin6 wai4 ming4. sik1 fu4, wai6 si1 zi1 coi4!"
+jyutping = "wai6 si1 bat1 nang4 ji5 ci2 zi6 ning4, saan3 jyu1 maan6 mat6 ji4 bat1 jim3, zeot1 ji5 sin6 bin6 wai4 ming4. sik1 fu4, wai6 si1 zi1 coi4!"
 yue = "可惜惠施唔能夠憑此令內心安寧落嚟，反而將精神分散喺萬物細節上面而永不滿足，結果淨係落得個「擅長辯論」嘅名聲。真係可惜呀，惠施咁出色嘅才華！"
 audio = "/media/zhuangzi/ch33/s069.mp3"
 

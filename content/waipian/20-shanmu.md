@@ -49,7 +49,7 @@ audio = "/media/zhuangzi/ch20/s002.mp3"
 [[extra.sentences]]
 id = 3
 zh = "明日，弟子問於莊子曰：「昨日山中之木，以不材，得終其天年。今主人之鴈，以不材，死。先生將何處？」莊子笑曰：「周將處夫材與不材之間。"
-jyutping = "ming4 jat6, dai6 zi2 man6 jyu1 zong1 zi2 jyut6: zok6 jat6 saan1 zung1 zi1 muk6, ji5 bat1 coi4, dak1 zung1 kei4 tin1 nin4. gam1 zyu2 jan4 zi1 ngaan6, ji5 bat1 coi4, sei2. sin1 sang1 zoeng1 ho4 cyu2? zong1 zi2 siu3 jyut6: zau1 zoeng1 cyu2 fu4 coi4 jyu5 bat1 coi4 zi1 gaan1."
+jyutping = "ming4 jat6, dai6 zi2 man6 jyu1 zong1 zi2 jyut6: zok3 jat6 saan1 zung1 zi1 muk6, ji5 bat1 coi4, dak1 zung1 kei4 tin1 nin4. gam1 zyu2 jan4 zi1 ngaan6, ji5 bat1 coi4, sei2. sin1 sang1 zoeng1 ho4 cyu2? zong1 zi2 siu3 jyut6: zau1 zoeng1 cyu2 fu4 coi4 jyu5 bat1 coi4 zi1 gaan1."
 yue = "第二日，弟子問莊子話：「尋日山入面棵大樹，因為唔成材而得以安享天年；今日主人屋企隻鵝，卻因為唔成材而送命。咁老師您自己會選擇處於邊一種境地呢？」莊子笑住答：「我莊周將會處於『成材』同『不成材』之間。"
 audio = "/media/zhuangzi/ch20/s003.mp3"
 
@@ -168,7 +168,7 @@ audio = "/media/zhuangzi/ch20/s019.mp3"
 [[extra.sentences]]
 id = 20
 zh = "直木先伐，甘井先竭。子其意者，飾知以驚愚，脩身以明汙，昭昭乎如揭日月而行，故不免也。"
-jyutping = "zik6 muk6 sin1 fat6, gam1 zing2 sin1 kit3. zi2 kei4 ji3 ze2, sik1 zi3 ji5 ging1 jyu4, sau1 san1 ji5 ming4 wu1, ciu1 ciu1 fu4 jyu4 kit3 jat6 jyut6 ji4 hang4, gu3 bat1 min5 jaa5."
+jyutping = "zik6 muk6 sin1 fat6, gam1 zeng2 sin1 kit3. zi2 kei4 ji3 ze2, sik1 zi3 ji5 ging1 jyu4, sau1 san1 ji5 ming4 wu1, ciu1 ciu1 fu4 jyu4 kit3 jat6 jyut6 ji4 hang4, gu3 bat1 min5 jaa5."
 yue = "生得筆直嘅樹木總係最先俾人斬，泉水甘甜嘅水井總係最先俾人抽乾。依我看來，先生你係刻意修飾自己嘅智慧去震懾愚昧嘅人，彰顯自己嘅品行修養去襯托世人嘅污濁，成個人光芒畢露，好似高舉住太陽同月亮行路咁招搖，所以先至免唔到被圍困嘅災禍呀！"
 audio = "/media/zhuangzi/ch20/s020.mp3"
 
@@ -259,7 +259,7 @@ audio = "/media/zhuangzi/ch20/s032.mp3"
 [[extra.sentences]]
 id = 33
 zh = "今處昏上亂相之間，而欲無憊，奚可得邪？此比干之見剖心，徵也夫！」"
-jyutping = "gam1 cyu2 fan1 soeng6 lyun6 soeng3 zi1 gaan1, ji4 juk6 mou4 baai6, hai4 ho2 dak1 je4? ci2 bei2 gon1 zi1 gin3 fau2 sam1, zing1 jaa5 fu4!"
+jyutping = "gam1 cyu2 fan1 soeng6 lyun6 soeng3 zi1 gaan1, ji4 juk6 mou4 baai6, hai4 ho2 dak1 je4? ci2 bei2 gon1 zi1 gin3 pau2 sam1, zing1 jaa5 fu4!"
 yue = "而家身處昏庸國君同混亂奸相之間，仲想自己唔落魄受困，點可能做得到呢？當年忠臣比干俾商紂王剖開個心，正正就係最好嘅明證喇！」"
 audio = "/media/zhuangzi/ch20/s033.mp3"
 

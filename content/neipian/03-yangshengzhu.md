@@ -63,7 +63,7 @@ audio = "/media/zhuangzi/ch03/s004.mp3"
 [[extra.sentences]]
 id = 5
 zh = "方今之時，臣以神遇而不以目視，官知止而神欲行，依乎天理，批大郤，導大窾，因其固然，技經肯綮之未嘗，而況大軱乎？良庖歲更刀，割也。"
-jyutping = "fong1 gam1 zi1 si4, san4 ji5 san4 jyu6 ji4 bat1 ji5 muk6 si6, gun1 zi1 zi2 ji4 san4 juk6 hang4, ji1 fu4 tin1 lei5, pai1 daai6 kwik1, dou6 daai6 fun2, jan1 kei4 gu3 jin4, gei6 ging1 hang2 hing3 zi1 mei6 soeng4, ji4 fong3 daai6 gu1 fu4? loeng4 paau4 seoi3 gang1 dou1, got3 jaa5."
+jyutping = "fong1 gam1 zi1 si4, san4 ji5 san4 jyu6 ji4 bat1 ji5 muk6 si6, gun1 zi1 zi2 ji4 san4 juk6 hang4, ji1 fu4 tin1 lei5, pai1 daai6 gwik1, dou6 daai6 fun2, jan1 kei4 gu3 jin4, gei6 ging1 hang2 hing3 zi1 mei6 soeng4, ji4 fong3 daai6 gu1 fu4? loeng4 paau4 seoi3 gang1 dou1, got3 jaa5."
 yue = "去到而家呢個境界，我係用精神心意去同隻牛相接，而唔係淨係用肉眼去睇；感官知覺已經停落嚟，純粹由自然嘅神氣帶領住去運作。我順應住牛身天然嘅肌理結構，劈開大嘅骨縫（「大郤」），順勢引導刀鋒進入大嘅空隙（「大窾」），完全順應住佢本來嘅構造去落刀，就連脈絡相連嘅筋膜同肌肉結聚之處（「技經肯綮」）都從來唔會硬碰，何況係嗰啲大塊堅硬嘅骨頭（「大軱」）呢？技術好嘅廚師每年換一次刀，係因為佢哋仲係用刀去『割』肉；"
 audio = "/media/zhuangzi/ch03/s005.mp3"
 

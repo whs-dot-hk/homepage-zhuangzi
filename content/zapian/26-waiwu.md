@@ -63,7 +63,7 @@ audio = "/media/zhuangzi/ch26/s004.mp3"
 [[extra.sentences]]
 id = 5
 zh = "莊周家貧，故往貣粟於監河侯。監河侯曰：「諾。我將得邑金，將貸子三百金，可乎？」莊周忿然作色，曰：「周昨來，有中道而呼者。"
-jyutping = "zong1 zau1 gaa1 pan4, gu3 wong5 tik1 suk1 jyu1 gaam1 ho4 hau4. gaam1 ho4 hau4 jyut6: nok6. ngo5 zoeng1 dak1 jap1 gam1, zoeng1 taai3 zi2 saam1 baak3 gam1, ho2 fu4? zong1 zau1 fan5 jin4 zok3 sik1, jyut6: zau1 zok6 loi4, jau5 zung1 dou6 ji4 fu1 ze2."
+jyutping = "zong1 zau1 gaa1 pan4, gu3 wong5 tik1 suk1 jyu1 gaam1 ho4 hau4. gaam1 ho4 hau4 jyut6: nok6. ngo5 zoeng1 dak1 jap1 gam1, zoeng1 taai3 zi2 saam1 baak3 gam1, ho2 fu4? zong1 zau1 fan5 jin4 zok3 sik1, jyut6: zau1 zok3 loi4, jau5 zung1 dou6 ji4 fu1 ze2."
 yue = "莊周屋企窮困，於是去搵監河侯借米糧。監河侯滿口應承話：「好呀，等我遲啲收到封邑嘅稅款，我就借三百兩銀俾你，點睇呀？」莊周聽完嬲到即刻變臉，講話：「我尋日過嚟嗰陣，聽到馬路中間有把聲喺度大叫救命。"
 audio = "/media/zhuangzi/ch26/s005.mp3"
 

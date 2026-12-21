@@ -35,21 +35,21 @@ a = "唔係叫人躺平逃避責任！莊子講「無用之用」，係反對將
 [[extra.sentences]]
 id = 1
 zh = "北冥有魚，其名為鯤。鯤之大，不知其幾千里也，化而為鳥，其名為鵬。鵬之背，不知其幾千里也，怒而飛，其翼若垂天之雲。"
-jyutping = "bak1 ming4 jau5 jyu4, kei4 ming4 wai4 kwan1. kwan1 zi1 daai6, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, faa3 ji4 wai4 niu5, kei4 ming4 wai4 paang4. paang4 zi1 bui3, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, nou6 ji4 fei1, kei4 jik6 joek6 seoi4 tin1 zi1 wan4."
+jyutping = "bak1 ming5 jau5 jyu4, kei4 ming4 wai4 kwan1. kwan1 zi1 daai6, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, faa3 ji4 wai4 niu5, kei4 ming4 wai4 paang4. paang4 zi1 bui3, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, nou6 ji4 fei1, kei4 jik6 joek6 seoi4 tin1 zi1 wan4."
 yue = "北海（幽暗深邃嘅極北大海）有條大魚，名叫做「鯤」。條鯤究竟有幾大？真係唔知有幾千里長，後來佢變化成一隻大鳥，名叫做「鵬」。隻鵬嘅背脊唔知有幾千里闊，當佢振奮起飛嗰陣，對翼大到就好似掛喺天邊嘅雲彩咁。"
 audio = "/media/zhuangzi/ch01/s001.mp3"
 
 [[extra.sentences]]
 id = 2
 zh = "是鳥也，海運，則將徙於南冥。南冥者，天池也。齊諧者，志怪者也。"
-jyutping = "si6 niu5 jaa5, hoi2 wan6, zak1 zoeng1 saai2 jyu1 naam4 ming4. naam4 ming4 ze2, tin1 ci4 jaa5. cai4 haai4 ze2, zi3 gwaai3 ze2 jaa5."
+jyutping = "si6 niu5 jaa5, hoi2 wan6, zak1 zoeng1 saai2 jyu1 naam4 ming5. naam4 ming5 ze2, tin1 ci4 jaa5. cai4 haai4 ze2, zi3 gwaai3 ze2 jaa5."
 yue = "呢隻大鵬鳥，每逢大海捲起巨浪大風，就會遷徙去南海。南海呢，就係天然形成嘅大天池。《齊諧》呢本書，係專門記載奇聞怪事嘅。"
 audio = "/media/zhuangzi/ch01/s002.mp3"
 
 [[extra.sentences]]
 id = 3
 zh = "諧之言曰：「鵬之徙於南冥也，水擊三千里，摶扶搖而上者九萬里，去以六月息者也。」野馬也，塵埃也，生物之以息相吹也。天之蒼蒼，其正色邪？"
-jyutping = "haai4 zi1 jin4 jyut6: paang4 zi1 saai2 jyu1 naam4 ming4 jaa5, seoi2 gik1 saam1 cin1 lei5, tyun4 fu4 jiu4 ji4 soeng5 ze2 gau2 maan6 lei5, heoi3 ji5 luk6 jyut6 sik1 ze2 jaa5. je5 maa5 jaa5, can4 oi1 jaa5, sang1 mat6 zi1 ji5 sik1 soeng1 ceoi1 jaa5. tin1 zi1 cong1 cong1, kei4 zing3 sik1 je4?"
+jyutping = "haai4 zi1 jin4 jyut6: paang4 zi1 saai2 jyu1 naam4 ming5 jaa5, seoi2 gik1 saam1 cin1 lei5, tyun4 fu4 jiu4 ji4 soeng5 ze2 gau2 maan6 lei5, heoi3 ji5 luk6 jyut6 sik1 ze2 jaa5. je5 maa5 jaa5, can4 oi1 jaa5, sang1 mat6 zi1 ji5 sik1 soeng1 ceoi1 jaa5. tin1 zi1 cong1 cong1, kei4 zing3 sik1 je4?"
 yue = "《齊諧》入面講：「當大鵬遷徙去南海嗰陣，對翼拍擊水面激起三千里浪花，借住由下而上盤旋嘅狂風（扶搖）直衝上九萬里高空，乘住六月嘅大風先飛去（亦有解作要飛足六個月先停低唞氣）。」空中飄浮嘅春季水氣（「野馬」，好似野馬奔馳咁）同埋微塵，都係萬物用氣息互相吹拂而成。個天望落藍湛湛咁，呢隻係咪佢真正原本嘅顏色呢？"
 audio = "/media/zhuangzi/ch01/s003.mp3"
 
@@ -91,7 +91,7 @@ audio = "/media/zhuangzi/ch01/s008.mp3"
 [[extra.sentences]]
 id = 9
 zh = "朝菌不知晦朔，蟪蛄不知春秋。此小年也。楚之南有冥靈者，以五百歲為春，五百歲為秋；上古有大椿者，以八千歲為春，八千歲為秋。"
-jyutping = "ziu1 kwan2 bat1 zi1 fui3 sok3, wai6 gu1 bat1 zi1 ceon1 cau1. ci2 siu2 nin4 jaa5. co2 zi1 naam4 jau5 ming4 ling4 ze2, ji5 ng5 baak3 seoi3 wai4 ceon1, ng5 baak3 seoi3 wai4 cau1; soeng6 gu2 jau5 daai6 ceon1 ze2, ji5 baat3 cin1 seoi3 wai4 ceon1, baat3 cin1 seoi3 wai4 cau1."
+jyutping = "ziu1 kwan2 bat1 zi1 fui3 sok3, wai6 gu1 bat1 zi1 ceon1 cau1. ci2 siu2 nin4 jaa5. co2 zi1 naam4 jau5 ming5 ling4 ze2, ji5 ng5 baak3 seoi3 wai4 ceon1, ng5 baak3 seoi3 wai4 cau1; soeng6 gu2 jau5 daai6 ceon1 ze2, ji5 baat3 cin1 seoi3 wai4 ceon1, baat3 cin1 seoi3 wai4 cau1."
 yue = "朝生暮死嘅朝菌，活唔過一日，根本唔知道一個月入面有月初（朔）同月末（晦）；夏天存活嘅蟪蛄（夏蟬），壽命不過一季，唔知道一年入面有春同秋。呢啲就係壽命短促。楚國南面有一隻叫「冥靈」嘅神龜（或神樹），以五百年為一個春天，五百年為一個秋天；上古仲有一棵叫「大椿」嘅巨樹，以八千年為一個春天，八千年為一個秋天。"
 audio = "/media/zhuangzi/ch01/s009.mp3"
 
@@ -105,21 +105,21 @@ audio = "/media/zhuangzi/ch01/s010.mp3"
 [[extra.sentences]]
 id = 11
 zh = "湯之問棘也是已。窮髮之北，有冥海者，天池也。有魚焉，其廣數千里，未有知其脩者，其名為鯤。"
-jyutping = "tong1 zi1 man6 gik1 jaa5 si6 ji5. kung4 faat3 zi1 bak1, jau5 ming4 hoi2 ze2, tin1 ci4 jaa5. jau5 jyu4 jin4, kei4 gwong2 sou3 cin1 lei5, mei6 jau5 zi1 kei4 sau1 ze2, kei4 ming4 wai4 kwan1."
+jyutping = "tong1 zi1 man6 gik1 jaa5 si6 ji5. kung4 faat3 zi1 bak1, jau5 ming5 hoi2 ze2, tin1 ci4 jaa5. jau5 jyu4 jin4, kei4 gwong2 sou3 cin1 lei5, mei6 jau5 zi1 kei4 sau1 ze2, kei4 ming4 wai4 kwan1."
 yue = "商湯當年問大夫夏革（棘）嘅對話，都係講緊呢件事啦。喺連草木都唔生嘅極北荒涼之地（窮髮之北），有個幽深大海，就係天然形成嘅天池。入面有條大魚，闊度都有幾千里，根本冇人知佢究竟有幾長，條魚名叫做「鯤」。"
 audio = "/media/zhuangzi/ch01/s011.mp3"
 
 [[extra.sentences]]
 id = 12
 zh = "有鳥焉，其名為鵬，背若太山，翼若垂天之雲，摶扶搖羊角而上者九萬里，絕雲氣，負青天，然後圖南，且適南冥也。斥鴳笑之曰：「彼且奚適也？"
-jyutping = "jau5 niu5 jin4, kei4 ming4 wai4 paang4, bui3 joek6 taai3 saan1, jik6 joek6 seoi4 tin1 zi1 wan4, tyun4 fu4 jiu4 joeng4 gok3 ji4 soeng5 ze2 gau2 maan6 lei5, zyut6 wan4 hei3, fu6 cing1 tin1, jin4 hau6 tou4 naam4, ce2 sik1 naam4 ming4 jaa5. cik1 aan3 siu3 zi1 jyut6: bei2 ce2 hai4 sik1 jaa5?"
+jyutping = "jau5 niu5 jin4, kei4 ming4 wai4 paang4, bui3 joek6 taai3 saan1, jik6 joek6 seoi4 tin1 zi1 wan4, tyun4 fu4 jiu4 joeng4 gok3 ji4 soeng5 ze2 gau2 maan6 lei5, zyut6 wan4 hei3, fu6 cing1 tin1, jin4 hau6 tou4 naam4, ce2 sik1 naam4 ming5 jaa5. cik1 aan3 siu3 zi1 jyut6: bei2 ce2 hai4 sik1 jaa5?"
 yue = "嗰度又有一隻大鳥，名叫做「鵬」，背脊大到好似泰山咁，對翼就好似垂掛喺天邊嘅雲彩，佢借住好似羊角咁螺旋上升嘅大旋風（羊角）直飛上九萬里高空，穿破雲層，背負青天，然後計畫南飛，準備前往南海。池沼草叢邊嘅小雀（斥鴳）見到大笑話：「佢究竟想去邊度呀？"
 audio = "/media/zhuangzi/ch01/s012.mp3"
 
 [[extra.sentences]]
 id = 13
 zh = "我騰躍而上，不過數仞而下，翺翔蓬蒿之間，此亦飛之至也。而彼且奚適也？」此小大之辯也。"
-jyutping = "ngo5 tang4 joek3 ji4 soeng5, bat1 gwo3 sou3 jan6 ji4 haa6, ngou4 coeng4 pung4 hou1 zi1 gaan1, ci2 jik6 fei1 zi1 zi3 jaa5. ji4 bei2 ce2 hai4 sik1 jaa5? ci2 siu2 daai6 zi1 bin6 jaa5."
+jyutping = "ngo5 tang4 joek6 ji4 soeng5, bat1 gwo3 sou3 jan6 ji4 haa6, ngou4 coeng4 pung4 hou1 zi1 gaan1, ci2 jik6 fei1 zi1 zi3 jaa5. ji4 bei2 ce2 hai4 sik1 jaa5? ci2 siu2 daai6 zi1 bin6 jaa5."
 yue = "我用力一跳飛起，只不過飛幾丈高就降返落嚟，喺野草蓬蒿之間自由飛舞，呢個已經係飛翔嘅極致啦！到底佢仲想去邊度吖？」呢啲就係「小」同「大」境界嘅分別。"
 audio = "/media/zhuangzi/ch01/s013.mp3"
 
@@ -217,7 +217,7 @@ audio = "/media/zhuangzi/ch01/s026.mp3"
 [[extra.sentences]]
 id = 27
 zh = "惠子謂莊子曰：「魏王貽我大瓠之種，我樹之成，而實五石。以盛水漿，其堅不能自舉也。剖之以為瓢，則瓠落無所容。"
-jyutping = "wai6 zi2 wai6 zong1 zi2 jyut6: ngai6 wong4 ji4 ngo5 daai6 wu4 zi1 zung2, ngo5 syu6 zi1 sing4, ji4 sat6 ng5 daam3. ji5 sing4 seoi2 zoeng1, kei4 gin1 bat1 nang4 zi6 geoi2 jaa5. fau2 zi1 ji5 wai4 piu4, zak1 wok6 lok6 mou4 so2 jung4."
+jyutping = "wai6 zi2 wai6 zong1 zi2 jyut6: ngai6 wong4 ji4 ngo5 daai6 wu4 zi1 zung2, ngo5 syu6 zi1 sing4, ji4 sat6 ng5 daam3. ji5 sing4 seoi2 zoeng1, kei4 gin1 bat1 nang4 zi6 geoi2 jaa5. pau2 zi1 ji5 wai4 piu4, zak1 wok6 lok6 mou4 so2 jung4."
 yue = "惠施對莊子話：「魏王送咗啲大葫蘆種子畀我，我種大咗佢，結出嚟嘅果實有成五石容量咁大。如果用佢嚟裝水同漿液，佢個殼唔夠硬淨，根本承受唔起自己咁重嘅水分（會裂開）；如果將佢一刀劈開做水瓢，又扁平空闊到乜嘢都兜唔起。"
 audio = "/media/zhuangzi/ch01/s027.mp3"
 
@@ -266,7 +266,7 @@ audio = "/media/zhuangzi/ch01/s033.mp3"
 [[extra.sentences]]
 id = 34
 zh = "今夫犛牛，其大若垂天之雲，此能為大矣，而不能執鼠。今子有大樹，患其無用，何不樹之於無何有之鄉，廣莫之野，彷徨乎無為其側，逍遙乎寢臥其下？"
-jyutping = "gam1 fu4 mou4 ngau4, kei4 daai6 joek6 seoi4 tin1 zi1 wan4, ci2 nang4 wai4 daai6 ji5, ji4 bat1 nang4 zap1 syu2. gam1 zi2 jau5 daai6 syu6, waan6 kei4 mou4 jung6, ho4 bat1 syu6 zi1 jyu1 mou4 ho4 jau5 zi1 hoeng1, gwong2 mok6 zi1 je5, pong4 wong4 fu4 mou4 wai4 kei4 zak1, siu1 jiu4 fu4 cam2 ngo6 kei4 haa6?"
+jyutping = "gam1 fu4 lei4 ngau4, kei4 daai6 joek6 seoi4 tin1 zi1 wan4, ci2 nang4 wai4 daai6 ji5, ji4 bat1 nang4 zap1 syu2. gam1 zi2 jau5 daai6 syu6, waan6 kei4 mou4 jung6, ho4 bat1 syu6 zi1 jyu1 mou4 ho4 jau5 zi1 hoeng1, gwong2 mok6 zi1 je5, pong4 wong4 fu4 mou4 wai4 kei4 zak1, siu1 jiu4 fu4 cam2 ngo6 kei4 haa6?"
 yue = "反觀隻龐大嘅犛牛，個身大到好似垂掛天邊嘅雲彩咁，佢勝在形體夠大，但係就捉唔到老鼠。而家你有棵大樹，竟然嫌佢冇用，點解唔將佢種喺乜嘢功利都冇嘅自由境地（無何有之鄉）、空曠無邊嘅原野之中？你可以無所事事咁喺樹邊悠閒踱步，逍遙自在咁喺樹蔭底下訓個好覺。"
 audio = "/media/zhuangzi/ch01/s034.mp3"
 

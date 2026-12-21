@@ -483,7 +483,7 @@ audio = "/media/zhuangzi/ch22/s064.mp3"
 [[extra.sentences]]
 id = 65
 zh = "夫知遇而不知所不遇，知能能而不能所不能，無知無能者，固人之所不免也。夫務免乎人之所不免者，豈不亦悲哉！至言去言，至為去為。齊知之所知，則淺矣。」"
-jyutping = "fu4 zi1 jyu6 ji4 bat1 zi1 so2 bat1 jyu6, zi1 nang4 nang4 ji4 bat1 nang4 so2 bat1 nang4, mou4 zi1 mou4 nang4 ze2, gu3 jan4 zi1 so2 bat1 min5 jaa5. fu4 mou6 min5 fu4 jan4 zi1 so2 bat1 min5 ze2, hei2 bat1 jik6 bei1 zoi1! zi3 jin4 heoi2 jin4, zi3 wai4 heoi2 wai4. cai4 zi3 zi1 so2 zi1, zak1 cin2 ji5."
+jyutping = "fu4 zi1 jyu6 ji4 bat1 zi1 so2 bat1 jyu6, zi1 nang4 nang4 ji4 bat1 nang4 so2 bat1 nang4, mou4 zi1 mou4 nang4 ze2, gu3 jan4 zi1 so2 bat1 min5 jaa5. fu4 mou6 min5 fu4 jan4 zi1 so2 bat1 min5 ze2, hei2 bat1 jik6 bei1 zoi1! zi3 jin4 heoi3 jin4, zi3 wai4 heoi3 wai4. cai4 zi3 zi1 so2 zi1, zak1 cin2 ji5."
 yue = "人只係知道自己遇見過嘅嘢，唔知道自己未曾遇見過嘅嘢；只係懂得做能力範圍內嘅事，做唔到能力以外嘅事；『有所不知、有所不能』，本來就係人無辦法避免嘅局限。嗰啲偏偏千方百計想逃避人所難免嘅局限嘅人，豈唔係更加可悲咩！所以最高明嘅言論係捨棄言語（至言去言），最高明嘅作為係捨棄造作（至為去為）。如果一定要用有限嘅心智去劃一衡量自己所知嘅世界，咁就實在太膚淺喇！」"
 audio = "/media/zhuangzi/ch22/s065.mp3"
 

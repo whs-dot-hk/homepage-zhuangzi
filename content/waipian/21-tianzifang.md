@@ -371,7 +371,7 @@ audio = "/media/zhuangzi/ch21/s048.mp3"
 [[extra.sentences]]
 id = 49
 zh = "若然者，其神，經乎大山而無介，入乎淵泉而不濡，處卑細而不憊，充滿天地。既以為人，己愈有。」"
-jyutping = "joek6 jin4 ze2, kei4 san4, ging1 fu4 daai6 saan1 ji4 mou4 gaai3, jap6 fu4 jyun1 cyun4 ji4 bat1 jyu4, cyu2 bei1 sai3 ji4 bat1 bei6, cung1 mun5 tin1 dei6. gei3 ji5 wai6 jan4, gei2 jyu6 jau5."
+jyutping = "joek6 jin4 ze2, kei4 san4, ging1 fu4 daai6 saan1 ji4 mou4 gaai3, jap6 fu4 jyun1 cyun4 ji4 bat1 jyu4, cyu2 bei1 sai3 ji4 bat1 baai6, cung1 mun5 tin1 dei6. gei3 ji5 wai6 jan4, gei2 jyu6 jau5."
 yue = "達到呢種境界嘅人，佢嘅精神穿透大山都冇阻礙隔閡，潛入深水淵泉都唔會沾濕，身處卑微細小嘅位置都唔會疲困衰敗，德性充塞天地之間。越係奉獻幫助別人，自己就越加富足充實。」"
 audio = "/media/zhuangzi/ch21/s049.mp3"
 

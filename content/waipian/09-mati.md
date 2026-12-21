@@ -63,7 +63,7 @@ audio = "/media/zhuangzi/ch09/s004.mp3"
 [[extra.sentences]]
 id = 5
 zh = "吾意善治天下者不然。彼民有常性，織而衣，耕而食，是謂同德；一而不黨，命曰天放。故至德之世，其行塡塡，其視顚顚。"
-jyutping = "ng4 ji3 sin6 zi6 tin1 haa6 ze2 bat1 jin4. bei2 man4 jau5 soeng4 sing3, zik1 ji4 ji3, gang1 ji4 sik6, si6 wai6 tung4 dak1; jat1 ji4 bat1 dong2, ming6 jyut6 tin1 fong3. gu3 zi3 dak1 zi1 sai3, kei4 hang4 tin4 tin4, kei4 si6 din1 din1."
+jyutping = "ng4 ji3 sin6 zi6 tin1 haa6 ze2 bat1 jin4. bei2 man4 jau5 soeng4 sing3, zik1 ji4 ji3, gaang1 ji4 sik6, si6 wai6 tung4 dak1; jat1 ji4 bat1 dong2, ming6 jyut6 tin1 fong3. gu3 zi3 dak1 zi1 sai3, kei4 hang4 tin4 tin4, kei4 si6 din1 din1."
 yue = "我認為真正識得治理天下嘅人並唔會咁做。百姓本身有恆常自然嘅天性，自己織布就有衫著，自己耕田就有飯食，呢種人我共通嘅自然生活就叫做「同德」；大家渾然一體而唔會結黨偏私，就叫做「天放」（順應天然、唔加拘束）。所以喺道德最醇厚嘅「至德之世」，人們行路步履穩重安詳（塡塡，音田），眼神專一質樸、唔機巧張望（顚顚）。"
 audio = "/media/zhuangzi/ch09/s005.mp3"
 

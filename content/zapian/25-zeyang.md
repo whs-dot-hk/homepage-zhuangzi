@@ -49,7 +49,7 @@ audio = "/media/zhuangzi/ch25/s002.mp3"
 [[extra.sentences]]
 id = 3
 zh = "夫夷節之為人也，無德而有知，不自許，以之神其交，固顚冥乎富貴之地，非相助以德，相助消也。夫凍者假衣於春，暍者反冬乎冷風。"
-jyutping = "fu4 ji4 zit3 zi1 wai4 jan4 jaa5, mou4 dak1 ji4 jau5 zi3, bat1 zi6 heoi2, ji5 zi1 san4 kei4 gaau1, gu3 din1 ming4 fu4 fu3 gwai3 zi1 dei6, fei1 soeng1 zo6 ji5 dak1, soeng1 zo6 siu1 jaa5. fu4 dung3 ze2 gaa2 ji1 jyu1 ceon1, hot3 ze2 faan2 dung1 fu4 laang5 fung1."
+jyutping = "fu4 ji4 zit3 zi1 wai4 jan4 jaa5, mou4 dak1 ji4 jau5 zi3, bat1 zi6 heoi2, ji5 zi1 san4 kei4 gaau1, gu3 din1 ming5 fu4 fu3 gwai3 zi1 dei6, fei1 soeng1 zo6 ji5 dak1, soeng1 zo6 siu1 jaa5. fu4 dung3 ze2 gaa2 ji1 jyu1 ceon1, hot3 ze2 faan2 dung1 fu4 laang5 fung1."
 yue = "夷節呢個人呀，冇乜德行但係有啲小聰明，唔肯安守本分（或：唔敢只靠自己），靠住呢啲機巧去搞到自己啲交際好似好神秘咁，本來就沉迷喺富貴權勢嘅地方，佢同人來往唔係靠德行互相扶助，而係互相消耗正氣。其實凍親嘅人會自然喺春天搵返暖和，中暑嘅人自然會嚮往冬天嘅涼風（比喻人有真需要自然會歸附有真德嘅人，唔使靠機心去促成）。"
 audio = "/media/zhuangzi/ch25/s003.mp3"
 
@@ -105,7 +105,7 @@ audio = "/media/zhuangzi/ch25/s010.mp3"
 [[extra.sentences]]
 id = 11
 zh = "冉相氏得其環中以隨成，與物無終無始，無幾無時。日與物化者，一不化者也，闔嘗舍之？夫師天而不得師天，與物皆殉，其以為事也，若之何？"
-jyutping = "jim5 soeng3 si6 dak1 kei4 waan4 zung1 ji5 ceoi4 sing4, jyu5 mat6 mou4 zung1 mou4 ci2, mou4 gei2 mou4 si4. jat6 jyu5 mat6 faa3 ze2, jat1 bat1 faa3 ze2 jaa5, hap6 soeng4 se2 zi1? fu4 si1 tin1 ji4 bat1 dak1 si1 tin1, jyu5 mat6 gaai1 seon6, kei4 ji5 wai4 si6 jaa5, joek6 zi1 ho4?"
+jyutping = "jim5 soeng3 si6 dak1 kei4 waan4 zung1 ji5 ceoi4 sing4, jyu5 mat6 mou4 zung1 mou4 ci2, mou4 gei2 mou4 si4. jat6 jyu5 mat6 faa3 ze2, jat1 bat1 faa3 ze2 jaa5, hap6 soeng4 se2 zi1? fu4 si1 tin1 ji4 bat1 dak1 si1 tin1, jyu5 mat6 gaai1 seon1, kei4 ji5 wai4 si6 jaa5, joek6 zi1 ho4?"
 yue = "上古帝王冉相氏得到道樞「環中」嘅奧妙，從而順應萬物自然生成，同萬物一樣冇終結亦冇開始，唔受時間長短（無幾無時）所限制。每日同萬物一齊變化嘅，正正係背後嗰個始終唔變嘅「一」（大道），點解唔試下放低執著融入其中呢？如果口講話效法自然（師天），卻唔識得真正點樣順應自然，反而同外物一齊追逐殉身，將呢啲當成正事嚟做，咁又點算好呢？"
 audio = "/media/zhuangzi/ch25/s011.mp3"
 
@@ -231,14 +231,14 @@ audio = "/media/zhuangzi/ch25/s028.mp3"
 [[extra.sentences]]
 id = 29
 zh = "長梧封人問子牢曰：「君為政焉，勿鹵莽；治民焉，勿滅裂。昔予為禾，耕而鹵莽之，則其實亦鹵莽而報予；芸而滅裂之，其實亦滅裂而報予。"
-jyutping = "coeng4 ng4 fung1 jan4 man6 zi2 lou4 jyut6: gwan1 wai4 zing3 jin4, mat6 lou5 mong5; zi6 man4 jin4, mat6 mit6 lit6. sik1 jyu4 wai4 wo4, gang1 ji4 lou5 mong5 zi1, zak1 kei4 sat6 jik6 lou5 mong5 ji4 bou3 jyu4; wan4 ji4 mit6 lit6 zi1, kei4 sat6 jik6 mit6 lit6 ji4 bou3 jyu4."
+jyutping = "coeng4 ng4 fung1 jan4 man6 zi2 lou4 jyut6: gwan1 wai4 zing3 jin4, mat6 lou5 mong5; zi6 man4 jin4, mat6 mit6 lit6. sik1 jyu4 wai4 wo4, gaang1 ji4 lou5 mong5 zi1, zak1 kei4 sat6 jik6 lou5 mong5 ji4 bou3 jyu4; wan4 ji4 mit6 lit6 zi1, kei4 sat6 jik6 mit6 lit6 ji4 bou3 jyu4."
 yue = "長梧呢個地方嘅守邊官員（封人）問子牢（即孔子弟子琴牢）話：「你治理政事嗰陣，千祈唔好粗心大意、敷衍草率（鹵莽）；管理百姓嗰陣，千祈唔好殘暴胡亂、唔顧條理（滅裂）。以前我種禾，耕田嗰陣如果求其草率，啲穀實收成亦會乾癟草率咁回報我；除草嗰陣如果亂嚟唔仔細，啲收成亦會稀稀落落咁回報我。"
 audio = "/media/zhuangzi/ch25/s029.mp3"
 
 [[extra.sentences]]
 id = 30
 zh = "予來年變齊，深其耕而熟耰之，其禾繁以滋，予終年厭飧。」莊子聞之，曰：「今人之治其形，理其心，多有似封人之所謂，遁其天，離其性，滅其情，亡其神，以眾為故。"
-jyutping = "jyu4 loi4 nin4 bin3 cai4, sam1 kei4 gang1 ji4 suk6 jau1 zi1, kei4 wo4 faan4 ji5 zi1, jyu4 zung1 nin4 jim3 syun1. zong1 zi2 man4 zi1, jyut6: gam1 jan4 zi1 zi6 kei4 jing4, lei5 kei4 sam1, do1 jau5 ci5 fung1 jan4 zi1 so2 wai6, deon6 kei4 tin1, lei4 kei4 sing3, mit6 kei4 cing4, mong4 kei4 san4, ji5 zung3 wai4 gu3."
+jyutping = "jyu4 loi4 nin4 bin3 cai4, sam1 kei4 gaang1 ji4 suk6 jau1 zi1, kei4 wo4 faan4 ji5 zi1, jyu4 zung1 nin4 jim3 syun1. zong1 zi2 man4 zi1, jyut6: gam1 jan4 zi1 zi6 kei4 jing4, lei5 kei4 sam1, do1 jau5 ci5 fung1 jan4 zi1 so2 wai6, deon6 kei4 tin1, lei4 kei4 sing3, mit6 kei4 cing4, mong4 kei4 san4, ji5 zung3 wai4 gu3."
 yue = "我第二年改變咗耕作方法（變齊），深深咁犁田，再仔細咁耙平覆土（熟耰），結果啲禾苗生得又茂盛又滋潤，我成年都食到飽飽滿滿（厭飧）。」莊子聽到之後感歎話：「依家啲人保養身體、調理內心，好多都似足長梧封人所講嘅粗疏毛病——背離自然天道、偏離自己本性、熄滅真情、喪失精神，仲將世俗大眾嘅做法當成理所當然（以眾為故）。"
 audio = "/media/zhuangzi/ch25/s030.mp3"
 
@@ -364,7 +364,7 @@ audio = "/media/zhuangzi/ch25/s047.mp3"
 [[extra.sentences]]
 id = 48
 zh = "時有終始，世有變化，禍福淳淳；至有所拂者，而有所宜；自殉殊面，有所正者，有所差；比于大澤，百材皆度；觀乎大山，木石同壇。此之謂丘里之言。」"
-jyutping = "si4 jau5 zung1 ci2, sai3 jau5 bin3 faa3, wo6 fuk1 seon4 seon4; zi3 jau5 so2 fat1 ze2, ji4 jau5 so2 ji4; zi6 seon6 syu4 min6, jau5 so2 zing3 ze2, jau5 so2 caa1; bei2 jyu1 daai6 zaak6, baak3 coi4 gaai1 dou6; gun1 fu4 daai6 saan1, muk6 sek6 tung4 taan4. ci2 zi1 wai6 jau1 lei5 zi1 jin4."
+jyutping = "si4 jau5 zung1 ci2, sai3 jau5 bin3 faa3, wo6 fuk1 seon4 seon4; zi3 jau5 so2 fat1 ze2, ji4 jau5 so2 ji4; zi6 seon1 syu4 min6, jau5 so2 zing3 ze2, jau5 so2 caa1; bei2 jyu1 daai6 zaak6, baak3 coi4 gaai1 dou6; gun1 fu4 daai6 saan1, muk6 sek6 tung4 taan4. ci2 zi1 wai6 jau1 lei5 zi1 jin4."
 yue = "時間有終結同開始，世事不斷變化，禍同福好似流水咁循環流動（淳淳）；某件事睇嚟違逆呢邊，喺另一邊卻啱啱好合適；人人各自追逐唔同方向，喺某個角度睇係正確嘅，換個角度睇可能就出咗差錯；好似一片大沼澤地，各種大大小小嘅木材都可以喺度生長成材；望下嗰座大山，樹木同石頭都共同生長喺同一塊山坡高壇上面。呢啲就叫做兼收並蓄、通達變化嘅『丘里之言』。」"
 audio = "/media/zhuangzi/ch25/s048.mp3"
 

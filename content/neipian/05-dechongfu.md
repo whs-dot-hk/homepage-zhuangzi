@@ -98,7 +98,7 @@ audio = "/media/zhuangzi/ch05/s009.mp3"
 [[extra.sentences]]
 id = 10
 zh = "申徒嘉，介者也，而與鄭子產同師於伯昏無人。子產謂申徒嘉曰：「我先出則子止，子先出則我止。」其明日，又與合堂同席而坐。"
-jyutping = "san1 tou4 gaa1, gaai3 ze2 jaa5, ji4 jyu5 zing6 zi2 caan2 tung4 si1 jyu1 baak3 fan1 mou4 jan4. zi2 caan2 wai6 san1 tou4 gaa1 jyut6: ngo5 sin1 ceot1 zak1 zi2 zi2, zi2 sin1 ceot1 zak1 ngo5 zi2. kei4 ming4 jat6, jau6 jyu5 hap6 tong4 tung4 zik6 ji4 zo6."
+jyutping = "san1 tou4 gaa1, gaai3 ze2 jaa5, ji4 jyu5 zeng6 zi2 caan2 tung4 si1 jyu1 baak3 fan1 mou4 jan4. zi2 caan2 wai6 san1 tou4 gaa1 jyut6: ngo5 sin1 ceot1 zak1 zi2 zi2, zi2 sin1 ceot1 zak1 ngo5 zi2. kei4 ming4 jat6, jau6 jyu5 hap6 tong4 tung4 zik6 ji4 zo6."
 yue = "申徒嘉係個斷咗一隻腳嘅人，同鄭國嘅執政大臣子產一齊拜高人伯昏無人做老師。子產嫌同受刑人並列失禮，就對申徒嘉講：「如果我先行出門口，你就留低避一避；如果你先行出門口，我就留低避一避。」點知到第二日，兩個人又喺同一間學堂、同一張席上面並排坐埋一齊。"
 audio = "/media/zhuangzi/ch05/s010.mp3"
 

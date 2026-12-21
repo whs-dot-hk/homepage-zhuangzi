@@ -84,7 +84,7 @@ audio = "/media/zhuangzi/ch10/s007.mp3"
 [[extra.sentences]]
 id = 8
 zh = "昔者龍逢斬，比干剖，萇弘肔，子胥靡，故四子之賢，而身不免乎戮。故跖之徒，問於跖曰：「盜亦有道乎？」跖曰：「何適而無有道邪？"
-jyutping = "sik1 ze2 lung4 fung4 zaam2, bei2 gon1 fau2, coeng4 wang4 ci2, zi2 seoi1 mei5, gu3 sei3 zi2 zi1 jin4, ji4 san1 bat1 min5 fu4 luk6. gu3 zik3 zi1 tou4, man6 jyu1 zik3 jyut6: dou6 jik6 jau5 dou6 fu4? zik3 jyut6: ho4 sik1 ji4 mou4 jau5 dou6 je4?"
+jyutping = "sik1 ze2 lung4 fung4 zaam2, bei2 gon1 pau2, coeng4 wang4 ci2, zi2 seoi1 mei5, gu3 sei3 zi2 zi1 jin4, ji4 san1 bat1 min5 fu4 luk6. gu3 zik3 zi1 tou4, man6 jyu1 zik3 jyut6: dou6 jik6 jau5 dou6 fu4? zik3 jyut6: ho4 sik1 ji4 mou4 jau5 dou6 je4?"
 yue = "以前夏朝賢臣關龍逢被斬頭，商朝比干被剖開胸膛挖心，周朝萇弘被剖腸裂屍（肔），吳國伍子胥死後屍身被棄於江中爛碎（靡）；呢四位咁賢德忠直嘅人，自己都難逃被殺戮嘅下場。所以大盜盜跖嘅手下問盜跖話：「做賊係咪都有一套門道架？」盜跖答佢哋話：「去到邊一行會冇門道規矩呀？"
 audio = "/media/zhuangzi/ch10/s008.mp3"
 
@@ -210,7 +210,7 @@ audio = "/media/zhuangzi/ch10/s025.mp3"
 [[extra.sentences]]
 id = 26
 zh = "上誠好知而無道，則天下大亂矣。何以知其然邪？夫弓弩、畢弋、機變之知多，則鳥亂於上矣；鉤餌、罔罟、罾笱之知多，則魚亂於水矣；削格、羅落、罝罘之知多，則獸亂於澤矣；知詐漸毒、頡滑堅白、解垢同異之變多，則俗惑於辯矣。"
-jyutping = "soeng6 sing4 hou3 zi3 ji4 mou4 dou6, zak1 tin1 haa6 daai6 lyun6 ji5. ho4 ji5 zi1 kei4 jin4 je4? fu4 gung1 nou5, bat1 jik6, gei1 bin3 zi1 zi3 do1, zak1 niu5 lyun6 jyu1 soeng6 ji5; ngau1 nei6, mong5 gu2, zang1 gau2 zi1 zi3 do1, zak1 jyu4 lyun6 jyu1 seoi2 ji5; soek3 gaak3, lo4 lok6, ze1 fau4 zi1 zi3 do1, zak1 sau3 lyun6 jyu1 zaak6 ji5; zi3 zaa3 zim6 duk6, kit3 gwat1 gin1 baak6, gaai2 gau3 tung4 ji6 zi1 bin3 do1, zak1 zuk6 waak6 jyu1 bin6 ji5."
+jyutping = "soeng6 sing4 hou3 zi3 ji4 mou4 dou6, zak1 tin1 haa6 daai6 lyun6 ji5. ho4 ji5 zi1 kei4 jin4 je4? fu4 gung1 nou5, bat1 jik6, gei1 bin3 zi1 zi3 do1, zak1 niu5 lyun6 jyu1 soeng6 ji5; ngau1 nei6, mong5 gu2, zang1 gau2 zi1 zi3 do1, zak1 jyu4 lyun6 jyu1 seoi2 ji5; soek3 gaak3, lo4 lok6, ze1 fau4 zi1 zi3 do1, zak1 sau3 lyun6 jyu1 zaak6 ji5; zi3 zaa3 zim6 duk6, git3 gwat1 gin1 baak6, gaai2 gau3 tung4 ji6 zi1 bin3 do1, zak1 zuk6 waak6 jyu1 bin6 ji5."
 yue = "統治者如果真係鍾意賣弄智巧而唔守自然大道，天下就會大亂。點解知道係咁呀？只要弓箭、捕鳥網、帶繩射鳥箭（畢弋）呢類機關機巧越多，雀仔喺天上就會驚慌亂飛；魚鈎魚餌、漁網魚籠（罔罟、罾笱）呢類捕魚機巧越多，魚類喺水入面就會驚擾混亂；木樁陷阱、羅網獸網（削格、羅落、罝罘）呢類捕獸機巧越多，野獸喺山澤就會驚恐亂竄；同樣道理，用智巧欺詐去互相浸染毒害（知詐漸毒）、又或者搞出好似名家咁狡辯曲折嘅「離堅白」、「合同異」花招（頡滑堅白、解垢同異）越多，世俗人心就會俾詭辯徹底搞到暈頭轉向。"
 audio = "/media/zhuangzi/ch10/s026.mp3"
 

@@ -63,7 +63,7 @@ audio = "/media/zhuangzi/ch28/s004.mp3"
 [[extra.sentences]]
 id = 5
 zh = "舜以天下讓善卷，善卷曰：「余立於宇宙之中，冬日衣皮毛，夏日衣葛絺，春耕種，形足以勞動，秋收斂，身足以休食，日出而作，日入而息，逍遙於天地之間，而心意自得。"
-jyutping = "seon3 ji5 tin1 haa6 joeng6 sin6 gyun2, sin6 gyun2 jyut6: jyu4 laap6 jyu1 jyu5 zau6 zi1 zung1, dung1 jat6 ji3 pei4 mou4, haa6 jat6 ji3 got3 ci1, ceon1 gang1 zung3, jing4 zuk1 ji5 lou4 dung6, cau1 sau1 lim5, san1 zuk1 ji5 jau1 sik6, jat6 ceot1 ji4 zok3, jat6 jap6 ji4 sik1, siu1 jiu4 jyu1 tin1 dei6 zi1 gaan1, ji4 sam1 ji3 zi6 dak1."
+jyutping = "seon3 ji5 tin1 haa6 joeng6 sin6 gyun2, sin6 gyun2 jyut6: jyu4 laap6 jyu1 jyu5 zau6 zi1 zung1, dung1 jat6 ji3 pei4 mou4, haa6 jat6 ji3 got3 ci1, ceon1 gaang1 zung3, jing4 zuk1 ji5 lou4 dung6, cau1 sau1 lim5, san1 zuk1 ji5 jau1 sik6, jat6 ceot1 ji4 zok3, jat6 jap6 ji4 sik1, siu1 jiu4 jyu1 tin1 dei6 zi1 gaan1, ji4 sam1 ji3 zi6 dak1."
 yue = "舜想將天下讓畀善卷，善卷話：「我立身處世喺宇宙之間，冬天著皮草大衣，夏天著粗細葛麻布衫；春天耕田播種，身體氣力足夠應付勞動；秋天收割貯藏，足夠令身體休息同溫飽；日出就出去耕作，日落就返嚟休息，喺天地之間逍遙自在，心入面自得其樂。"
 audio = "/media/zhuangzi/ch28/s005.mp3"
 
@@ -168,14 +168,14 @@ audio = "/media/zhuangzi/ch28/s019.mp3"
 [[extra.sentences]]
 id = 20
 zh = "故若顏闔者，真惡富貴也。故曰：「道之真，以治身；其緒餘，以為國家；其土苴，以治天下。」"
-jyutping = "gu3 joek6 ngaan4 hap6 ze2, zan1 wu3 fu3 gwai3 jaa5. gu3 jyut6: dou6 zi1 zan1, ji5 zi6 san1; kei4 seoi5 jyu4, ji5 wai4 gwok3 gaa1; kei4 tou2 zaa2, ji5 zi6 tin1 haa6."
+jyutping = "gu3 joek6 ngaan4 hap6 ze2, zan1 wu3 fu3 gwai3 jaa5. gu3 jyut6: dou6 zi1 zan1, ji5 zi6 san1; kei4 seoi5 jyu4, ji5 wai4 gwok3 gaa1; kei4 tou2 zeoi1, ji5 zi6 tin1 haa6."
 yue = "所以好似顏闔呢類人，先至係真正打從心底厭惡世俗富貴嘅人。所以古人話：「大道最真實嘅本質，係用嚟修養自身生命；佢剩餘落嚟嘅枝節，先至用嚟治理國家；至於佢最微不足道嘅泥土渣滓，先至用嚟統治天下。」"
 audio = "/media/zhuangzi/ch28/s020.mp3"
 
 [[extra.sentences]]
 id = 21
 zh = "由此觀之，帝王之功，聖人之餘事也，非所以完身養生也。今世俗之君子，多危身棄生以殉物，豈不悲哉？凡聖人之動作也，必察其所以之，與其所以為。"
-jyutping = "jau4 ci2 gun1 zi1, dai3 wong4 zi1 gung1, sing3 jan4 zi1 jyu4 si6 jaa5, fei1 so2 ji5 jyun4 san1 joeng5 sang1 jaa5. gam1 sai3 zuk6 zi1 gwan1 zi2, do1 ngai4 san1 hei3 sang1 ji5 seon6 mat6, hei2 bat1 bei1 zoi1? faan4 sing3 jan4 zi1 dung6 zok3 jaa5, bit1 caat3 kei4 so2 ji5 zi1, jyu5 kei4 so2 ji5 wai4."
+jyutping = "jau4 ci2 gun1 zi1, dai3 wong4 zi1 gung1, sing3 jan4 zi1 jyu4 si6 jaa5, fei1 so2 ji5 jyun4 san1 joeng5 sang1 jaa5. gam1 sai3 zuk6 zi1 gwan1 zi2, do1 ngai4 san1 hei3 sang1 ji5 seon1 mat6, hei2 bat1 bei1 zoi1? faan4 sing3 jan4 zi1 dung6 zok3 jaa5, bit1 caat3 kei4 so2 ji5 zi1, jyu5 kei4 so2 ji5 wai4."
 yue = "由呢度睇嚟，建立帝王嘅豐功偉業，只不過係聖人順帶做嘅餘事，並唔係用嚟保全身體、養護生命嘅方法。但今日世俗所謂嘅君子，好多都冒住危及自身、捨棄性命嘅風險去為外物賣命，豈唔係好可悲咩？凡係聖人嘅一舉一動，必定會審察清楚件事去向何方（目的），以及自己做呢件事嘅真正動機（依據）。"
 audio = "/media/zhuangzi/ch28/s021.mp3"
 
@@ -189,7 +189,7 @@ audio = "/media/zhuangzi/ch28/s022.mp3"
 [[extra.sentences]]
 id = 23
 zh = "子列子窮，容貌有飢色。客有言之於鄭子陽者，曰：「列御寇，蓋有道之士也，居君之國而窮，君無乃為不好士乎？」鄭子陽卽令官遺之粟。"
-jyutping = "zi2 lit6 zi2 kung4, jung4 maau6 jau5 gei1 sik1. haak3 jau5 jin4 zi1 jyu1 zing6 zi2 joeng4 ze2, jyut6: lit6 jyu6 kau3, goi3 jau5 dou6 zi1 si6 jaa5, geoi1 gwan1 zi1 gwok3 ji4 kung4, gwan1 mou4 naai5 wai4 bat1 hou3 si6 fu4? zing6 zi2 joeng4 zik1 ling6 gun1 wai6 zi1 suk1."
+jyutping = "zi2 lit6 zi2 kung4, jung4 maau6 jau5 gei1 sik1. haak3 jau5 jin4 zi1 jyu1 zeng6 zi2 joeng4 ze2, jyut6: lit6 jyu6 kau3, goi3 jau5 dou6 zi1 si6 jaa5, geoi1 gwan1 zi1 gwok3 ji4 kung4, gwan1 mou4 naai5 wai4 bat1 hou3 si6 fu4? zeng6 zi2 joeng4 zik1 ling6 gun1 wai6 zi1 suk1."
 yue = "列子（列禦寇）生活好窮困，面上甚至露出一副捱餓嘅菜色。有位門客就同鄭國執政大臣子陽講：「列禦寇係一位有道之士呀，住喺你管治嘅國家竟然窮成咁，你唔通唔怕人哋話你唔識愛惜賢士咩？」鄭子陽聽完即刻下令官員送一批糧食去畀佢。"
 audio = "/media/zhuangzi/ch28/s023.mp3"
 
@@ -315,7 +315,7 @@ audio = "/media/zhuangzi/ch28/s040.mp3"
 [[extra.sentences]]
 id = 41
 zh = "孔子愀然變容，曰：「善哉，回之意！丘聞之：『知足者，不以利自累也。審自得者，失之而不懼。行脩於內者，無位而不怍。』"
-jyutping = "hung2 zi2 ciu2 jin4 bin3 jung4, jyut6: sin6 zoi1, wui4 zi1 ji3! jau1 man4 zi1: zi1 zuk1 ze2, bat1 ji5 lei6 zi6 leoi6 jaa5. sam2 zi6 dak1 ze2, sat1 zi1 ji4 bat1 geoi6. hang6 sau1 jyu1 noi6 ze2, mou4 wai6 ji4 bat1 zok3."
+jyutping = "hung2 zi2 ciu2 jin4 bin3 jung4, jyut6: sin6 zoi1, wui4 zi1 ji3! jau1 man4 zi1: zi1 zuk1 ze2, bat1 ji5 lei6 zi6 leoi6 jaa5. sam2 zi6 dak1 ze2, sat1 zi1 ji4 bat1 geoi6. hang6 sau1 jyu1 noi6 ze2, mou4 wai6 ji4 bat1 zok6."
 yue = "孔子聽完神情肅然動容，讚歎話：「講得好呀，阿回嘅志向！我孔丘聽過呢句話：『識得知足嘅人，唔會畀身外利祿拖累自己；真正明白內心自得之樂嘅人，就算失去外物都唔會恐懼；德行修養喺內心紮實嘅人，就算冇官位都唔會覺得慚愧。』"
 audio = "/media/zhuangzi/ch28/s041.mp3"
 
@@ -350,7 +350,7 @@ audio = "/media/zhuangzi/ch28/s045.mp3"
 [[extra.sentences]]
 id = 46
 zh = "孔子窮於陳、蔡之間，七日不火食，藜羹不糝，顏色甚憊，而弦歌於室。顏回擇菜。"
-jyutping = "hung2 zi2 kung4 jyu1 can4, coi3 zi1 gaan1, cat1 jat6 bat1 fo2 sik6, lai4 gang1 bat1 sam2, ngaan4 sik1 sam6 bei6, ji4 jin4 go1 jyu1 sat1. ngaan4 wui4 zaak6 coi3."
+jyutping = "hung2 zi2 kung4 jyu1 can4, coi3 zi1 gaan1, cat1 jat6 bat1 fo2 sik6, lai4 gang1 bat1 sam2, ngaan4 sik1 sam6 baai6, ji4 jin4 go1 jyu1 sat1. ngaan4 wui4 zaak6 coi3."
 yue = "孔子同弟子喺陳國、蔡國之間被困，連續七日冇生火煮飯食，只係用野菜煲湯，連半粒米碎都冇，大家餓到面色非常疲憊，但孔子依然喺屋入面彈琴唱歌，顏回就喺旁邊執拾野菜。"
 audio = "/media/zhuangzi/ch28/s046.mp3"
 
@@ -364,7 +364,7 @@ audio = "/media/zhuangzi/ch28/s047.mp3"
 [[extra.sentences]]
 id = 48
 zh = "君子之無恥也，若此乎？」顏回無以應，入告孔子。孔子推琴，喟然而歎曰：「由與賜，細人也！召而來，吾語之。」子路、子貢入。"
-jyutping = "gwan1 zi2 zi1 mou4 ci2 jaa5, joek6 ci2 fu4? ngaan4 wui4 mou4 ji5 jing3, jap6 gou3 hung2 zi2. hung2 zi2 teoi1 kam4, wai3 jin4 ji4 taan3 jyut6: jau4 jyu5 ci3, sai3 jan4 jaa5! ziu6 ji4 loi4, ng4 jyu6 zi1. zi2 lou6, zi2 gung3 jap6."
+jyutping = "gwan1 zi2 zi1 mou4 ci2 jaa5, joek6 ci2 fu4? ngaan4 wui4 mou4 ji5 jing3, jap6 gou3 hung2 zi2. hung2 zi2 teoi1 kam4, wai2 jin4 ji4 taan3 jyut6: jau4 jyu5 ci3, sai3 jan4 jaa5! ziu6 ji4 loi4, ng4 jyu6 zi1. zi2 lou6, zi2 gung3 jap6."
 yue = "讀書人（君子）唔知羞恥同唔識時務，居然去到呢個地步咩？」顏回聽完唔知點答，就入屋將件事話畀孔子知。孔子推開把琴，長歎一聲話：「仲由（子路）同端木賜（子貢），真係見識淺陋、氣量狹小嘅人呀！叫佢哋入嚟，我同佢哋講清楚。」於是子路同子貢就入咗屋。"
 audio = "/media/zhuangzi/ch28/s048.mp3"
 

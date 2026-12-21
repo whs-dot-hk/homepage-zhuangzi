@@ -119,7 +119,7 @@ audio = "/media/zhuangzi/ch11/s012.mp3"
 [[extra.sentences]]
 id = 13
 zh = "人心，排下而進上，上下囚殺，淖約柔乎剛彊，廉劌彫琢，其熱焦火，其寒凝冰，其疾俛仰之間而再撫四海之外，其居也淵而靜，其動也縣而天。"
-jyutping = "jan4 sam1, paai4 haa6 ji4 zeon3 soeng5, soeng6 haa6 cau4 saat3, naau6 joek3 jau4 fu4 gong1 koeng4, lim4 gwai3 diu1 doek3, kei4 jit6 ziu1 fo2, kei4 hon4 jing4 bing1, kei4 zat6 fu2 joeng5 zi1 gaan1 ji4 zoi3 fu2 sei3 hoi2 zi1 ngoi6, kei4 geoi1 jaa5 jyun1 ji4 zing6, kei4 dung6 jaa5 jyun4 ji4 tin1."
+jyutping = "jan4 sam1, paai4 haa6 ji4 zeon3 soeng5, soeng6 haa6 cau4 saat3, coek3 joek3 jau4 fu4 gong1 koeng4, lim4 gwai3 diu1 doek3, kei4 jit6 ziu1 fo2, kei4 hon4 jing4 bing1, kei4 zat6 fu2 joeng5 zi1 gaan1 ji4 zoi3 fu2 sei3 hoi2 zi1 ngoi6, kei4 geoi1 jaa5 jyun1 ji4 zing6, kei4 dung6 jaa5 jyun4 ji4 tin1."
 yue = "人心呢樣嘢，俾人壓低就沉落沮喪，俾人推捧就向上冒進，喺呢種升沉起伏之中受盡囚禁同扼殺；有時溫順柔和起嚟，比剛強嘅嘢仲要柔韌；有時尖刻鋒利起嚟，就好似利刃彫琢咁傷人；佢發熱嗰陣就好似燒焦嘅烈火，佢冰冷嗰陣就好似凝結嘅寒冰；佢轉動得極快，一低頭一抬頭之間已經嚟回撫遍四海之外；佢靜止嗰陣好似深淵咁沉靜，佢一發動就高懸升上九天之上。"
 audio = "/media/zhuangzi/ch11/s013.mp3"
 
@@ -224,7 +224,7 @@ audio = "/media/zhuangzi/ch11/s027.mp3"
 [[extra.sentences]]
 id = 28
 zh = "廣成子曰：「來，余語汝：彼其物無窮，而人皆以為終；彼其物無測，而人皆以為極。"
-jyutping = "gwong2 sing4 zi2 jyut6: loi4, jyu4 jyu6 jyu5: bei2 kei4 mat6 mou4 kung4, ji4 jan4 gaai1 ji5 wai4 zung1; bei2 kei4 mat6 mou4 cak1, ji4 jan4 gaai1 ji5 wai4 gik6."
+jyutping = "gwong2 sing4 zi2 jyut6: loi4, jyu4 jyu6 jyu5: bei2 kei4 mat6 mou4 kung4, ji4 jan4 gaai1 ji5 wai4 zung1; bei2 kei4 mat6 mou4 caak1, ji4 jan4 gaai1 ji5 wai4 gik6."
 yue = "廣成子話：「過嚟，我同你講：大道呢樣嘢本來無窮無盡，但世人都以為佢有盡頭；大道本來深不可測，但世人都以為佢有極限。"
 audio = "/media/zhuangzi/ch11/s028.mp3"
 
@@ -273,7 +273,7 @@ audio = "/media/zhuangzi/ch11/s034.mp3"
 [[extra.sentences]]
 id = 35
 zh = "鴻蒙曰：「浮遊不知所求，猖狂不知所往，遊者鞅掌，以觀無妄。朕又何知？」雲將曰：「朕也自以為猖狂，而民隨予所往。"
-jyutping = "hung4 mung4 jyut6: fau4 jau4 bat1 zi1 so2 kau4, coeng1 kwong4 bat1 zi1 so2 wong5, jau4 ze2 joeng1 zoeng2, ji5 gun1 mou4 mong5. zam6 jau6 ho4 zi1? wan4 zoeng3 jyut6: zam6 jaa5 zi6 ji5 wai4 coeng1 kwong4, ji4 man4 ceoi4 jyu4 so2 wong5."
+jyutping = "hung4 mung4 jyut6: fau4 jau4 bat1 zi1 so2 kau4, coeng1 kwong4 bat1 zi1 so2 wong5, jau4 ze2 joeng2 zoeng2, ji5 gun1 mou4 mong5. zam6 jau6 ho4 zi1? wan4 zoeng3 jyut6: zam6 jaa5 zi6 ji5 wai4 coeng1 kwong4, ji4 man4 ceoi4 jyu4 so2 wong5."
 yue = "鴻蒙話：「隨處漫遊而唔知有乜嘢好追求，無心任性咁行而唔知去邊度，逍遙自得咁各自奔走（鞅掌），靜觀萬物純真自然嘅樣貌（無妄），我又邊有乜嘢要知道呢？」雲將話：「我都自以為可以無心自適咁行，但係啲百姓總係跟住我去呀。"
 audio = "/media/zhuangzi/ch11/s035.mp3"
 
@@ -294,7 +294,7 @@ audio = "/media/zhuangzi/ch11/s037.mp3"
 [[extra.sentences]]
 id = 38
 zh = "汝徒處無為，而物自化。墮爾形體，吐爾聰明，倫與物忘，大同乎涬溟。解心釋神，莫然無魂。"
-jyutping = "jyu5 tou4 cyu2 mou4 wai4, ji4 mat6 zi6 faa3. fai1 ji5 jing4 tai2, tou3 ji5 cung1 ming4, leon4 jyu5 mat6 mong4, daai6 tung4 fu4 hang6 ming4. gaai2 sam1 sik1 san4, mok6 jin4 mou4 wan4."
+jyutping = "jyu5 tou4 cyu2 mou4 wai4, ji4 mat6 zi6 faa3. fai1 ji5 jing4 tai2, tou3 ji5 cung1 ming4, leon4 jyu5 mat6 mong4, daai6 tung4 fu4 hang6 ming5. gaai2 sam1 sik1 san4, mok6 jin4 mou4 wan4."
 yue = "你只管安處於無為之境，萬物自然就會自我化育。忘卻毀棄你對身體形骸嘅執著，吐棄你嘅聰明機巧，將人倫差別同外物界線一齊忘記晒，同宇宙元氣混茫一片融為一體（大同乎涬溟）。解開思慮心機，放開精神執著，寂靜淡漠到好似冇晒魂魄意識咁。"
 audio = "/media/zhuangzi/ch11/s038.mp3"
 

@@ -175,7 +175,7 @@ audio = "/media/zhuangzi/ch06/s020.mp3"
 [[extra.sentences]]
 id = 21
 zh = "狶韋氏得之，以挈天地；伏戲得之，以襲氣母；維斗得之，終古不忒；日月得之，終古不息；堪坏得之，以襲崐崘；馮夷得之，以遊大川；"
-jyutping = "hei1 wai5 si6 dak1 zi1, ji5 kit3 tin1 dei6; fuk6 hei1 dak1 zi1, ji5 zaap6 hei3 mou5; wai4 dau2 dak1 zi1, zung1 gu2 bat1 tik1; jat6 jyut6 dak1 zi1, zung1 gu2 bat1 sik1; ham1 pui1 dak1 zi1, ji5 zaap6 kwan1 leon4; pang4 ji4 dak1 zi1, ji5 jau4 daai6 cyun1;"
+jyutping = "hei1 wai4 si6 dak1 zi1, ji5 kit3 tin1 dei6; fuk6 hei1 dak1 zi1, ji5 zaap6 hei3 mou5; wai4 dau2 dak1 zi1, zung1 gu2 bat1 tik1; jat6 jyut6 dak1 zi1, zung1 gu2 bat1 sik1; ham1 pui1 dak1 zi1, ji5 zaap6 kwan1 leon4; pang4 ji4 dak1 zi1, ji5 jau4 daai6 cyun1;"
 yue = "狶韋氏領悟咗大道，用佢嚟提領整理天地萬物；伏羲氏得到大道，用佢嚟契合宇宙元氣本源；北斗星得到大道，萬古以嚟運行都毫無差錯；太陽同月亮得到大道，千秋萬代運作不息；神明堪坏得到大道，得以守護管理崑崙山；河神馮夷得到大道，得以暢遊黃河大川；"
 audio = "/media/zhuangzi/ch06/s021.mp3"
 
@@ -259,7 +259,7 @@ audio = "/media/zhuangzi/ch06/s032.mp3"
 [[extra.sentences]]
 id = 33
 zh = "曲僂發背，上有五管，頤隱於齊，肩高於頂，句贅指天，陰陽之氣有沴。其心閒而無事，跰𨇤而鑑于井，曰：「嗟乎！夫造物者又將以予為此拘拘也！」"
-jyutping = "kuk1 leoi5 faat3 bui3, soeng6 jau5 ng5 gun2, ji4 jan2 jyu1 ci4, gin1 gou1 jyu1 ding2, ngau1 zeoi6 zi2 tin1, jam1 joeng4 zi1 hei3 jau5 leoi6. kei4 sam1 haan4 ji4 mou4 si6, pin4 sin1 ji4 gaam3 jyu1 zing2, jyut6: ze1 fu4! fu4 zou6 mat6 ze2 jau6 zoeng1 ji5 jyu4 wai4 ci2 keoi1 keoi1 jaa5!"
+jyutping = "kuk1 leoi5 faat3 bui3, soeng6 jau5 ng5 gun2, ji4 jan2 jyu1 ci4, gin1 gou1 jyu1 ding2, ngau1 zeoi6 zi2 tin1, jam1 joeng4 zi1 hei3 jau5 leoi6. kei4 sam1 haan4 ji4 mou4 si6, pin4 sin1 ji4 gaam3 jyu1 zeng2, jyut6: ze1 fu4! fu4 zou6 mat6 ze2 jau6 zoeng1 ji5 jyu4 wai4 ci2 keoi1 keoi1 jaa5!"
 yue = "（原來子輿生到）背脊嚴重彎曲駝起，五臟腧穴向上突現，下巴幾乎埋咗入去肚臍（「齊」同臍）度，膊頭高過個頭頂，頭頸彎到連後腦髮髻都指住個天，體內陰陽之氣嚴重失調紊亂。但係佢內心依然安閒坦然、當冇事發生過一樣，拐下拐下咁行去井邊照水睇自己個樣，讚嘆話：「嘩！造物主竟然又將我整成咁樣攣縮畸形嘅模樣呀！」"
 audio = "/media/zhuangzi/ch06/s033.mp3"
 
@@ -294,7 +294,7 @@ audio = "/media/zhuangzi/ch06/s037.mp3"
 [[extra.sentences]]
 id = 38
 zh = "夫大塊，載我以形，勞我以生，佚我以老，息我以死，故善吾生者，乃所以善吾死也。今大冶鑄金，金踊躍，曰：『我且必為鏌鋣！』"
-jyutping = "fu4 daai6 faai3, zoi3 ngo5 ji5 jing4, lou4 ngo5 ji5 sang1, jat6 ngo5 ji5 lou5, sik1 ngo5 ji5 sei2, gu3 sin6 ng4 sang1 ze2, naai5 so2 ji5 sin6 ng4 sei2 jaa5. gam1 daai6 je5 zyu3 gam1, gam1 jung2 joek3, jyut6: ngo5 ce2 bit1 wai4 mok6 je4!"
+jyutping = "fu4 daai6 faai3, zoi3 ngo5 ji5 jing4, lou4 ngo5 ji5 sang1, jat6 ngo5 ji5 lou5, sik1 ngo5 ji5 sei2, gu3 sin6 ng4 sang1 ze2, naai5 so2 ji5 sin6 ng4 sei2 jaa5. gam1 daai6 je5 zyu3 gam1, gam1 jung2 joek6, jyut6: ngo5 ce2 bit1 wai4 mok6 je4!"
 yue = "大自然賜畀我呢副軀體嚟承載生命，用生存嚟勞碌我，用衰老嚟令我清閒安逸，用死亡嚟畀我徹底歇息；所以善待我一生嘅造化，亦正正係善待我死亡嘅力量。好比而家有個頂尖鐵匠喺度熔鑄金屬，塊金屬突然喺火爐入面彈跳起嚟嗌：『我一定要被鑄造成莫邪寶劍！』"
 audio = "/media/zhuangzi/ch06/s038.mp3"
 

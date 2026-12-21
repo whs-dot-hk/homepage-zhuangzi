@@ -98,7 +98,7 @@ audio = "/media/zhuangzi/ch29/s009.mp3"
 [[extra.sentences]]
 id = 10
 zh = "為我告之：『爾作言造語，妄稱文、武，冠枝木之冠，帶死牛之脅，多辭繆說，不耕而食，不織而衣，搖脣鼔舌，擅生是非，以迷天下之主，使天下學士不反其本，妄作孝悌，而儌倖於封侯富貴者也。"
-jyutping = "wai6 ngo5 gou3 zi1: ji5 zok3 jin4 zou6 jyu5, mong5 cing1 man4, mou5, gun3 zi1 muk6 zi1 gun1, daai3 sei2 ngau4 zi1 hip3, do1 ci4 mau6 syut3, bat1 gang1 ji4 sik6, bat1 zik1 ji4 ji3, jiu4 seon4 gu2 sit3, sin6 sang1 si6 fei1, ji5 mai4 tin1 haa6 zi1 zyu2, si2 tin1 haa6 hok6 si6 bat1 faan2 kei4 bun2, mong5 zok3 haau3 dai6, ji4 hiu1 hang6 jyu1 fung1 hau4 fu3 gwai3 ze2 jaa5."
+jyutping = "wai6 ngo5 gou3 zi1: ji5 zok3 jin4 zou6 jyu5, mong5 cing1 man4, mou5, gun3 zi1 muk6 zi1 gun1, daai3 sei2 ngau4 zi1 hip3, do1 ci4 mau6 syut3, bat1 gaang1 ji4 sik6, bat1 zik1 ji4 ji3, jiu4 seon4 gu2 sit3, sin6 sang1 si6 fei1, ji5 mai4 tin1 haa6 zi1 zyu2, si2 tin1 haa6 hok6 si6 bat1 faan2 kei4 bun2, mong5 zok3 haau3 dai6, ji4 hiu1 hang6 jyu1 fung1 hau4 fu3 gwai3 ze2 jaa5."
 yue = "你同我話佢知：『你成日編造言論，胡亂抬舉周文王、周武王，頭戴裝飾到似樹枝咁繁複嘅高帽，腰綁一條死牛皮做嘅大帶，講埋啲多餘又荒謬嘅邪說；自己唔耕田又有飯食，唔織布又有衫著，淨係靠擺弄嘴皮、搖動舌頭，隨便製造是非，用嚟迷惑天下君主，搞到天下讀書人都唔肯返歸自然本性，胡亂作啲孝悌禮法出嚟，其實都係想僥倖撈個封侯富貴啫！"
 audio = "/media/zhuangzi/ch29/s010.mp3"
 
@@ -182,7 +182,7 @@ audio = "/media/zhuangzi/ch29/s021.mp3"
 [[extra.sentences]]
 id = 22
 zh = "神農之世，臥則居居，起則于于，民知其母，不知其父，與麋鹿共處，耕而食，織而衣，無有相害之心，此至德之隆也。"
-jyutping = "san4 nung4 zi1 sai3, ngo6 zak1 geoi1 geoi1, hei2 zak1 jyu1 jyu1, man4 zi1 kei4 mou5, bat1 zi1 kei4 fu6, jyu5 mei4 luk6 gung6 cyu2, gang1 ji4 sik6, zik1 ji4 ji3, mou4 jau5 soeng1 hoi6 zi1 sam1, ci2 zi3 dak1 zi1 lung4 jaa5."
+jyutping = "san4 nung4 zi1 sai3, ngo6 zak1 geoi1 geoi1, hei2 zak1 jyu1 jyu1, man4 zi1 kei4 mou5, bat1 zi1 kei4 fu6, jyu5 mei4 luk6 gung6 cyu2, gaang1 ji4 sik6, zik1 ji4 ji3, mou4 jau5 soeng1 hoi6 zi1 sam1, ci2 zi3 dak1 zi1 lung4 jaa5."
 yue = "到咗神農氏嘅時代，大家瞓落就安穩自得，起身就從容自在；啲人只知阿媽唔知阿爸，同麋鹿一齊和平相處，自己耕田有飯食，自己織布有衫著，人與人之間完全冇互相傷害嘅心機，呢個先至係最高美德最興盛嘅時代！"
 audio = "/media/zhuangzi/ch29/s022.mp3"
 
@@ -245,7 +245,7 @@ audio = "/media/zhuangzi/ch29/s030.mp3"
 [[extra.sentences]]
 id = 31
 zh = "此四子者，無異於磔犬流豕、操瓢而乞者，皆離名輕死，不念本養壽命者也。世之所謂忠臣者，莫若王子比干、伍子胥。子胥沈江，比干剖心。"
-jyutping = "ci2 sei3 zi2 ze2, mou4 ji6 jyu1 zaak3 hyun2 lau4 ci2, cou1 piu4 ji4 hat1 ze2, gaai1 lei4 ming4 hing1 sei2, bat1 nim6 bun2 joeng5 sau6 ming6 ze2 jaa5. sai3 zi1 so2 wai6 zung1 san4 ze2, mok6 joek6 wong4 zi2 bei2 gon1, ng5 zi2 seoi1. zi2 seoi1 cam4 gong1, bei2 gon1 fau2 sam1."
+jyutping = "ci2 sei3 zi2 ze2, mou4 ji6 jyu1 zaak3 hyun2 lau4 ci2, cou1 piu4 ji4 hat1 ze2, gaai1 lei4 ming4 hing1 sei2, bat1 nim6 bun2 joeng5 sau6 ming6 ze2 jaa5. sai3 zi1 so2 wai6 zung1 san4 ze2, mok6 joek6 wong4 zi2 bei2 gon1, ng5 zi2 seoi1. zi2 seoi1 cam4 gong1, bei2 gon1 pau2 sam1."
 yue = "呢四個人（鮑焦、申徒狄、介子推、尾生）嘅死法，同嗰啲畀人車裂嘅狗、浸死沖落河嘅豬、或者拎住個瓜瓢行乞嘅乞兒有乜分別？佢哋全部都係受虛名所累而輕賤性命，完全唔識得顧念根本去保養自己嘅壽命！至於世人所講嘅忠臣，最出名莫過於王子比干同伍子胥。結果伍子胥畀人殺死拋落江，比干畀人剖開個心！"
 audio = "/media/zhuangzi/ch29/s031.mp3"
 
@@ -385,28 +385,28 @@ audio = "/media/zhuangzi/ch29/s050.mp3"
 [[extra.sentences]]
 id = 51
 zh = "名利之實，不順於理，不監於道。吾日與子訟於無約，曰：『小人殉財，君子殉名。"
-jyutping = "ming4 lei6 zi1 sat6, bat1 seon6 jyu1 lei5, bat1 gaam1 jyu1 dou6. ng4 jat6 jyu5 zi2 zung6 jyu1 mou4 joek3, jyut6: siu2 jan4 seon6 coi4, gwan1 zi2 seon6 ming4."
+jyutping = "ming4 lei6 zi1 sat6, bat1 seon6 jyu1 lei5, bat1 gaam1 jyu1 dou6. ng4 jat6 jyu5 zi2 zung6 jyu1 mou4 joek3, jyut6: siu2 jan4 seon1 coi4, gwan1 zi2 seon1 ming4."
 yue = "追逐名同利呢兩件事嘅實質，都係唔順應自然天理，亦唔符合大道嘅。我以前成日同你去無約先生（寓言中無拘無束嘅得道者）面前爭辯評理，無約先生就話：『小人為咗錢財而賠上性命，君子就為咗虛名而賠上性命；"
 audio = "/media/zhuangzi/ch29/s051.mp3"
 
 [[extra.sentences]]
 id = 52
 zh = "其所以變其情，易其性，則異矣；乃至於棄其所為，而殉其所不為，則一也。』故曰：無為小人，反殉而天；無為君子，從天之理。若枉若直，相而天極。"
-jyutping = "kei4 so2 ji5 bin3 kei4 cing4, jik6 kei4 sing3, zak1 ji6 ji5; naai5 zi3 jyu1 hei3 kei4 so2 wai4, ji4 seon6 kei4 so2 bat1 wai4, zak1 jat1 jaa5. gu3 jyut6: mou4 wai4 siu2 jan4, faan2 seon6 ji4 tin1; mou4 wai4 gwan1 zi2, cung4 tin1 zi1 lei5. joek6 wong2 joek6 zik6, soeng3 ji4 tin1 gik6."
+jyutping = "kei4 so2 ji5 bin3 kei4 cing4, jik6 kei4 sing3, zak1 ji6 ji5; naai5 zi3 jyu1 hei3 kei4 so2 wai4, ji4 seon1 kei4 so2 bat1 wai4, zak1 jat1 jaa5. gu3 jyut6: mou4 wai4 siu2 jan4, faan2 seon1 ji4 tin1; mou4 wai4 gwan1 zi2, cung4 tin1 zi1 lei5. joek6 wong2 joek6 zik6, soeng3 ji4 tin1 gik6."
 yue = "佢哋搞到改變自己真情、扭曲自己本性嘅途徑雖然唔同，但講到拋棄本來應該守住嘅本分（養生保真），而去為咗啲唔關事嘅身外物白白犧牲，呢一點係完全一樣嘅！』所以話：唔好去做貪財嘅小人，要返轉頭追隨自己嘅自然天性；亦唔好去做貪名嘅君子，要順從天然嘅道理。無論表面睇起嚟似彎定似直，都要仔細審視自己嘅自然本分準繩；"
 audio = "/media/zhuangzi/ch29/s052.mp3"
 
 [[extra.sentences]]
 id = 53
 zh = "面觀四方，與時消息。若是若非，執而圓機。獨成而意，與道徘徊。無轉而行，無成而義，將失而所為。無赴而富，無殉而成，將棄而天。"
-jyutping = "min6 gun1 sei3 fong1, jyu5 si4 siu1 sik1. joek6 si6 joek6 fei1, zap1 ji4 jyun4 gei1. duk6 sing4 ji4 ji3, jyu5 dou6 pui4 wui4. mou4 zyun3 ji4 hang6, mou4 sing4 ji4 ji6, zoeng1 sat1 ji4 so2 wai4. mou4 fu6 ji4 fu3, mou4 seon6 ji4 sing4, zoeng1 hei3 ji4 tin1."
+jyutping = "min6 gun1 sei3 fong1, jyu5 si4 siu1 sik1. joek6 si6 joek6 fei1, zap1 ji4 jyun4 gei1. duk6 sing4 ji4 ji3, jyu5 dou6 pui4 wui4. mou4 zyun3 ji4 hang6, mou4 sing4 ji4 ji6, zoeng1 sat1 ji4 so2 wai4. mou4 fu6 ji4 fu3, mou4 seon1 ji4 sing4, zoeng1 hei3 ji4 tin1."
 yue = "放眼觀察四面八方，順住時勢嘅消長變化而調整；無論世人話你啱定話你錯，都要掌握住圓通自如嘅本心樞機；自己獨立完成自己嘅真意，同大道一齊優游從容。千祈唔好夾硬扭轉自己嘅天然行止，唔好執著去立咩世俗仁義之名，否則就會失落你本來該做嘅真我；亦唔好盲目撲向富貴，唔好為咗所謂功業成就去賣命，否則就會拋棄咗自己最寶貴嘅天性。"
 audio = "/media/zhuangzi/ch29/s053.mp3"
 
 [[extra.sentences]]
 id = 54
 zh = "比干剖心，子胥抉眼，忠之禍也。直躬證父，尾生溺死，信之患也。鮑子立乾，申子不自理，廉之害也。孔子不見母，匡子不見父，義之失也。"
-jyutping = "bei2 gon1 fau2 sam1, zi2 seoi1 kyut3 ngaan5, zung1 zi1 wo6 jaa5. zik6 gung1 zing3 fu6, mei5 sang1 nik6 sei2, seon3 zi1 waan6 jaa5. baau1 zi2 laap6 gon1, san1 zi2 bat1 zi6 lei5, lim4 zi1 hoi6 jaa5. hung2 zi2 bat1 gin3 mou5, hong1 zi2 bat1 gin3 fu6, ji6 zi1 sat1 jaa5."
+jyutping = "bei2 gon1 pau2 sam1, zi2 seoi1 kyut3 ngaan5, zung1 zi1 wo6 jaa5. zik6 gung1 zing3 fu6, mei5 sang1 nik6 sei2, seon3 zi1 waan6 jaa5. baau1 zi2 laap6 gon1, san1 zi2 bat1 zi6 lei5, lim4 zi1 hoi6 jaa5. hung2 zi2 bat1 gin3 mou5, hong1 zi2 bat1 gin3 fu6, ji6 zi1 sat1 jaa5."
 yue = "比干被剖開個心，伍子胥臨死挖出對眼，呢啲都係死守『忠』字招嚟嘅災禍；直躬舉報自己老竇偷羊，尾生等女仔浸死喺橋底，呢啲係執迷『信』字招嚟嘅禍患；鮑焦企喺度抱住棵樹餓到乾死，申子唔肯替自己申辯就跳河，呢啲係拘泥『廉』字帶嚟嘅傷害；孔子忙於外事見唔到阿媽，匡章為咗順親而終身唔敢見阿爸，呢啲都係死執『義』字造成嘅過失。"
 audio = "/media/zhuangzi/ch29/s054.mp3"
 

@@ -49,7 +49,7 @@ audio = "/media/zhuangzi/ch32/s002.mp3"
 [[extra.sentences]]
 id = 3
 zh = "夫漿人，特為食羹之貨、多餘之贏，其為利也薄，其為權也輕，而猶若是，而況於萬乘之主乎，身勞於國，而知盡於事！"
-jyutping = "fu4 zoeng1 jan4, dak6 wai4 sik6 gang1 zi1 fo3, do1 jyu4 zi1 jing4, kei4 wai4 lei6 jaa5 bok6, kei4 wai4 kyun4 jaa5 hing1, ji4 jau4 joek6 si6, ji4 fong3 jyu1 maan6 sing6 zi1 zyu2 fu4, san1 lou4 jyu1 gwok3, ji4 zi3 zeon6 jyu1 si6!"
+jyutping = "fu4 zoeng1 jan4, dak6 wai4 sik6 gang1 zi1 fo3, do1 jyu4 zi1 jeng4, kei4 wai4 lei6 jaa5 bok6, kei4 wai4 kyun4 jaa5 hing1, ji4 jau4 joek6 si6, ji4 fong3 jyu1 maan6 sing6 zi1 zyu2 fu4, san1 lou4 jyu1 gwok3, ji4 zi3 zeon6 jyu1 si6!"
 yue = "「嗰啲賣湯水嘅小販，只不過係做飲食買賣、賺少少微薄餘利，佢哋圖嘅利益咁少，手上嘅權勢咁輕，都仲係咁樣巴結我；更何況係擁有一萬架兵車嘅大國君主呢！佢哋成日為國事操勞，心智都耗盡喺政務上面！"
 audio = "/media/zhuangzi/ch32/s003.mp3"
 
@@ -91,7 +91,7 @@ audio = "/media/zhuangzi/ch32/s008.mp3"
 [[extra.sentences]]
 id = 9
 zh = "鄭人緩也，呻吟裘氏之地，衹三年，而緩為儒，河潤九里，澤及三族。使其弟墨。儒墨相與辯，其父助翟。十年而緩自殺。"
-jyutping = "zing6 jan4 wun6 jaa5, san1 jam4 kau4 si6 zi1 dei6, zi2 saam1 nin4, ji4 wun6 wai4 jyu4, ho4 jeon6 gau2 lei5, zaak6 kap6 saam1 zuk6. si2 kei4 dai6 mak6. jyu4 mak6 soeng1 jyu5 bin6, kei4 fu6 zo6 dik6. sap6 nin4 ji4 wun6 zi6 saat3."
+jyutping = "zeng6 jan4 wun6 jaa5, san1 jam4 kau4 si6 zi1 dei6, zi2 saam1 nin4, ji4 wun6 wai4 jyu4, ho4 jeon6 gau2 lei5, zaak6 kap6 saam1 zuk6. si2 kei4 dai6 mak6. jyu4 mak6 soeng1 jyu5 bin6, kei4 fu6 zo6 dik6. sap6 nin4 ji4 wun6 zi6 saat3."
 yue = "鄭國有個叫「緩」嘅人，喺裘氏呢個地方日日高聲吟誦讀書，只係用咗三年時間，緩就成為咗儒家學者，名聲同恩澤好似黃河水咁滋潤到方圓九里，連父族、母族、妻族三族都沾光。佢又栽培自己細佬（翟）去學墨家。點知後尾儒家同墨家成日爭辯，佢阿爸竟然幫住細佬嗰邊。過咗十年，緩激憤到自殺死咗。"
 audio = "/media/zhuangzi/ch32/s009.mp3"
 
@@ -105,7 +105,7 @@ audio = "/media/zhuangzi/ch32/s010.mp3"
 [[extra.sentences]]
 id = 11
 zh = "夫造物者之報人也，不報其人，而報其人之天，彼故使彼。夫人以己為有以異於人，以賤其親，齊人之井飲者，相捽也，故曰：今之世皆緩也。"
-jyutping = "fu4 zou6 mat6 ze2 zi1 bou3 jan4 jaa5, bat1 bou3 kei4 jan4, ji4 bou3 kei4 jan4 zi1 tin1, bei2 gu3 si2 bei2. fu4 jan4 ji5 gei2 wai4 jau5 ji5 ji6 jyu1 jan4, ji5 zin6 kei4 can1, cai4 jan4 zi1 zing2 jam2 ze2, soeng1 zeot1 jaa5, gu3 jyut6: gam1 zi1 sai3 gaai1 wun6 jaa5."
+jyutping = "fu4 zou6 mat6 ze2 zi1 bou3 jan4 jaa5, bat1 bou3 kei4 jan4, ji4 bou3 kei4 jan4 zi1 tin1, bei2 gu3 si2 bei2. fu4 jan4 ji5 gei2 wai4 jau5 ji5 ji6 jyu1 jan4, ji5 zin6 kei4 can1, cai4 jan4 zi1 zeng2 jam2 ze2, soeng1 zeot1 jaa5, gu3 jyut6: gam1 zi1 sai3 gaai1 wun6 jaa5."
 yue = "其實造物者（大自然）回報一個人，唔係回報佢刻意造作嘅人為功勞，而係順應並回報嗰個人自身嘅天然稟賦，佢細佬本來就有學墨家嘅天性，所以造物者先至令佢成為墨家。但係啲人成日以為自己有特別本事高人一等，從而輕視自己嘅親人，就好似齊國嗰啲去同一個井打水飲嘅人，為咗爭水而互相扯住頭髮扭打一樣。所以話：而家呢個世道嘅人，個個都同緩一樣（貪天之功為己有，執著計較）！"
 audio = "/media/zhuangzi/ch32/s011.mp3"
 

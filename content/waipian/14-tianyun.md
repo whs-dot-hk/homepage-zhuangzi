@@ -56,7 +56,7 @@ audio = "/media/zhuangzi/ch14/s003.mp3"
 [[extra.sentences]]
 id = 4
 zh = "九洛之事，治成德備，監照下土，天下載之，此謂上皇。」"
-jyutping = "gau2 lok3 zi1 si6, zi6 sing4 dak1 bei6, gaam1 ziu3 haa6 tou2, tin1 haa6 zoi3 zi1, ci2 wai6 soeng6 wong4."
+jyutping = "gau2 lok6 zi1 si6, zi6 sing4 dak1 bei6, gaam1 ziu3 haa6 tou2, tin1 haa6 zoi3 zi1, ci2 wai6 soeng6 wong4."
 yue = "按照『九洛』（《洛書》九疇之法度，或九州洛邑之政教）嘅法則行事，政績成功、德行完備，猶如日月般照臨天下蒼生，天下百姓都會擁戴佢，呢啲就叫做『上皇』（最尊貴嘅古帝王）。」"
 audio = "/media/zhuangzi/ch14/s004.mp3"
 
@@ -427,7 +427,7 @@ audio = "/media/zhuangzi/ch14/s056.mp3"
 [[extra.sentences]]
 id = 57
 zh = "性不可易，命不可變，時不可止，道不可壅。苟得於道，無自而不可；失焉者，無自而可。」孔子不出，三月復見，曰：「丘得之矣。"
-jyutping = "sing3 bat1 ho2 jik6, ming6 bat1 ho2 bin3, si4 bat1 ho2 zi2, dou6 bat1 ho2 jung1. gau2 dak1 jyu1 dou6, mou4 zi6 ji4 bat1 ho2; sat1 jin4 ze2, mou4 zi6 ji4 ho2. hung2 zi2 bat1 ceot1, saam1 jyut6 fuk6 gin3, jyut6: jau1 dak1 zi1 ji5."
+jyutping = "sing3 bat1 ho2 jik6, ming6 bat1 ho2 bin3, si4 bat1 ho2 zi2, dou6 bat1 ho2 jung2. gau2 dak1 jyu1 dou6, mou4 zi6 ji4 bat1 ho2; sat1 jin4 ze2, mou4 zi6 ji4 ho2. hung2 zi2 bat1 ceot1, saam1 jyut6 fuk6 gin3, jyut6: jau1 dak1 zi1 ji5."
 yue = "萬物嘅本性係唔可以強行改變嘅，天命係唔可以扭轉嘅，時代潮流係唔可以攔阻嘅，大道係唔可以堵塞嘅。如果真正領悟到大道，咁無論點樣做都無往而不利；如果迷失咗大道，咁點做都行唔通。」孔子返去之後三個月唔出門口閉關反思，三個月後再見老子，話：「我孔丘終於領悟到喇。"
 audio = "/media/zhuangzi/ch14/s057.mp3"
 

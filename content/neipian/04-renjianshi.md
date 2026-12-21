@@ -63,7 +63,7 @@ audio = "/media/zhuangzi/ch04/s004.mp3"
 [[extra.sentences]]
 id = 5
 zh = "且若亦知夫德之所蕩，而知之所為出乎哉？德蕩乎名，知出乎爭。名也者，相軋也；知也者，爭之器也。二者凶器，非所以盡行也。"
-jyutping = "ce2 joek6 jik6 zi1 fu4 dak1 zi1 so2 dong6, ji4 zi3 zi1 so2 wai6 ceot1 fu4 zoi1? dak1 dong6 fu4 ming4, zi3 ceot1 fu4 zang1. ming4 jaa5 ze2, soeng1 aat3 jaa5; zi3 jaa5 ze2, zang1 zi1 hei3 jaa5. ji6 ze2 hung1 hei3, fei1 so2 ji5 zeon6 hang4 jaa5."
+jyutping = "ce2 joek6 jik6 zi1 fu4 dak1 zi1 so2 dong6, ji4 zi3 zi1 so2 wai6 ceot1 fu4 zoi1? dak1 dong6 fu4 ming4, zi3 ceot1 fu4 zang1. ming4 jaa5 ze2, soeng1 zaat3 jaa5; zi3 jaa5 ze2, zang1 zi1 hei3 jaa5. ji6 ze2 hung1 hei3, fei1 so2 ji5 zeon6 hang4 jaa5."
 yue = "「而且你又知唔知道，人嘅德行點解會敗壞流蕩，心智機巧又點解會冒出嚟呢？德行之所以敗壞，係因為貪圖名聲；機智之所以出現，係因為與人爭勝。名聲呢樣嘢，係大家互相傾軋排擠嘅根源；機智呢樣嘢，係用來爭鬥嘅工具。呢兩樣都係不祥嘅凶器，唔係可以拎去天下到處通行無阻嘅嘢嚟㗎！"
 audio = "/media/zhuangzi/ch04/s005.mp3"
 
@@ -126,7 +126,7 @@ audio = "/media/zhuangzi/ch04/s013.mp3"
 [[extra.sentences]]
 id = 14
 zh = "外曲者，與人之為徒也。擎跽曲拳，人臣之禮也，人皆為之，吾敢不為邪？為人之所為者，人亦無疵焉，是之謂與人為徒。成而上比者，與古為徒。"
-jyutping = "ngoi6 kuk1 ze2, jyu5 jan4 zi1 wai4 tou4 jaa5. king4 gei6 kuk1 kyun4, jan4 san4 zi1 lai5 jaa5, jan4 gaai1 wai4 zi1, ng4 gam2 bat1 wai4 je4? wai4 jan4 zi1 so2 wai4 ze2, jan4 jik6 mou4 ci4 jin4, si6 zi1 wai6 jyu5 jan4 wai4 tou4. sing4 ji4 soeng6 bei2 ze2, jyu5 gu2 wai4 tou4."
+jyutping = "ngoi6 kuk1 ze2, jyu5 jan4 zi1 wai4 tou4 jaa5. king4 gei6 kuk1 kyun4, jan4 san4 zi1 lai5 jaa5, jan4 gaai1 wai4 zi1, ng4 gam2 bat1 wai4 je4? wai4 jan4 zi1 so2 wai4 ze2, jan4 jik6 mou4 ci1 jin4, si6 zi1 wai6 jyu5 jan4 wai4 tou4. sing4 ji4 soeng6 bei2 ze2, jyu5 gu2 wai4 tou4."
 yue = "「至於『外曲』，就係同世人做同伴。舉起笏板、跪拜、鞠躬彎腰，呢啲都係做人臣子應有嘅禮節，人人都咁做，我點敢唔跟住做呢？做返一般人都做嘅嘢，人哋就唔會有說話柄可以挑剔我，呢個就叫做『與人為徒』。至於『成而上比』，就係同古人做同伴。"
 audio = "/media/zhuangzi/ch04/s014.mp3"
 
@@ -182,7 +182,7 @@ audio = "/media/zhuangzi/ch04/s021.mp3"
 [[extra.sentences]]
 id = 22
 zh = "瞻彼闋者，虛室生白，吉祥止止；夫且不止，是之謂坐馳。夫徇耳目內通，而外於心知，鬼神將來舍，而況人乎？"
-jyutping = "zim1 bei2 kyut3 ze2, heoi1 sat1 sang1 baak6, gat1 coeng4 zi2 zi2; fu4 ce2 bat1 zi2, si6 zi1 wai6 zo6 ci4. fu4 seon6 ji5 muk6 noi6 tung1, ji4 ngoi6 jyu1 sam1 zi3, gwai2 san4 zoeng1 loi4 se3, ji4 fong3 jan4 fu4?"
+jyutping = "zim1 bei2 kyut3 ze2, heoi1 sat1 sang1 baak6, gat1 coeng4 zi2 zi2; fu4 ce2 bat1 zi2, si6 zi1 wai6 zo6 ci4. fu4 seon1 ji5 muk6 noi6 tung1, ji4 ngoi6 jyu1 sam1 zi3, gwai2 san4 zoeng1 loi4 se3, ji4 fong3 jan4 fu4?"
 yue = "「睇吓嗰間空闊嘅屋（闋者），屋入面清空無雜物，自然就會透出光明潔白（虛室生白），各種美好吉祥嘅事亦都會止息凝聚喺呢份虛靜之中（吉祥止止）；如果個心仲唔肯靜止落嚟，就算個人坐喺度唔郁，思緒都已經四圍亂跑，呢種就叫做『坐馳』。如果能夠令耳目感官向內收斂通達，而將心機智巧排除喺外，連鬼神都會嚟歸附安居，更何況係凡人呢？"
 audio = "/media/zhuangzi/ch04/s022.mp3"
 
@@ -315,7 +315,7 @@ audio = "/media/zhuangzi/ch04/s040.mp3"
 [[extra.sentences]]
 id = 41
 zh = "彼且為嬰兒，亦與之為嬰兒；彼且為無町畦，亦與之為無町畦；彼且為無崖，亦與之為無崖；達之，入於無疵。汝不知夫螳蜋乎？"
-jyutping = "bei2 ce2 wai4 jing1 ji4, jik6 jyu5 zi1 wai4 jing1 ji4; bei2 ce2 wai4 mou4 ting5 kwai4, jik6 jyu5 zi1 wai4 mou4 ting5 kwai4; bei2 ce2 wai4 mou4 ngaai4, jik6 jyu5 zi1 wai4 mou4 ngaai4; daat6 zi1, jap6 jyu1 mou4 ci4. jyu5 bat1 zi1 fu4 tong4 long4 fu4?"
+jyutping = "bei2 ce2 wai4 jing1 ji4, jik6 jyu5 zi1 wai4 jing1 ji4; bei2 ce2 wai4 mou4 ting5 kwai4, jik6 jyu5 zi1 wai4 mou4 ting5 kwai4; bei2 ce2 wai4 mou4 ngaai4, jik6 jyu5 zi1 wai4 mou4 ngaai4; daat6 zi1, jap6 jyu1 mou4 ci1. jyu5 bat1 zi1 fu4 tong4 long4 fu4?"
 yue = "「所以如果佢表現得似細路仔咁天真無知，你亦都陪佢好似細路仔咁；如果佢表現得不受規矩約束、毫無界線（無町畦），你亦都同佢一齊不拘小節；如果佢行為放縱無邊無際（無崖），你亦都暫時順住佢無固定框架；藉此慢慢引導通達佢，令佢自然進入無過失嘅正軌。你唔記得咗螳螂嘅故事咩？"
 audio = "/media/zhuangzi/ch04/s041.mp3"
 
