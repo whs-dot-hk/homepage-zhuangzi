@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+
+{% block title %}Zhuangzi (莊子) — Complete 33-Chapter Commentary, Parables &amp; Applied Philosophy{% endblock %}
+{% block description %}{{ config.description }}{% endblock %}
+
+{% block head %}
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Zhuangzi (莊子)",
+    "alternateName": "zhuangzi.whs.hk",
+    "url": "{{ config.extra.site_url }}/",
+    "description": {{ config.description | json_encode | safe }},
+    "inLanguage": ["en", "zh-Hant"],
+    "publisher": {
+      "@type": "Person",
+      "name": {{ config.extra.author_name | json_encode | safe }},
+      "jobTitle": {{ config.extra.author_role | json_encode | safe }},
+      "url": "{{ config.extra.site_url }}/about/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Zhuangzi (莊子)",
+    "author": {
+      "@type": "Person",
+      "name": "Zhuang Zhou (莊周)"
+    },
+    "inLanguage": "zh",
+    "description": "Foundational Warring States Daoist philosophical text comprising 7 Inner Chapters, 15 Outer Chapters, and 11 Miscellaneous Chapters redacted by Guo Xiang."
+  }
+]
+</script>
+{% endblock %}
+
+{% block content %}
+<section class="home-hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Bilingual Classical Commentary &amp; Applied Daoist Psychology · Hong Kong</p>
+        <h1 class="hero-title">Reading the Complete <em>Zhuangzi</em> for Cognitive Freedom, Unforced Mastery, and Modern Sanity</h1>
+        <p class="hero-deck">
+          A rigorous, non-mystical companion to all 33 chapters of the <em>Zhuangzi</em> (<span lang="zh-Hant">《莊子》</span>)—pairing character-level Classical Chinese glosses and 1,700 years of Chinese commentary with actionable frameworks for flow performance (<span lang="zh-Hant">無為</span>), perspective-shifting (<span lang="zh-Hant">齊物</span>), and immunity to burnout (<span lang="zh-Hant">無用之用</span>).
+        </p>
+        <div class="hero-quick-tracks" aria-label="Quick entry points">
+          <a class="track-chip" href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">Start with Ch. 1: <em>Xiaoyaoyou</em> →</a>
+          <a class="track-chip" href="/chapter-explorer/">Browse All 33 Chapters →</a>
+          <a class="track-chip" href="/applied-practice/usefulness-of-uselessness-burnout-career-optionality/">Burnout &amp; The Useless Tree →</a>
+        </div>
+      </div>
+
+      <aside class="scholar-card" aria-label="Editorial Method and Base Editions">
+        <div class="scholar-card-head">
+          <span class="author-avatar" aria-hidden="true" lang="zh-Hant">黃</span>
+          <div>
+            <h2>{{ config.extra.author_name }}</h2>
+            <p class="scholar-card-role">{{ config.extra.author_role }} · {{ config.extra.author_location }}</p>
+          </div>
+        </div>
+        <p>
+          Every essay on <code>zhuangzi.whs.hk</code> works directly from Guo Qingfan's <em>Collected Explanations of the Zhuangzi</em> (<span lang="zh-Hant">郭慶藩《莊子集釋》</span>), comparing Guo Xiang, Cheng Xuanying, Hanshan Deqing, and Wang Fuzhi before translating Warring States arguments into concrete decision habits.
+        </p>
+        <div class="scholar-links">
+          <a href="/about/">Base Editions &amp; Author Bio →</a>
+          <a href="/editorial-policy/">Translation Methodology →</a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="pillars-grid" aria-label="Four core study desks">
+      {% for cat in config.extra.categories %}
+      {% set cat_sec = get_section(path=cat.slug ~ "/_index.md") %}
+      <a class="pillar-box" href="/{{ cat.slug }}/">
+        <div>
+          <div class="pillar-top-row">
+            <span class="eyebrow" style="margin-bottom:0;">{{ cat.eyebrow }}</span>
+            <span class="pillar-zh" lang="zh-Hant">{{ cat.zh }}</span>
+          </div>
+          <h3>{{ cat.title }}</h3>
+          <p>{{ cat.desc }}</p>
+        </div>
+        <span class="pillar-foot">{{ cat_sec.pages | length }} In-Depth Guides →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <aside class="tool-callout" aria-label="Interactive 33-Chapter Concordance and Dilemma Finder">
+    <div>
+      <span class="eyebrow">Interactive Bilingual Concordance + Real-Life Dilemma Matcher</span>
+      <h2>Complete 33-Chapter <em>Zhuangzi</em> Explorer &amp; Reading Path Builder</h2>
+      <p>
+        Filter all 7 Inner, 15 Outer, and 11 Miscellaneous chapters by authorship stratum (Zhuang Zhou, Primitivist, Yangist, Syncretist), search Pinyin/Hanzi concepts, or match modern work and life dilemmas—burnout, high-stakes choking, conflict, grief—to exact passages.
+      </p>
+    </div>
+    <a class="btn-primary" href="/chapter-explorer/">Open 33-Chapter Explorer →</a>
+  </aside>
+
+  {% for cat in config.extra.categories %}
+  {% set cat_sec = get_section(path=cat.slug ~ "/_index.md") %}
+  {% if cat_sec.pages %}
+  <section class="section-block" aria-labelledby="heading-{{ cat.slug }}">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" style="margin-bottom:0.2rem;">{{ cat.eyebrow }} · <span lang="zh-Hant">{{ cat.zh }}</span></span>
+        <h2 id="heading-{{ cat.slug }}" class="section-title">
+          <a href="/{{ cat.slug }}/">{{ cat.title }}</a>
+        </h2>
+      </div>
+      <a class="section-more-link" href="/{{ cat.slug }}/">View all {{ cat_sec.pages | length }} essays in {{ cat.title }} →</a>
+    </div>
+    <div class="cards-grid cards-grid-3">
+      {% for page in cat_sec.pages %}
+      {% if loop.index <= 6 %}
+      {% include "partials/article-card.html" %}
+      {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  {% endfor %}
+</div>
+{% endblock %}

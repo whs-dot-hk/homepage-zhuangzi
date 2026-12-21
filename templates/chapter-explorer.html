@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+
+{% block title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
+{% block description %}{{ section.description }}{% endblock %}
+{% block og_title %}{{ section.title }} — {{ config.title }}{% endblock %}
+{% block og_description %}{{ section.description }}{% endblock %}
+
+{% block head %}
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ config.extra.site_url }}/" },
+      { "@type": "ListItem", "position": 2, "name": "33-Chapter Concordance & Dilemma Finder", "item": "{{ config.extra.site_url }}/chapter-explorer/" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": {{ section.title | json_encode | safe }},
+    "description": {{ section.description | json_encode | safe }},
+    "url": "{{ config.extra.site_url }}/chapter-explorer/",
+    "applicationCategory": "ReferenceApplication",
+    "operatingSystem": "Any (Browser)",
+    "inLanguage": ["en", "zh-Hant"],
+    "author": {
+      "@type": "Person",
+      "name": {{ config.extra.author_name | json_encode | safe }},
+      "url": "{{ config.extra.site_url }}/about/"
+    }
+  }
+]
+</script>
+{% endblock %}
+
+{% block content %}
+<header class="category-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <span>Interactive Reference</span>
+      <span aria-hidden="true">/</span>
+      <span>33-Chapter Concordance &amp; Dilemma Finder</span>
+    </nav>
+    <p class="eyebrow">Interactive Bilingual Concordance · Guo Xiang 33-Chapter Recension</p>
+    <h1 class="hero-title">{{ section.title }}</h1>
+    <p class="hero-deck">{{ section.description }}</p>
+  </div>
+</header>
+
+<div class="container" style="padding:1.75rem 0 4rem;">
+  <section class="dilemma-panel" aria-labelledby="dilemma-heading">
+    <div class="dilemma-head">
+      <div>
+        <span class="eyebrow" style="margin-bottom:0.2rem;">Applied Cognitive Entry Point</span>
+        <h2 id="dilemma-heading" style="margin:0;font-family:var(--font-serif);font-size:1.45rem;">1. Match a Modern Work or Life Dilemma to Exact <em>Zhuangzi</em> Passages</h2>
+      </div>
+      <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">Select a problem pattern to surface the Classical Chinese mechanism and primary source chapter:</p>
+    </div>
+
+    <div class="dilemma-buttons" id="dilemma-buttons" role="tablist" aria-label="Select a real-life dilemma">
+      <button type="button" class="dilemma-btn is-selected" data-dilemma="burnout" role="tab" aria-selected="true">Hyper-Utility &amp; Career Burnout</button>
+      <button type="button" class="dilemma-btn" data-dilemma="choking" role="tab" aria-selected="false">Choking Under High Stakes</button>
+      <button type="button" class="dilemma-btn" data-dilemma="conflict" role="tab" aria-selected="false">Anger &amp; Workplace Friction</button>
+      <button type="button" class="dilemma-btn" data-dilemma="overthinking" role="tab" aria-selected="false">Binary Overthinking &amp; Dogmatism</button>
+      <button type="button" class="dilemma-btn" data-dilemma="plateau" role="tab" aria-selected="false">Skill &amp; Creative Plateau</button>
+      <button type="button" class="dilemma-btn" data-dilemma="grief" role="tab" aria-selected="false">Grief, Loss &amp; Radical Change</button>
+    </div>
+
+    <div class="dilemma-result" id="dilemma-result" aria-live="polite">
+      <div class="dilemma-result-main">
+        <div class="dilemma-maxim" id="dilemma-maxim" lang="zh-Hant">人皆知有用之用，而莫知無用之用也。</div>
+        <div class="dilemma-pinyin" id="dilemma-pinyin">Rén jiē zhī yǒuyòng zhī yòng, ér mò zhī wúyòng zhī yòng yě. — Ch. 4 <em>Renjianshi</em></div>
+        <p class="dilemma-translation" id="dilemma-translation">“Everyone knows the usefulness of being useful, yet no one knows the usefulness of being useless.”</p>
+        <p class="dilemma-diagnosis" id="dilemma-diagnosis">
+          Straight timber is felled first; sweet wells run dry earliest. When you optimize 100% of your schedule around immediate legibility to employers or metrics, you strip away the unmonetized slack where long-term survival, health, and creative optionality live.
+        </p>
+      </div>
+      <div class="dilemma-result-links" id="dilemma-links">
+        <a class="btn-primary" href="/applied-practice/usefulness-of-uselessness-burnout-career-optionality/">Read Applied Protocol →</a>
+        <a class="track-chip" href="/inner-chapters/renjianshi-in-the-human-world-chapter-4/">Read Ch. 4 Textual Commentary →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="explorer-panel" aria-labelledby="concordance-heading">
+    <div class="explorer-controls">
+      <div style="margin-bottom:1rem;">
+        <span class="eyebrow" style="margin-bottom:0.2rem;">Complete Textual Architecture (Ch. 1–33)</span>
+        <h2 id="concordance-heading" style="margin:0;font-family:var(--font-serif);font-size:1.45rem;">2. Search &amp; Filter All 33 Chapters of the <em>Zhuangzi</em></h2>
+      </div>
+
+      <div class="filter-grid">
+        <div class="calc-field">
+          <label for="ch-search">Search Hanzi, Pinyin, Parable, or Concept</label>
+          <input id="ch-search" class="calc-input" type="search" placeholder="e.g. Cook Ding, 齊物論, butterfly, Huizi, wuwei, Hundun...">
+        </div>
+
+        <div class="calc-field">
+          <label for="ch-division">Canonical Division (Guo Xiang Edition)</label>
+          <select id="ch-division" class="calc-select">
+            <option value="all" selected>All 33 Chapters (7 Inner + 15 Outer + 11 Misc)</option>
+            <option value="Inner">Inner Chapters · 內篇 (Ch. 1–7)</option>
+            <option value="Outer">Outer Chapters · 外篇 (Ch. 8–22)</option>
+            <option value="Misc">Miscellaneous Chapters · 雜篇 (Ch. 23–33)</option>
+          </select>
+        </div>
+
+        <div class="calc-field">
+          <label for="ch-stratum">Scholarly Authorship Stratum</label>
+          <select id="ch-stratum" class="calc-select">
+            <option value="all" selected>All Textual Strata</option>
+            <option value="Zhuang Zhou Core">Zhuang Zhou Core (莊周本派)</option>
+            <option value="Later Zhuangist">Zhuangist School Disciples (莊學後學)</option>
+            <option value="Primitivist">Primitivist Critique (原始派 · Ch. 8–11)</option>
+            <option value="Syncretist">Huang-Lao Syncretist (黃老合流派)</option>
+            <option value="Yangist">Yangist Self-Preservation (楊朱重生派)</option>
+          </select>
+        </div>
+
+        <div class="calc-field">
+          <label for="ch-track">Curated Reading Track</label>
+          <select id="ch-track" class="calc-select">
+            <option value="all" selected>Complete Canonical Sequence (1 → 33)</option>
+            <option value="starter">First-Time Reader's Essential 7</option>
+            <option value="mastery">Skill Mastery, Craft &amp; Flow Track</option>
+            <option value="logic">Skepticism, Language &amp; Huizi Debates</option>
+            <option value="autonomy">Autonomy, Politics &amp; Strategic Uselessness</option>
+            <option value="mortality">Illness, Grief &amp; Cosmic Transformation</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="explorer-status-bar">
+        <span id="ch-count-label">Showing all <strong>33</strong> of 33 chapters</span>
+        <button type="button" id="ch-reset-btn" class="reset-link-btn">Reset filters</button>
+      </div>
+    </div>
+
+    <div class="chapters-table-wrap" id="chapters-list" aria-live="polite">
+      <noscript>
+        <p>Enable JavaScript for instant client-side filtering across all 33 chapters, or browse the complete textual overview and reading order below.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <article class="prose" style="max-width:52rem;margin-top:3rem;">
+    {{ section.content | safe }}
+  </article>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/js/chapter-explorer.js" defer></script>
+{% endblock %}

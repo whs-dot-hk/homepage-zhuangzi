@@ -1,0 +1,54 @@
+base_url = "https://zhuangzi.whs.hk"
+title = "Zhuangzi"
+description = "Bilingual textual commentary on all 33 chapters of the Zhuangzi (莊子), classical parable anatomy, and applied cognitive frameworks for effortless skill mastery (wuwei), perspective-shifting, and burnout resilience."
+compile_sass = false
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+build_search_index = false
+minify_html = false
+generate_sitemap = true
+
+[markdown]
+smart_punctuation = true
+external_links_target_blank = true
+external_links_no_follow = false
+external_links_no_referrer = true
+
+[extra]
+site_url = "https://zhuangzi.whs.hk"
+parent_site_url = "https://whs.hk"
+adsense_client = "ca-pub-7747712454888576"
+author_name = "Wong Heung Sang"
+author_role = "Classical Chinese Reader & Systems Thinker"
+author_location = "Hong Kong"
+author_email = "contact@whs.hk"
+author_youtube = "https://www.youtube.com/@swimming-bookstore"
+author_bio = "Wong Heung Sang is a Hong Kong-based writer and software engineer who reads the Warring States Daoist classics alongside traditional Chinese commentaries (Guo Xiang, Cheng Xuanying, Wang Fuzhi) and modern cognitive science."
+
+[[extra.categories]]
+title = "Inner Chapters"
+slug = "inner-chapters"
+zh = "內篇"
+eyebrow = "Neipian · Chapters 1–7"
+desc = "Complete bilingual commentary on Zhuang Zhou's seven core chapters—from Xiaoyaoyou and Qiwulun to Cook Ding, Xinzhai, Zuowang, and Hundun."
+
+[[extra.categories]]
+title = "Outer & Misc"
+slug = "outer-miscellaneous"
+zh = "外雜篇"
+eyebrow = "Waipian & Zapian · Ch. 8–33"
+desc = "Autumn Floods (Qiushui), Mastering Life (Dasheng), the Primitivist critique, the Empty Boat, Under Heaven (Tianxia), and Guo Xiang's 33-chapter redaction."
+
+[[extra.categories]]
+title = "Parables & Text"
+slug = "parables-commentary"
+zh = "寓言與注疏"
+eyebrow = "Hermeneutics & Logic"
+desc = "The Butterfly Dream, Huizi's logical debates, Goblet Words (zhiyan), Zhuangzi vs. Laozi, 1,700 years of Chinese commentators, and English translation reviews."
+
+[[extra.categories]]
+title = "Applied Practice"
+slug = "applied-practice"
+zh = "現代心法"
+eyebrow = "Flow, Burnout & Clarity"
+desc = "Practical cognitive protocols from the Zhuangzi: wuwei vs. modern flow state, the use of uselessness, the Empty Boat anger reset, and high-stakes choking."

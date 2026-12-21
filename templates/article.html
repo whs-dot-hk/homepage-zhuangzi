@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — {{ config.title }} (莊子){% endblock %}
+{% block description %}{{ page.description }}{% endblock %}
+{% block og_title %}{{ page.title }}{% endblock %}
+{% block og_description %}{{ page.description }}{% endblock %}
+{% block og_type %}article{% endblock %}
+
+{% block head %}
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ config.extra.site_url }}/" },
+      { "@type": "ListItem", "position": 2, "name": {{ page.extra.category | default(value="Commentary") | json_encode | safe }}, "item": "{{ config.extra.site_url }}/{{ page.extra.category_slug }}/" },
+      { "@type": "ListItem", "position": 3, "name": {{ page.title | json_encode | safe }} }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": {{ page.title | json_encode | safe }},
+    "description": {{ page.description | json_encode | safe }},
+    "datePublished": {{ page.date | date(format="%Y-%m-%dT%H:%M:%SZ") | json_encode | safe }},
+    "dateModified": {{ page.updated | default(value=page.date) | date(format="%Y-%m-%dT%H:%M:%SZ") | json_encode | safe }},
+    "inLanguage": "en",
+    "about": {
+      "@type": "Book",
+      "name": "Zhuangzi (莊子)"
+    },
+    {% if page.extra.keywords %}
+    "keywords": {{ page.extra.keywords | json_encode | safe }},
+    {% endif %}
+    "author": {
+      "@type": "Person",
+      "name": {{ config.extra.author_name | json_encode | safe }},
+      "jobTitle": {{ config.extra.author_role | json_encode | safe }},
+      "url": "{{ config.extra.site_url }}/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Zhuangzi (zhuangzi.whs.hk)",
+      "url": "{{ config.extra.site_url }}/"
+    }
+  }
+  {% if page.extra.faqs %},
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {% for faq in page.extra.faqs %}
+      {
+        "@type": "Question",
+        "name": {{ faq.q | json_encode | safe }},
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": {{ faq.a | json_encode | safe }}
+        }
+      }{% if not loop.last %},{% endif %}
+      {% endfor %}
+    ]
+  }
+  {% endif %}
+]
+</script>
+{% endblock %}
+
+{% block content %}
+<div class="container article-wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span aria-hidden="true">/</span>
+    <a href="/{{ page.extra.category_slug }}/">{{ page.extra.category }}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.title }}</span>
+  </nav>
+
+  <div class="article-layout">
+    <article>
+      <header class="article-header">
+        <div class="article-badge-row">
+          <a class="cat-badge" href="/{{ page.extra.category_slug }}/">{{ page.extra.category }}</a>
+          {% if page.extra.chinese_focus %}
+          <span class="zh-tag" lang="zh-Hant">{{ page.extra.chinese_focus }}</span>
+          {% endif %}
+        </div>
+        <h1 class="article-title">{{ page.title }}</h1>
+        <p class="article-deck">{{ page.description }}</p>
+
+        <div class="byline-bar">
+          <div class="byline-author">
+            <span class="author-avatar" aria-hidden="true" lang="zh-Hant">黃</span>
+            <div class="byline-text">
+              <strong><a href="/about/">{{ config.extra.author_name }}</a></strong> · <span>{{ config.extra.author_role }}</span>
+              <div class="byline-meta">
+                Published <time datetime="{{ page.date | date(format='%Y-%m-%d') }}">{{ page.date | date(format="%B %e, %Y") }}</time>
+                {% if page.updated and page.updated != page.date %}
+                · Revised <time datetime="{{ page.updated | date(format='%Y-%m-%d') }}">{{ page.updated | date(format="%b %e, %Y") }}</time>
+                {% endif %}
+                · {{ page.reading_time }} min read
+              </div>
+            </div>
+          </div>
+
+          {% if page.extra.base_text or page.extra.key_concepts %}
+          <div class="env-pills" aria-label="Source text and core concepts">
+            {% if page.extra.base_text %}<span class="env-pill">{{ page.extra.base_text }}</span>{% endif %}
+            {% if page.extra.key_concepts %}<span class="env-pill">{{ page.extra.key_concepts }}</span>{% endif %}
+          </div>
+          {% endif %}
+        </div>
+      </header>
+
+      <div class="prose">
+        {{ page.content | safe }}
+      </div>
+
+      {% if page.extra.faqs %}
+      <section class="faq-section" aria-label="Frequently asked questions">
+        <h2 class="faq-heading">Key Study Questions &amp; Clarifications</h2>
+        <div class="faq-list">
+          {% for faq in page.extra.faqs %}
+          <details class="faq-item" {% if loop.first %}open{% endif %}>
+            <summary>{{ faq.q }}</summary>
+            <p>{{ faq.a }}</p>
+          </details>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      <footer class="author-footer-card" aria-label="About the author">
+        <div class="scholar-card-head" style="margin-bottom:0.5rem;">
+          <span class="author-avatar" aria-hidden="true" lang="zh-Hant">黃</span>
+          <div>
+            <h3>Commentary &amp; Synthesis by <a href="/about/" style="color:inherit;text-decoration:none;">{{ config.extra.author_name }}</a></h3>
+            <p class="scholar-card-role" style="margin:0;">{{ config.extra.author_role }} · {{ config.extra.author_location }}</p>
+          </div>
+        </div>
+        <p>{{ config.extra.author_bio }}</p>
+        <p style="margin:0;font-size:0.84rem;">
+          Have a textual note on an alternative variant in the <em>Zhuangzi Jishi</em> or a commentator gloss? Read our <a href="/editorial-policy/">Textual &amp; Editorial Policy</a> or write to <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a>.
+        </p>
+      </footer>
+
+      {% set cat_sec = get_section(path=page.extra.category_slug ~ "/_index.md") %}
+      <section class="related-section" aria-label="Related Zhuangzi guides">
+        <h2 class="section-title" style="font-size:1.35rem;margin-bottom:1rem;">Continue Reading in {{ page.extra.category }}</h2>
+        <div class="cards-grid">
+          {% set_global shown = 0 %}
+          {% for other in cat_sec.pages %}
+            {% if other.permalink != page.permalink and shown < 4 %}
+              {% set_global shown = shown + 1 %}
+              {% set card_page = other %}
+              {% include "partials/article-card.html" %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      </section>
+    </article>
+
+    <aside class="article-sidebar" aria-label="Article table of contents and reference tools">
+      {% if page.toc %}
+      <nav class="toc-box">
+        <p class="toc-heading">In This Essay</p>
+        <ol class="toc-list">
+          {% for h in page.toc %}
+          <li>
+            <a href="#{{ h.id }}">{{ h.title }}</a>
+          </li>
+          {% endfor %}
+        </ol>
+      </nav>
+      {% endif %}
+
+      <div class="toc-box" style="margin-top:1rem;">
+        <p class="toc-heading">33-Chapter Concordance</p>
+        <p style="margin:0 0 0.7rem;font-size:0.85rem;color:var(--ink-secondary);line-height:1.5;">
+          Look up all 33 chapters by Chinese title, Pinyin, authorship stratum, parable, or modern psychological dilemma.
+        </p>
+        <a href="/chapter-explorer/" style="font-size:0.86rem;font-weight:600;text-decoration:none;">Open 33-Chapter Explorer →</a>
+      </div>
+    </aside>
+  </div>
+</div>
+{% endblock %}

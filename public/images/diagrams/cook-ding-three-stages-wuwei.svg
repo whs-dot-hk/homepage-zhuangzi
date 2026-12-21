@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" role="img" aria-label="Cook Ding's three-stage perceptual mastery in Chapter 3 Yangshengzhu">
+  <rect width="860" height="320" rx="14" fill="#faf8f3" stroke="#d4cbb9"/>
+  <text x="28" y="38" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1c1917">Cook Ding's Blade (庖丁解牛): Three Stages from Conscious Effort to Spirit-Guided Wuwei</text>
+  <text x="28" y="60" font-family="sans-serif" font-size="12" fill="#78716c">Why an ordinary butcher replaces his chopper monthly (hacking bone), a skilled cook yearly (slicing muscle), while Ding's blade stays factory-sharp for 19 years.</text>
+
+  <g font-family="sans-serif">
+    <rect x="28" y="86" width="250" height="202" rx="10" fill="#fff" stroke="#d4cbb9"/>
+    <text x="46" y="114" font-size="11.5" font-weight="bold" fill="#78716c">STAGE 1 · YEAR 1 (始臣之解牛)</text>
+    <text x="46" y="138" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1c1917">“I Saw Nothing But Whole Ox”</text>
+    <text x="46" y="164" font-size="11.5" fill="#44403c">• Visual &amp; cognitive overload</text>
+    <text x="46" y="184" font-size="11.5" fill="#44403c">• Problem appears monolithic</text>
+    <text x="46" y="204" font-size="11.5" fill="#44403c">• High force against resistance</text>
+    <text x="46" y="264" font-size="11" font-weight="bold" fill="#9f2b1c">Blade Wear: Hacks bone (折刀)</text>
+
+    <rect x="305" y="86" width="250" height="202" rx="10" fill="#fff" stroke="#9f2b1c" stroke-width="1.5"/>
+    <text x="323" y="114" font-size="11.5" font-weight="bold" fill="#9f2b1c">STAGE 2 · YEAR 3 (三年之後)</text>
+    <text x="323" y="138" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1c1917">“I Never Saw the Whole Ox”</text>
+    <text x="323" y="164" font-size="11.5" fill="#44403c">• Structural decomposition</text>
+    <text x="323" y="184" font-size="11.5" fill="#44403c">• Sees natural grain (依乎天理)</text>
+    <text x="323" y="204" font-size="11.5" fill="#44403c">• Maps joints, cavities, ligaments</text>
+    <text x="323" y="264" font-size="11" font-weight="bold" fill="#9f2b1c">Blade Wear: Analytical skill</text>
+
+    <rect x="582" y="86" width="250" height="202" rx="10" fill="#fff" stroke="#1e4d3b" stroke-width="2"/>
+    <text x="600" y="114" font-size="11.5" font-weight="bold" fill="#1e4d3b">STAGE 3 · YEAR 19 (方今之時)</text>
+    <text x="600" y="138" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1c1917">“I Meet It With Spirit (神遇)”</text>
+    <text x="600" y="164" font-size="11.5" fill="#44403c">• Sensory scanning stops (官知止)</text>
+    <text x="600" y="184" font-size="11.5" fill="#44403c">• Zero-thickness enters gaps</text>
+    <text x="600" y="204" font-size="11.5" fill="#44403c">• Slows down at hard knots (怵然為戒)</text>
+    <text x="600" y="264" font-size="11" font-weight="bold" fill="#1e4d3b">19 Years / 1,000+ Oxen: Fresh off stone</text>
+  </g>
+</svg>

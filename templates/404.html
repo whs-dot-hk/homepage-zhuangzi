@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{# Never serve AdSense scripts on 404 error screens (strict AdSense policy requirement) #}
+{% block adsense %}{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block title %}Page Not Found (404) — {{ config.title }} (zhuangzi.whs.hk){% endblock %}
+{% block description %}The requested URL could not be found on zhuangzi.whs.hk.{% endblock %}
+
+{% block content %}
+<div class="container" style="padding:4rem 0 5rem;max-width:48rem;">
+  <p class="eyebrow">HTTP 404 · Pathless Wandering</p>
+  <h1 class="article-title">That passage is not at this URL.</h1>
+  <p class="article-deck">
+    <strong>Zhuangzi</strong> (<code>zhuangzi.whs.hk</code>) provides bilingual commentary across all 33 chapters of the <em>Zhuangzi</em>, classical parables, and applied cognitive practice. Explore our four study desks below:
+  </p>
+
+  <div class="cards-grid" style="margin-top:2rem;">
+    {% for cat in config.extra.categories %}
+    <a class="pillar-box" href="/{{ cat.slug }}/">
+      <div>
+        <div class="pillar-top-row">
+          <span class="eyebrow" style="margin-bottom:0;">{{ cat.eyebrow }}</span>
+          <span class="pillar-zh" lang="zh-Hant">{{ cat.zh }}</span>
+        </div>
+        <h3>{{ cat.title }}</h3>
+        <p>{{ cat.desc }}</p>
+      </div>
+      <span class="pillar-foot">Explore {{ cat.title }} →</span>
+    </a>
+    {% endfor %}
+  </div>
+
+  <p style="margin-top:2rem;">
+    <a href="/">← Return to Zhuangzi Homepage</a> · <a href="/chapter-explorer/">Open 33-Chapter Interactive Concordance</a>
+  </p>
+</div>
+{% endblock %}

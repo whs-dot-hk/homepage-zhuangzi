@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" role="img" aria-label="Diagram of the Pivot of the Dao (Daoshu) in Chapter 2 Qiwulun contrasting binary entanglement with responsive clarity">
+  <rect width="840" height="340" rx="14" fill="#faf8f3" stroke="#d4cbb9"/>
+  <text x="28" y="38" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1c1917">Chapter 2 Qiwulun (齊物論): Binary Entanglement vs. The Pivot of the Dao (道樞)</text>
+  <text x="28" y="60" font-family="sans-serif" font-size="12" fill="#78716c">“When ‘This’ and ‘That’ lose their fixed opposition, that point is called the Pivot of the Dao. Once the pivot fits the socket, it responds endlessly.”</text>
+
+  <rect x="28" y="84" width="368" height="228" rx="10" fill="#fff" stroke="#d4cbb9"/>
+  <text x="48" y="112" font-family="sans-serif" font-size="12" font-weight="bold" fill="#9f2b1c">1. FIXED PERSPECTIVE TRAP (成心 Chengxin)</text>
+  <circle cx="132" cy="195" r="52" fill="#fdf2f0" stroke="#9f2b1c" stroke-width="2"/>
+  <text x="106" y="191" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#7c1d11">是 THIS</text>
+  <text x="98" y="210" font-family="sans-serif" font-size="11" fill="#44403c">“Right / Self”</text>
+
+  <circle cx="292" cy="195" r="52" fill="#f3efe6" stroke="#78716c" stroke-width="2"/>
+  <text x="264" y="191" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1c1917">彼 THAT</text>
+  <text x="253" y="210" font-family="sans-serif" font-size="11" fill="#44403c">“Wrong / Other”</text>
+
+  <path d="M182 175 C205 154, 220 154, 242 175" fill="none" stroke="#9f2b1c" stroke-width="2"/>
+  <path d="M242 215 C220 236, 205 236, 182 215" fill="none" stroke="#78716c" stroke-width="2"/>
+  <text x="172" y="153" font-family="sans-serif" font-size="10.5" fill="#78716c">方生 Co-arising</text>
+  <text x="48" y="286" font-family="sans-serif" font-size="11" fill="#44403c">Confucian vs. Mohist deadlock: affirming what the other denies.</text>
+
+  <rect x="424" y="84" width="388" height="228" rx="10" fill="#fff" stroke="#1e4d3b" stroke-width="1.6"/>
+  <text x="444" y="112" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e4d3b">2. PIVOT IN THE SOCKET (樞始得其環中)</text>
+  <circle cx="618" cy="196" r="76" fill="none" stroke="#1e4d3b" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="618" cy="196" r="32" fill="#ecf5f1" stroke="#1e4d3b" stroke-width="2.2"/>
+  <text x="598" y="194" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#1e4d3b">道樞</text>
+  <text x="593" y="211" font-family="sans-serif" font-size="10.5" fill="#1e4d3b">Dao Pivot</text>
+  <text x="618" y="112" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#44403c">Context A (“Useful”)</text>
+  <text x="728" y="200" font-family="sans-serif" font-size="10.5" fill="#44403c">Context B</text>
+  <text x="462" y="200" font-family="sans-serif" font-size="10.5" fill="#44403c">Context D</text>
+  <text x="444" y="290" font-family="sans-serif" font-size="11" fill="#44403c">Clarity (以明): Use provisional “yinshi” (因是) without dogmatism.</text>
+</svg>
