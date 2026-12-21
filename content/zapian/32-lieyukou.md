@@ -63,7 +63,7 @@ audio = "/media/zhuangzi/ch32/s004.mp3"
 [[extra.sentences]]
 id = 5
 zh = "伯昏瞀人北面而立，敦杖蹙之乎頤，立有間，不言而出。儐者以告列子，列子提屨，跣而走，暨乎門，曰：「先生既來，曾不發藥乎？」曰：「已矣！"
-jyutping = "baak3 fan1 mau6 jan4 bak1 min6 ji4 laap6, deon1 zoeng6 cuk1 zi1 fu4 ji4, laap6 jau5 gaan3, bat1 jin4 ji4 ceot1. ban3 ze2 ji5 gou3 lit6 zi2, lit6 zi2 tai4 geoi3, sin2 ji4 zau2, kei3 fu4 mun4, jyut6: sin1 sang1 gei3 loi4, zang1 bat1 faat3 joek6 fu4? jyut6: ji5 ji5!"
+jyutping = "baak3 fan1 mau6 jan4 bak1 min6 ji4 laap6, deon1 zoeng6 cuk1 zi1 fu4 ji4, laap6 jau5 gaan3, bat1 jin4 ji4 ceot1. ban3 ze2 ji5 gou3 lit6 zi2, lit6 zi2 tai4 geoi3, sin2 ji4 zau2, gei3 fu4 mun4, jyut6: sin1 sang1 gei3 loi4, zang1 bat1 faat3 joek6 fu4? jyut6: ji5 ji5!"
 yue = "伯昏瞀人站喺堂下向北面（以賓客之禮自居），將手杖豎立撐喺地下，用下巴頂住杖頭沉思，企咗一陣，一句聲都唔出就轉身離開。接待通報嘅人話畀列子知，列子連鞋都未著好，赤腳拎住對鞋急步跑出去，追到大門口，問道：「先生既然嚟到，點解唔開幾句良藥提點下我呀？」伯昏瞀人話：「算罷啦！"
 audio = "/media/zhuangzi/ch32/s005.mp3"
 

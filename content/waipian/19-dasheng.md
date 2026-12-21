@@ -98,7 +98,7 @@ audio = "/media/zhuangzi/ch19/s009.mp3"
 [[extra.sentences]]
 id = 10
 zh = "夫醉者之墜車，雖疾，不死，骨節與人同，而犯害與人異，其神全也，乘亦不知也，墜亦不知也，死生驚懼不入乎其胷中，是故遻物而不慴。"
-jyutping = "fu4 zeoi3 ze2 zi1 zeoi6 ce1, seoi1 zat6, bat1 sei2, gwat1 zit3 jyu5 jan4 tung4, ji4 faan6 hoi6 jyu5 jan4 ji6, kei4 san4 cyun4 jaa5, sing4 jik6 bat1 zi1 jaa5, zeoi6 jik6 bat1 zi1 jaa5, sei2 sang1 ging1 geoi6 bat1 jap6 fu4 kei4 hung1 zung1, si6 gu3 ngok6 mat6 ji4 bat1 sip3."
+jyutping = "fu4 zeoi3 ze2 zi1 zeoi6 ce1, seoi1 zat6, bat1 sei2, gwat1 zit3 jyu5 jan4 tung4, ji4 faan6 hoi6 jyu5 jan4 ji6, kei4 san4 cyun4 jaa5, sing4 jik6 bat1 zi1 jaa5, zeoi6 jik6 bat1 zi1 jaa5, sei2 sang1 ging1 geoi6 bat1 jap6 fu4 kei4 hung1 zung1, si6 gu3 ng6 mat6 ji4 bat1 sip3."
 yue = "飲醉酒嘅人由馬車上面跌落嚟，雖然跌得好急好重，但係唔會死；佢嘅筋骨關節同常人一樣，但係受到嘅傷害卻同常人唔同，原因就係佢精神凝聚完整，上車嗰陣唔知覺，跌落嚟嗰陣亦唔自知，生死得失同驚懼恐慌完全入唔到佢胸懷，所以就算碰撞到外物都唔會恐懼僵硬。"
 audio = "/media/zhuangzi/ch19/s010.mp3"
 
@@ -133,7 +133,7 @@ audio = "/media/zhuangzi/ch19/s014.mp3"
 [[extra.sentences]]
 id = 15
 zh = "五六月，累丸二而不墜，則失者錙銖；累三而不墜，則失者十一；累五而不墜，猶掇之也。吾處身也，若橛株拘；吾執臂也，若槁木之枝。"
-jyutping = "ng5 luk6 jyut6, leoi5 jyun4 ji6 ji4 bat1 zeoi6, zak1 sat1 ze2 zi1 zyu1; leoi5 saam1 ji4 bat1 zeoi6, zak1 sat1 ze2 sap6 jat1; leoi5 ng5 ji4 bat1 zeoi6, jau4 zyut3 zi1 jaa5. ng4 cyu2 san1 jaa5, joek6 gyut6 zyu1 keoi1; ng4 zap1 bei3 jaa5, joek6 gou2 muk6 zi1 zi1."
+jyutping = "ng5 luk6 jyut6, leoi5 jyun4 ji6 ji4 bat1 zeoi6, zak1 sat1 ze2 zi1 zyu1; leoi5 saam1 ji4 bat1 zeoi6, zak1 sat1 ze2 sap6 jat1; leoi5 ng5 ji4 bat1 zeoi6, jau4 zyut3 zi1 jaa5. ng4 cyu2 san1 jaa5, joek6 kyut3 zyu1 keoi1; ng4 zap1 bei3 jaa5, joek6 gou2 muk6 zi1 zi1."
 yue = "初學五六個月嘅時候，喺竹竿頂疊兩粒泥丸而唔跌落嚟，咁黏蟬失手嘅機會就已經微乎其微（錙銖，指極細微）；疊三粒而唔跌，失手率就得十分之一；疊到五粒都唔跌，捉蟬就好似用手執起咁容易。我站立嘅身體，穩如紮根深固嘅樹樁；我舉起嘅手臂，靜如枯樹嘅枝枒。"
 audio = "/media/zhuangzi/ch19/s015.mp3"
 
@@ -399,7 +399,7 @@ audio = "/media/zhuangzi/ch19/s052.mp3"
 [[extra.sentences]]
 id = 53
 zh = "今汝飾知以驚愚，脩身以明汙，昭昭乎若揭日月而行也。汝得全而形軀，具而九竅，無中道夭於聾盲跛蹇而比於人數，亦幸矣，又何暇乎天之怨哉？"
-jyutping = "gam1 jyu5 sik1 zi3 ji5 ging1 jyu4, sau1 san1 ji5 ming4 wu1, ciu1 ciu1 fu4 joek6 kit3 jat6 jyut6 ji4 hang4 jaa5. jyu5 dak1 cyun4 ji4 jing4 keoi1, geoi6 ji4 gau2 hiu3, mou4 zung1 dou6 jiu1 jyu1 lung4 maang4 bai1 gin2 ji4 bei6 jyu1 jan4 sou3, jik6 hang6 ji5, jau6 ho4 haa6 fu4 tin1 zi1 jyun3 zoi1?"
+jyutping = "gam1 jyu5 sik1 zi3 ji5 ging1 jyu4, sau1 san1 ji5 ming4 wu1, ciu1 ciu1 fu4 joek6 kit3 jat6 jyut6 ji4 hang4 jaa5. jyu5 dak1 cyun4 ji4 jing4 keoi1, geoi6 ji4 gau2 kiu3, mou4 zung1 dou6 jiu1 jyu1 lung4 maang4 bai1 gin2 ji4 bei6 jyu1 jan4 sou3, jik6 hang6 ji5, jau6 ho4 haa6 fu4 tin1 zi1 jyun3 zoi1?"
 yue = "但係今日你係靠修飾賣弄自己嘅聰明去震驚愚昧嘅人，靠標榜自己嘅品行去襯托別人嘅污濁，張揚炫耀得好似高舉住太陽月亮喺條街度行咁。你能夠保全自己完整嘅身軀，具備齊全嘅九竅感官，唔會半途變成又聾又盲又跛又癱而依然可以算得上係一個正常人，已經算係好幸運喇，仲邊有閒情逸致去埋怨老天爺呢？"
 audio = "/media/zhuangzi/ch19/s053.mp3"
 
@@ -420,7 +420,7 @@ audio = "/media/zhuangzi/ch19/s055.mp3"
 [[extra.sentences]]
 id = 56
 zh = "昔者有鳥止於魯郊，魯君悅之，為具太牢以饗之，奏九韶以樂之。鳥乃始憂悲眩視，不敢飲食。此之謂以己養養鳥也。"
-jyutping = "sik1 ze2 jau5 niu5 zi2 jyu1 lou5 gaau1, lou5 gwan1 jyut6 zi1, wai6 geoi6 taai3 lou4 ji5 hoeng2 zi1, zau3 gau2 siu4 ji5 lok6 zi1. niu5 naai5 ci2 jau1 bei1 jyun4 si6, bat1 gam2 jam2 sik6. ci2 zi1 wai6 ji5 gei2 joeng5 joeng5 niu5 jaa5."
+jyutping = "sik1 ze2 jau5 niu5 zi2 jyu1 lou5 gaau1, lou5 gwan1 jyut6 zi1, wai6 geoi6 taai3 lou4 ji5 hoeng2 zi1, zau3 gau2 siu4 ji5 lok6 zi1. niu5 naai5 ci2 jau1 bei1 jyun6 si6, bat1 gam2 jam2 sik6. ci2 zi1 wai6 ji5 gei2 joeng5 joeng5 niu5 jaa5."
 yue = "以前有隻海鳥飛到魯國郊外歇息，魯國國君好鍾意佢，特登預備最豐盛嘅牛羊豬太牢盛宴去款待佢，仲演奏最高規格嘅《九韶》雅樂去娛樂佢。結果隻鳥嚇到憂愁悲傷、頭暈眼花，連嘢都唔敢食唔敢飲。呢種做法就叫做『用自己鍾意嘅供養方式去養隻鳥』。"
 audio = "/media/zhuangzi/ch19/s056.mp3"
 

@@ -49,28 +49,28 @@ audio = "/media/zhuangzi/ch02/s002.mp3"
 [[extra.sentences]]
 id = 3
 zh = "子游曰：「敢問其方？」子綦曰：「夫大塊噫氣，其名為風。是唯無作，作則萬竅怒呺。而獨不聞之翏翏乎？"
-jyutping = "zi2 jau4 jyut6: gam2 man6 kei4 fong1? zi2 kei4 jyut6: fu4 daai6 faai3 ji1 hei3, kei4 ming4 wai4 fung1. si6 wai4 mou4 zok3, zok3 zak1 maan6 hiu3 nou6 hou4. ji4 duk6 bat1 man4 zi1 lau6 lau6 fu4?"
+jyutping = "zi2 jau4 jyut6: gam2 man6 kei4 fong1? zi2 kei4 jyut6: fu4 daai6 faai3 ji1 hei3, kei4 ming4 wai4 fung1. si6 wai4 mou4 zok3, zok3 zak1 maan6 kiu3 nou6 hou4. ji4 duk6 bat1 man4 zi1 lau6 lau6 fu4?"
 yue = "子游問：「請問呢三種『籟』究竟係咩道理呢？」子綦講：「大地（「大塊」）呼出嚟嘅氣息，就叫做風。呢股風平時唔吹起就罷，一吹起上嚟，地上千千萬萬個窿穴就會狂怒咁號叫起來。你難道未聽過長風呼嘯嘅『翏翏』聲咩？"
 audio = "/media/zhuangzi/ch02/s003.mp3"
 
 [[extra.sentences]]
 id = 4
 zh = "山林之畏隹，大木百圍之竅穴，似鼻，似口，似耳，似枅，似圈，似臼，似洼者，似汙者。"
-jyutping = "saan1 lam4 zi1 wai3 zeoi1, daai6 muk6 baak3 wai4 zi1 hiu3 jyut6, ci5 bei6, ci5 hau2, ci5 ji5, ci5 gai1, ci5 hyun1, ci5 kau5, ci5 waa1 ze2, ci5 wu1 ze2."
+jyutping = "saan1 lam4 zi1 wai3 zeoi1, daai6 muk6 baak3 wai4 zi1 kiu3 jyut6, ci5 bei6, ci5 hau2, ci5 ji5, ci5 gai1, ci5 hyun1, ci5 kau5, ci5 waa1 ze2, ci5 wu1 ze2."
 yue = "喺高峻幽深、樹木搖曳嘅山林入面（「畏隹」），幾十個人先攬得住嘅巨樹樹身上面佈滿各種窿窿罅罅，有啲形狀似鼻哥、有啲似嘴巴、有啲似耳仔、有啲似承托橫樑嘅方斗栱（「枅」）、有啲似圓形圈環（「圈」）、有啲似舂米石臼（「臼」）、有啲似深陷嘅水窪（「洼」），又有啲似淺凹嘅積水坑（「汙」）。"
 audio = "/media/zhuangzi/ch02/s004.mp3"
 
 [[extra.sentences]]
 id = 5
 zh = "激者，謞者，叱者，吸者，叫者，譹者，宎者，咬者，前者唱于，而隨者唱喁，泠風則小和，飄風則大和，厲風濟則眾竅為虛。"
-jyutping = "gik1 ze2, hok6 ze2, cik1 ze2, kap1 ze2, giu3 ze2, hou4 ze2, jiu2 ze2, ngaau5 ze2, cin4 ze2 coeng3 jyu1, ji4 ceoi4 ze2 coeng3 jung4, ling4 fung1 zak1 siu2 wo6, piu1 fung1 zak1 daai6 wo6, lai6 fung1 zai3 zak1 zung3 hiu3 wai4 heoi1."
+jyutping = "gik1 ze2, hok6 ze2, cik1 ze2, kap1 ze2, giu3 ze2, hou4 ze2, jiu2 ze2, ngaau5 ze2, cin4 ze2 coeng3 jyu1, ji4 ceoi4 ze2 coeng3 jung4, ling4 fung1 zak1 siu2 wo6, piu1 fung1 zak1 daai6 wo6, lai6 fung1 zai3 zak1 zung3 kiu3 wai4 heoi1."
 yue = "風吹過呢啲形狀唔同嘅窿，發出嚟嘅聲好似急水激盪聲、箭矢破空聲（「謞」）、大聲喝斥聲、猛然吸氣聲、高亢尖叫聲、痛哭哀號聲（「譹」）、深谷低沉迴響聲（「宎」），同埋細碎哀怨聲（「咬」）；前面領唱出低沉嘅『于』聲，後面就緊接應和出高揚嘅『喁』聲。微風吹過就有輕微嘅和聲，狂風刮起就有宏大嘅轟鳴；而當猛烈大風平息之後，所有窿穴又即刻歸於靜寂空虛。"
 audio = "/media/zhuangzi/ch02/s005.mp3"
 
 [[extra.sentences]]
 id = 6
 zh = "而獨不見之調調之刁刁乎？」子游曰：「地籟則眾竅是已，人籟則比竹是已。敢問天籟？」"
-jyutping = "ji4 duk6 bat1 gin3 zi1 tiu4 tiu4 zi1 diu1 diu1 fu4? zi2 jau4 jyut6: dei6 laai6 zak1 zung3 hiu3 si6 ji5, jan4 laai6 zak1 bei6 zuk1 si6 ji5. gam2 man6 tin1 laai6?"
+jyutping = "ji4 duk6 bat1 gin3 zi1 tiu4 tiu4 zi1 diu1 diu1 fu4? zi2 jau4 jyut6: dei6 laai6 zak1 zung3 kiu3 si6 ji5, jan4 laai6 zak1 bei6 zuk1 si6 ji5. gam2 man6 tin1 laai6?"
 yue = "你難道無見到風吹過後樹枝草木輕輕擺動搖曳（「調調刁刁」）嘅樣咩？」子游話：「咁講法，『地籟』就係大地萬竅發出嘅聲音，而『人籟』就係將竹管並列編排吹奏出嚟嘅簫聲（「比竹」）。咁敢問『天籟』又係乜嘢呢？」"
 audio = "/media/zhuangzi/ch02/s006.mp3"
 
@@ -84,7 +84,7 @@ audio = "/media/zhuangzi/ch02/s007.mp3"
 [[extra.sentences]]
 id = 8
 zh = "大知閑閑，小知間間。大言炎炎，小言詹詹。其寐也魂交，其覺也形開。與接為構，日以心鬭，縵者，窖者，密者。小恐惴惴，大恐縵縵。"
-jyutping = "daai6 zi3 haan4 haan4, siu2 zi3 gaan1 gaan1. daai6 jin4 jim4 jim4, siu2 jin4 zim1 zim1. kei4 mei6 jaa5 wan4 gaau1, kei4 gok3 jaa5 jing4 hoi1. jyu5 zip3 wai4 kau3, jat6 ji5 sam1 dau3, maan6 ze2, gaau3 ze2, mat6 ze2. siu2 hung2 cyun2 cyun2, daai6 hung2 maan6 maan6."
+jyutping = "daai6 zi3 haan4 haan4, siu2 zi3 gaan1 gaan1. daai6 jin4 jim4 jim4, siu2 jin4 zim1 zim1. kei4 mei6 jaa5 wan4 gaau1, kei4 gok3 jaa5 jing4 hoi1. jyu5 zip3 wai4 kau3, jat6 ji5 sam1 dau3, maan6 ze2, gaau3 ze2, mat6 ze2. siu2 hung2 zeoi3 zeoi3, daai6 hung2 maan6 maan6."
 yue = "（世俗之中）自以為見識廣博嘅人顯得從容不迫，小聰明嘅人就處處斤斤計較；宏大嘅言論氣勢逼人，瑣碎嘅言辭就喋喋不休。佢哋瞓著嗰陣神魂交錯發夢，瞓醒嗰陣感官打開接觸外物，同外界事物糾纏交接，日日喺度勾心鬥角：有啲心思散漫懈怠（「縵」），有啲城府深沉陰險（「窖」），有啲謹慎設防周密（「密」）。遇到細嘅恐懼就心驚膽戰、坐立不安，遇到大嘅恐懼就魂飛魄散、茫然失神。"
 audio = "/media/zhuangzi/ch02/s008.mp3"
 
@@ -112,7 +112,7 @@ audio = "/media/zhuangzi/ch02/s011.mp3"
 [[extra.sentences]]
 id = 12
 zh = "百骸九竅六藏，賅而存焉，吾誰與為親？汝皆悅之乎？其有私焉？如是，皆有為臣妾乎？其臣妾不足以相治乎？其遞相為君臣乎？其有真君存焉。"
-jyutping = "baak3 haai4 gau2 hiu3 luk6 zong6, goi1 ji4 cyun4 jin4, ng4 seoi4 jyu5 wai4 can1? jyu5 gaai1 jyut6 zi1 fu4? kei4 jau5 si1 jin4? jyu4 si6, gaai1 jau5 wai4 san4 cip3 fu4? kei4 san4 cip3 bat1 zuk1 ji5 soeng1 zi6 fu4? kei4 dai6 soeng1 wai4 gwan1 san4 fu4? kei4 jau5 zan1 gwan1 cyun4 jin4."
+jyutping = "baak3 haai4 gau2 kiu3 luk6 zong6, goi1 ji4 cyun4 jin4, ng4 seoi4 jyu5 wai4 can1? jyu5 gaai1 jyut6 zi1 fu4? kei4 jau5 si1 jin4? jyu4 si6, gaai1 jau5 wai4 san4 cip3 fu4? kei4 san4 cip3 bat1 zuk1 ji5 soeng1 zi6 fu4? kei4 dai6 soeng1 wai4 gwan1 san4 fu4? kei4 jau5 zan1 gwan1 cyun4 jin4."
 yue = "全身百幾塊骨頭、九個孔竅同六臟（「百骸九竅六藏」），完備咁聚集一齊構成身體，我究竟同邊個部位特別親近呢？你係對全部器官都一視同仁咁鍾意，定係對某個部位特別偏心？如果個個器官平等，咁係咪全部都只係做奴婢下屬（「臣妾」）呢？但全部都係下屬，又夠唔夠資格互相管理對方呢？定係佢哋輪流做主人同下屬呢？抑或本身就有一個超越各器官嘅「真君」存在於其中呢？"
 audio = "/media/zhuangzi/ch02/s012.mp3"
 
@@ -385,7 +385,7 @@ audio = "/media/zhuangzi/ch02/s050.mp3"
 [[extra.sentences]]
 id = 51
 zh = "木處，則惴慄恂懼，猨猴然乎哉？三者孰知正處？民食芻豢，麋鹿食薦，蝍蛆甘帶，鴟鴉嗜鼠，四者孰知正味？猨，猵狙以為雌，麋與鹿交，鰌與魚游。"
-jyutping = "muk6 cyu2, zak1 cyun2 leot6 seon1 geoi6, jyun4 hau4 jin4 fu4 zoi1? saam1 ze2 suk6 zi1 zing3 cyu3? man4 sik6 co1 waan6, mei4 luk6 sik6 zin3, zik1 zeoi1 gam1 daai3, ci1 aa1 si3 syu2, sei3 ze2 suk6 zi1 zing3 mei6? jyun4, bin1 zeoi1 ji5 wai4 ci1, mei4 jyu5 luk6 gaau1, cau1 jyu5 jyu4 jau4."
+jyutping = "muk6 cyu2, zak1 zeoi3 leot6 seon1 geoi6, jyun4 hau4 jin4 fu4 zoi1? saam1 ze2 suk6 zi1 zing3 cyu3? man4 sik6 co1 waan6, mei4 luk6 sik6 zin3, zik1 zeoi1 gam1 daai3, ci1 aa1 si3 syu2, sei3 ze2 suk6 zi1 zing3 mei6? jyun4, bin1 zeoi1 ji5 wai4 ci1, mei4 jyu5 luk6 gaau1, cau1 jyu5 jyu4 jau4."
 yue = "人如果住喺高樹上面，就會驚到腳軟心慌，但係猿猴會唔會咁呢？人、泥鰍、猿猴呢三者當中，究竟邊個先真正知道邊度係標準啱住嘅地方（「正處」）？人食牛羊豬狗肉（「芻豢」），麋鹿食鮮嫩青草（「薦」），蜈蚣（「蝍蛆」）覺得小蛇（「帶」）好甜美，貓頭鷹同烏鴉鍾意食老鼠，呢四者當中，究竟邊個先知咩係天下唯一標準美味（「正味」）？猵狙（似猴嘅動物）會搵母猿做配偶，麋同鹿交配，泥鰍同其他魚一齊暢游；"
 audio = "/media/zhuangzi/ch02/s051.mp3"
 

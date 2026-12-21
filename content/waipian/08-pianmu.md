@@ -84,7 +84,7 @@ audio = "/media/zhuangzi/ch08/s007.mp3"
 [[extra.sentences]]
 id = 8
 zh = "故性長非所斷，性短非所續，無所去憂也。意仁義其非人情乎？彼仁人何其多憂也！且夫駢於拇者，決之則泣；枝於手者，齕之則啼。"
-jyutping = "gu3 sing3 coeng4 fei1 so2 tyun5, sing3 dyun2 fei1 so2 zuk6, mou4 so2 heoi3 jau1 jaa5. ji3 jan4 ji6 kei4 fei1 jan4 cing4 fu4? bei2 jan4 jan4 ho4 kei4 do1 jau1 jaa5! ce2 fu4 pin4 jyu1 mou5 ze2, kyut3 zi1 zak1 jap1; zi1 jyu1 sau2 ze2, hat6 zi1 zak1 tai4."
+jyutping = "gu3 sing3 coeng4 fei1 so2 dyun6, sing3 dyun2 fei1 so2 zuk6, mou4 so2 heoi3 jau1 jaa5. ji3 jan4 ji6 kei4 fei1 jan4 cing4 fu4? bei2 jan4 jan4 ho4 kei4 do1 jau1 jaa5! ce2 fu4 pin4 jyu1 mou5 ze2, kyut3 zi1 zak1 jap1; zi1 jyu1 sau2 ze2, hat6 zi1 zak1 tai4."
 yue = "所以天生係長嘅就唔應該斬短，天生係短嘅就唔應該駁長，順應自然就根本冇乜憂患需要刻意去除。唉，仁義恐怕根本唔係人嘅真性情啩？唔係嘅話，點解嗰班所謂仁人會有咁多憂慮㗎呢！況且生咗連體腳趾嘅人，如果要割開佢，就會痛到喊；生咗六隻手指嘅人，如果要咬斷佢，亦會痛到慘叫。"
 audio = "/media/zhuangzi/ch08/s008.mp3"
 

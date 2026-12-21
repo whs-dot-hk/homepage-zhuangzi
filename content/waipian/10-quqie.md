@@ -161,7 +161,7 @@ audio = "/media/zhuangzi/ch10/s018.mp3"
 [[extra.sentences]]
 id = 19
 zh = "擢亂六律，鑠絕竽瑟，塞瞽曠之耳，而天下始人含其聰矣。滅文章，散五采，膠離朱之目，而天下始人含其明矣。"
-jyutping = "zok6 lyun6 luk6 leot6, soek3 zyut6 jyu1 sat1, sak1 gu2 kwong3 zi1 ji5, ji4 tin1 haa6 ci2 jan4 ham4 kei4 cung1 ji5. mit6 man4 zoeng1, saan3 ng5 coi2, gaau1 lei4 zyu1 zi1 muk6, ji4 tin1 haa6 ci2 jan4 ham4 kei4 ming4 ji5."
+jyutping = "zok6 lyun6 luk6 leot6, soek3 zyut6 jyu4 sat1, sak1 gu2 kwong3 zi1 ji5, ji4 tin1 haa6 ci2 jan4 ham4 kei4 cung1 ji5. mit6 man4 zoeng1, saan3 ng5 coi2, gaau1 lei4 zyu1 zi1 muk6, ji4 tin1 haa6 ci2 jan4 ham4 kei4 ming4 ji5."
 yue = "搞亂並且廢止六律音階標準，熔化整斷竽、瑟呢類樂器，塞住盲眼樂師師曠（瞽曠）嘅耳仔，天下人先至開始各自保守返自己天然嘅聽覺（含其聰）。消除華麗花紋圖飾（文章），散去五種人工色彩（五采），黐實視力過人嘅離朱對眼，天下人先至開始各自保守返自己天然嘅視覺（含其明）。"
 audio = "/media/zhuangzi/ch10/s019.mp3"
 

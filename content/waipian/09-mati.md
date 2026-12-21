@@ -49,7 +49,7 @@ audio = "/media/zhuangzi/ch09/s002.mp3"
 [[extra.sentences]]
 id = 3
 zh = "飢之渴之，馳之驟之，整之齊之，前有橛飾之患，而後有鞭筴之威，而馬之死者已過半矣。陶者曰：「我善治埴，圓者中規，方者中矩。」"
-jyutping = "gei1 zi1 hot3 zi1, ci4 zi1 zaau6 zi1, zing2 zi1 cai4 zi1, cin4 jau5 gyut6 sik1 zi1 waan6, ji4 hau6 jau5 bin1 caak3 zi1 wai1, ji4 maa5 zi1 sei2 ze2 ji5 gwo3 bun3 ji5. tou4 ze2 jyut6: ngo5 sin6 zi6 zik6, jyun4 ze2 zung3 kwai1, fong1 ze2 zung3 geoi2."
+jyutping = "gei1 zi1 hot3 zi1, ci4 zi1 zaau6 zi1, zing2 zi1 cai4 zi1, cin4 jau5 kyut3 sik1 zi1 waan6, ji4 hau6 jau5 bin1 caak3 zi1 wai1, ji4 maa5 zi1 sei2 ze2 ji5 gwo3 bun3 ji5. tou4 ze2 jyut6: ngo5 sin6 zi6 zik6, jyun4 ze2 zung3 kwai1, fong1 ze2 zung3 geoi2."
 yue = "接住又令佢哋挨餓口渴、迫佢哋狂奔急跑、強行訓練到隊形整齊劃一；前面口中咬住帶有裝飾嘅鐵銜（橛飾）受苦，後面又有皮鞭竹刺（鞭筴）嘅威嚇，結果馬匹死咗超過一半。整陶器嘅工匠亦話：「我最叻處理黏土（埴），整出嚟圓嘅啱晒圓規，方嘅啱晒曲尺。」"
 audio = "/media/zhuangzi/ch09/s003.mp3"
 

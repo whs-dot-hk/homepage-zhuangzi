@@ -126,7 +126,7 @@ audio = "/media/zhuangzi/ch12/s013.mp3"
 [[extra.sentences]]
 id = 14
 zh = "黃帝遊乎赤水之北，登乎崐崘之丘，而南望，還歸，遺其玄珠。"
-jyutping = "wong4 dai3 jau4 fu4 cek3 seoi2 zi1 bak1, dang1 fu4 kwan1 leon4 zi1 jau1, ji4 naam4 mong6, waan4 gwai1, wai4 kei4 jyun4 zyu1."
+jyutping = "wong4 dai3 jau4 fu4 cek3 seoi2 zi1 bak1, dang1 fu4 gwan1 leon4 zi1 jau1, ji4 naam4 mong6, waan4 gwai1, wai4 kei4 jyun4 zyu1."
 yue = "黃帝曾經去到赤水以北遊歷，登上崑崙山丘向南遠望，回程返嚟嗰陣，唔見咗佢粒玄妙珍珠（比喻真道）。"
 audio = "/media/zhuangzi/ch12/s014.mp3"
 

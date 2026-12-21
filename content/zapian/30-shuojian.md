@@ -119,7 +119,7 @@ audio = "/media/zhuangzi/ch30/s012.mp3"
 [[extra.sentences]]
 id = 13
 zh = "曰：「天子之劍，以燕谿、石城為鋒，齊、岱為鍔，晉、衛為脊，周、宋為鐔，韓、魏為夾，包以四夷，裹以四時，繞以渤海，帶以常山，制以五行，論以刑德，開以陰陽，持以春夏，行以秋冬。"
-jyutping = "jyut6: tin1 zi2 zi1 gim3, ji5 jin1 kai1, sek6 sing4 wai4 fung1, cai4, doi6 wai4 ngok6, zeon3, wai6 wai4 zek3, zau1, sung3 wai4 taam4, hon4, ngai6 wai4 gaap3, baau1 ji5 sei3 ji4, gwo2 ji5 sei3 si4, jiu2 ji5 but6 hoi2, daai3 ji5 soeng4 saan1, zai3 ji5 ng5 hang4, leon6 ji5 jing4 dak1, hoi1 ji5 jam1 joeng4, ci4 ji5 ceon1 haa6, hang4 ji5 cau1 dung1."
+jyutping = "jyut6: tin1 zi2 zi1 gim3, ji5 jin1 kai1, sek6 sing4 wai4 fung1, cai4, doi6 wai4 ngok6, zeon3, wai6 wai4 zek3, zau1, sung3 wai4 taam4, hon4, ngai6 wai4 gaap3, baau1 ji5 sei3 ji4, gwo2 ji5 sei3 si4, jiu5 ji5 but6 hoi2, daai3 ji5 soeng4 saan1, zai3 ji5 ng5 hang4, leon6 ji5 jing4 dak1, hoi1 ji5 jam1 joeng4, ci4 ji5 ceon1 haa6, hang4 ji5 cau1 dung1."
 yue = "莊子答：「天子之劍，用北方嘅燕谿、石城做劍尖（鋒），用東方嘅齊地同泰山（岱）做劍刃（鍔），用中原嘅晉、衛做劍背（脊），用周室同宋地做劍環（鐔），用韓、魏兩國做劍柄（夾）；用四方夷狄做劍鞘包裹住，用春夏秋冬四季順時圍裹，用渤海做劍帶纏繞，用常山（恆山）做腰帶佩掛；按照五行相生相剋嚟節制，依據刑罰同恩德嚟論斷，順應陰陽變化嚟施展，喺春夏兩季保持生發，喺秋冬兩季執行肅殺。」"
 audio = "/media/zhuangzi/ch30/s013.mp3"
 

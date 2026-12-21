@@ -189,7 +189,7 @@ audio = "/media/zhuangzi/ch22/s022.mp3"
 [[extra.sentences]]
 id = 23
 zh = "將為汝言其崖略：夫昭昭生於冥冥，有倫生於無形，精神生於道，形本生於精，而萬物以形相生，故九竅者胎生，八竅者卵生，其來無迹，其往無崖，無門無房，四達之皇皇也。"
-jyutping = "zoeng1 wai6 jyu5 jin4 kei4 ngaai4 loek6: fu4 ciu1 ciu1 sang1 jyu1 ming5 ming5, jau5 leon4 sang1 jyu1 mou4 jing4, zing1 san4 sang1 jyu1 dou6, jing4 bun2 sang1 jyu1 zing1, ji4 maan6 mat6 ji5 jing4 soeng1 sang1, gu3 gau2 hiu3 ze2 toi1 sang1, baat3 hiu3 ze2 leon2 sang1, kei4 loi4 mou4 zik1, kei4 wong5 mou4 ngaai4, mou4 mun4 mou4 fong4, sei3 daat6 zi1 wong4 wong4 jaa5."
+jyutping = "zoeng1 wai6 jyu5 jin4 kei4 ngaai4 loek6: fu4 ciu1 ciu1 sang1 jyu1 ming5 ming5, jau5 leon4 sang1 jyu1 mou4 jing4, zing1 san4 sang1 jyu1 dou6, jing4 bun2 sang1 jyu1 zing1, ji4 maan6 mat6 ji5 jing4 soeng1 sang1, gu3 gau2 kiu3 ze2 toi1 sang1, baat3 kiu3 ze2 leon2 sang1, kei4 loi4 mou4 zik1, kei4 wong5 mou4 ngaai4, mou4 mun4 mou4 fong4, sei3 daat6 zi1 wong4 wong4 jaa5."
 yue = "我姑且同你講下個大概輪廓啦：一切顯明可見嘅現象（昭昭），都係由幽暗無形嘅道（冥冥）生出嚟；有秩序形類嘅事物，由無形生出；精神由道生出，形體根本由精氣生出；然後萬物就憑住形體互相繁衍——所以九個孔竅嘅動物（如人與獸）係胎生，八個孔竅嘅動物（如鳥魚）係卵生。道嘅到來無影無蹤，離去無邊無際，無門無房咁任由進出，四通八達而廣大輝煌。"
 audio = "/media/zhuangzi/ch22/s023.mp3"
 
@@ -385,7 +385,7 @@ audio = "/media/zhuangzi/ch22/s050.mp3"
 [[extra.sentences]]
 id = 51
 zh = "以無內待問窮，若是者，外不觀乎宇宙，內不知乎大初，是以不過乎崐崘，不遊乎大虛。」"
-jyutping = "ji5 mou4 noi6 doi6 man6 kung4, joek6 si6 ze2, ngoi6 bat1 gun1 fu4 jyu5 zau6, noi6 bat1 zi1 fu4 taai3 co1, si6 ji5 bat1 gwo3 fu4 kwan1 leon4, bat1 jau4 fu4 taai3 heoi1."
+jyutping = "ji5 mou4 noi6 doi6 man6 kung4, joek6 si6 ze2, ngoi6 bat1 gun1 fu4 jyu5 zau6, noi6 bat1 zi1 fu4 taai3 co1, si6 ji5 bat1 gwo3 fu4 gwan1 leon4, bat1 jau4 fu4 taai3 heoi1."
 yue = "用『胸無內蘊』去應對『空洞無實嘅發問』，似呢種人，向外觀察唔到宇宙無限嘅氣象，向內體會唔到天地最初嘅本源（大初），因此永遠跨越唔到崑崙高山，亦冇辦法遨遊喺廣大太虛之中。」"
 audio = "/media/zhuangzi/ch22/s051.mp3"
 

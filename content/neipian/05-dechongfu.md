@@ -273,7 +273,7 @@ audio = "/media/zhuangzi/ch05/s034.mp3"
 [[extra.sentences]]
 id = 35
 zh = "人不忘其所忘，而忘其所不忘，此謂誠忘。故聖人有所遊，而知為孽，約為膠，德為接，工為商。聖人不謀，惡用知？不斲，惡用膠？無喪，惡用德？"
-jyutping = "jan4 bat1 mong4 kei4 so2 mong4, ji4 mong4 kei4 so2 bat1 mong4, ci2 wai6 sing4 mong4. gu3 sing3 jan4 jau5 so2 jau4, ji4 zi3 wai4 jip6, joek3 wai4 gaau1, dak1 wai4 zip3, gung1 wai4 soeng1. sing3 jan4 bat1 mau4, wu1 jung6 zi3? bat1 zoek3, wu1 jung6 gaau1? mou4 song3, wu1 jung6 dak1?"
+jyutping = "jan4 bat1 mong4 kei4 so2 mong4, ji4 mong4 kei4 so2 bat1 mong4, ci2 wai6 sing4 mong4. gu3 sing3 jan4 jau5 so2 jau4, ji4 zi3 wai4 jit6, joek3 wai4 gaau1, dak1 wai4 zip3, gung1 wai4 soeng1. sing3 jan4 bat1 mau4, wu1 jung6 zi3? bat1 zoek3, wu1 jung6 gaau1? mou4 song3, wu1 jung6 dak1?"
 yue = "世俗人唔識得忘記應該忘記嘅嘢（外在形骸美醜），反而忘記咗唔應該忘記嘅嘢（內在真性德行），呢種顛倒先至係真正嘅迷忘（「誠忘」，反諷世人忘本；亦有一說解為若人能忘卻形骸而唔忘卻本德，先係真正善忘）。所以聖人自有心靈悠遊大道嘅境界，佢眼中認為世俗嘅心機智巧只係多餘禍害（「知為孽」），盟約禮法只係強行黏合嘅膠水（「約為膠」），刻意標榜嘅德行只係應付人際交接嘅手段（「德為接」），技巧工藝只係用嚟做買賣牟利（「工為商」）。聖人唔去機關算盡圖謀，邊使要用到智巧？唔去斬削破壞天然本性，邊使要用到膠水去黏合？本身冇喪失大道，邊使要刻意靠人為道德去修補？"
 audio = "/media/zhuangzi/ch05/s035.mp3"
 

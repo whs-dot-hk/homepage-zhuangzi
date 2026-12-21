@@ -217,7 +217,7 @@ audio = "/media/zhuangzi/ch17/s026.mp3"
 [[extra.sentences]]
 id = 27
 zh = "騏驥驊騮，一日而馳千里，捕鼠不如狸狌，言殊技也。鴟鵂夜撮蚤，察豪末，晝出，瞋目而不見丘山，言殊性也。故曰：蓋師是而無非，師治而無亂乎！"
-jyutping = "kei4 kei3 waa4 lau4, jat1 jat6 ji4 ci4 cin1 lei5, bou6 syu2 bat1 jyu4 lei4 sing1, jin4 syu4 gei6 jaa5. ci1 jau1 je6 cyut3 zou2, caat3 hou4 mut6, zau3 ceot1, can1 muk6 ji4 bat1 gin3 jau1 saan1, jin4 syu4 sing3 jaa5. gu3 jyut6: hap6 si1 si6 ji4 mou4 fei1, si1 zi6 ji4 mou4 lyun6 fu4!"
+jyutping = "kei4 gei3 waa4 lau4, jat1 jat6 ji4 ci4 cin1 lei5, bou6 syu2 bat1 jyu4 lei4 sing1, jin4 syu4 gei6 jaa5. ci1 jau1 je6 cyut3 zou2, caat3 hou4 mut6, zau3 ceot1, can1 muk6 ji4 bat1 gin3 jau1 saan1, jin4 syu4 sing3 jaa5. gu3 jyut6: hap6 si1 si6 ji4 mou4 fei1, si1 zi6 ji4 mou4 lyun6 fu4!"
 yue = "「好似騏驥、驊騮呢啲千里名馬，一日可以奔馳千里，但講到捉老鼠就遠遠唔及野貓同黃鼠狼（狸狌），呢個係講緊技能各有專長；貓頭鷹（鴟鵂）喺夜晚可以睇清並捉到極細嘅跳蚤，明察秋毫，但日頭走出嚟就算擘大對眼連座大山都睇唔見，呢個係講緊本性各有局限。所以世人成日話：『點解唔只效法「正確」而徹底廢除「錯誤」，只追求「太平」而消滅「動亂」呢？』」"
 audio = "/media/zhuangzi/ch17/s027.mp3"
 
@@ -441,14 +441,14 @@ audio = "/media/zhuangzi/ch17/s058.mp3"
 [[extra.sentences]]
 id = 59
 zh = "莊子持竿不顧，曰：「吾聞楚有神龜，死已三千歲矣，王巾笥而藏之廟堂之上。此龜者，寧其死為留骨而貴乎？寧其生而曳尾於塗中乎？」"
-jyutping = "zong1 zi2 ci4 gon1 bat1 gu3, jyut6: ng4 man4 co2 jau5 san4 gwai1, sei2 ji5 saam1 cin1 seoi3 ji5, wong4 gan1 zi6 ji4 cong4 zi1 miu6 tong4 zi1 soeng6. ci2 gwai1 ze2, ning4 kei4 sei2 wai6 lau4 gwat1 ji4 gwai3 fu4? ning4 kei4 sang1 ji4 jai5 mei5 jyu1 tou4 zung1 fu4?"
+jyutping = "zong1 zi2 ci4 gon1 bat1 gu3, jyut6: ng4 man4 co2 jau5 san4 gwai1, sei2 ji5 saam1 cin1 seoi3 ji5, wong4 gan1 zi6 ji4 cong4 zi1 miu6 tong4 zi1 soeng6. ci2 gwai1 ze2, ning4 kei4 sei2 wai6 lau4 gwat1 ji4 gwai3 fu4? ning4 kei4 sang1 ji4 jai6 mei5 jyu1 tou4 zung1 fu4?"
 yue = "莊子揸住支釣魚竿頭都唔回，講：「我聽聞楚國有一隻神龜，已經死咗三千年喇，楚王用錦繡布巾包住佢，放喺竹箱裡面珍藏喺宗廟大堂之上。你哋話呢隻烏龜，究竟情願死咗留低副龜殼俾人供奉尊重呢？定係情願活生生咁拖住條尾喺泥漿入面爬行好呢？」"
 audio = "/media/zhuangzi/ch17/s059.mp3"
 
 [[extra.sentences]]
 id = 60
 zh = "二大夫曰：「寧生而曳尾塗中。」莊子曰：「往矣！吾將曳尾於塗中。」"
-jyutping = "ji6 daai6 fu1 jyut6: ning4 sang1 ji4 jai5 mei5 tou4 zung1. zong1 zi2 jyut6: wong5 ji5! ng4 zoeng1 jai5 mei5 jyu1 tou4 zung1."
+jyutping = "ji6 daai6 fu1 jyut6: ning4 sang1 ji4 jai6 mei5 tou4 zung1. zong1 zi2 jyut6: wong5 ji5! ng4 zoeng1 jai6 mei5 jyu1 tou4 zung1."
 yue = "兩位大夫答：「當然係情願活生生拖住條尾喺泥漿入面爬行啦。」莊子話：「你哋返去啦！我亦都情願拖住條尾喺泥漿入面生活呀。」"
 audio = "/media/zhuangzi/ch17/s060.mp3"
 

@@ -84,7 +84,7 @@ audio = "/media/zhuangzi/ch20/s007.mp3"
 [[extra.sentences]]
 id = 8
 zh = "夫豐狐文豹，棲於山林，伏於巖穴，靜也；夜行晝居，戒也；雖飢渴隱約，猶且胥疏於江湖之上而求食焉，定也：然且不免於罔羅機辟之患，是何罪之有哉？"
-jyutping = "fu4 fung1 wu4 man4 paau3, cai1 jyu1 saan1 lam4, fuk6 jyu1 ngaam4 jyut6, zing6 jaa5; je6 hang4 zau3 geoi1, gaai3 jaa5; seoi1 gei1 hot3 jan2 joek3, jau4 ce2 seoi1 so1 jyu1 gong1 wu4 zi1 soeng6 ji4 kau4 sik6 jin4, ding6 jaa5: jin4 ce2 bat1 min5 jyu1 mong5 lo4 gei1 bik1 zi1 waan6, si6 ho4 zeoi6 zi1 jau5 zoi1?"
+jyutping = "fu4 fung1 wu4 man4 paau3, cai1 jyu1 saan1 lam4, fuk6 jyu1 ngaam4 jyut6, zing6 jaa5; je6 hang4 zau3 geoi1, gaai3 jaa5; seoi1 gei1 hot3 jan2 joek3, jau4 ce2 seoi1 so1 jyu1 gong1 wu4 zi1 soeng6 ji4 kau4 sik6 jin4, ding6 jaa5: jin4 ce2 bat1 min5 jyu1 mong5 lo4 gei1 pik1 zi1 waan6, si6 ho4 zeoi6 zi1 jau5 zoi1?"
 yue = "你睇下啲毛色豐美嘅狐狸、斑紋靚麗嘅豹，佢哋住喺深山密林，匿埋喺巖穴山洞，算係夠沉靜唔張揚啦；夜晚先出動、日頭就休息，算係夠警惕啦；就算肚餓口渴、處境困頓，依然遠離人群小心翼翼喺江湖水邊搵食，算係夠鎮定啦：但就算做到咁，始終免唔到撞入羅網同機關陷阱嘅災禍，呢啲動物又有乜嘢罪過呢？"
 audio = "/media/zhuangzi/ch20/s008.mp3"
 

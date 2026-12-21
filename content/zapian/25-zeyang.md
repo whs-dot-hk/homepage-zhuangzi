@@ -245,7 +245,7 @@ audio = "/media/zhuangzi/ch25/s030.mp3"
 [[extra.sentences]]
 id = 31
 zh = "鹵莽其性者，欲惡之孽，為性萑葦蒹葭，始萌以扶吾形，尋擢吾性，並潰漏發，不擇所出，瘭疽、疥癕、內熱、溲膏是也。」"
-jyutping = "lou5 mong5 kei4 sing3 ze2, juk6 wu3 zi1 jip6, wai4 sing3 wun4 wai5 gim1 gaa1, ci2 mang4 ji5 fu4 ng4 jing4, cam4 zok6 ng4 sing3, bing6 kui2 lau6 faat3, bat1 zaak6 so2 ceot1, biu1 zeoi1, gaai3 jung1, noi6 jit6, sau1 gou1 si6 jaa5."
+jyutping = "lou5 mong5 kei4 sing3 ze2, juk6 wu3 zi1 jit6, wai4 sing3 wun4 wai5 gim1 gaa1, ci2 mang4 ji5 fu4 ng4 jing4, cam4 zok6 ng4 sing3, bing6 kui2 lau6 faat3, bat1 zaak6 so2 ceot1, biu1 zeoi1, gaai3 jung1, noi6 jit6, sau1 gou1 si6 jaa5."
 yue = "敷衍糟蹋自己本性嘅人，貪慾同厭惡嘅邪念，就會成為本性中嘅雜草蘆葦（萑葦蒹葭），初初萌芽嗰陣好似仲扶養緊我哋嘅身體，轉頭就已經拔除摧殘我哋嘅本性，最後各種病患一齊潰爛爆發，唔揀地方咁周圍湧出嚟，好似毒瘡（瘭疽）、疥癬癰腫（疥癕）、內火虛熱、甚至小便混濁帶脂膏（溲膏）呢啲病就係咁樣造成。」"
 audio = "/media/zhuangzi/ch25/s031.mp3"
 

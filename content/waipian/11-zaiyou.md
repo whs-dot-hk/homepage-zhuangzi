@@ -147,7 +147,7 @@ audio = "/media/zhuangzi/ch11/s016.mp3"
 [[extra.sentences]]
 id = 17
 zh = "於是乎，斤鋸制焉，繩墨殺焉，椎鑿決焉。天下脊脊大亂，罪在攖人心。"
-jyutping = "jyu1 si6 fu4, gan1 goe3 zai3 jin4, sing4 mak6 saat3 jin4, ceoi4 zok6 kyut3 jin4. tin1 haa6 zik3 zik3 daai6 lyun6, zeoi6 zoi6 jing1 jan4 sam1."
+jyutping = "jyu1 si6 fu4, gan1 geoi3 zai3 jin4, sing4 mak6 saat3 jin4, ceoi4 zok6 kyut3 jin4. tin1 haa6 zik3 zik3 daai6 lyun6, zeoi6 zoi6 jing1 jan4 sam1."
 yue = "於是乎，就出動斧頭鋸齒嚟裁割、用墨線法度嚟殺戮、用鐵鎚鑿子嚟砍斷百姓嘅本性。搞到天下互相踐踏、一片大亂，罪魁禍首正正就係『攪擾人心』！"
 audio = "/media/zhuangzi/ch11/s017.mp3"
 
@@ -280,7 +280,7 @@ audio = "/media/zhuangzi/ch11/s035.mp3"
 [[extra.sentences]]
 id = 36
 zh = "朕也不得已於民，今則民之放也。願聞一言。」鴻蒙曰：「亂天之經，逆物之情，玄天弗成，解獸之羣，而鳥皆夜鳴，災及草木，禍及昆蟲。噫！"
-jyutping = "zam6 jaa5 bat1 dak1 ji5 jyu1 man4, gam1 zak1 man4 zi1 fong2 jaa5. jyun6 man4 jat1 jin4. hung4 mung4 jyut6: lyun6 tin1 zi1 ging1, jik6 mat6 zi1 cing4, jyun4 tin1 fat1 sing4, gaai2 sau3 zi1 kwan4, ji4 niu5 gaai1 je6 ming4, zoi1 kap6 cou2 muk6, wo6 kap6 kwan1 cung4. ji1!"
+jyutping = "zam6 jaa5 bat1 dak1 ji5 jyu1 man4, gam1 zak1 man4 zi1 fong2 jaa5. jyun6 man4 jat1 jin4. hung4 mung4 jyut6: lyun6 tin1 zi1 ging1, jik6 mat6 zi1 cing4, jyun4 tin1 fat1 sing4, gaai2 sau3 zi1 kwan4, ji4 niu5 gaai1 je6 ming4, zoi1 kap6 cou2 muk6, wo6 kap6 gwan1 cung4. ji1!"
 yue = "我同百姓有牽連推辭唔到，而家仲做咗百姓仿效嘅榜樣添。懇請先生賜教一句說話。」鴻蒙話：「擾亂咗自然天道嘅常規，違背咗萬物嘅實情，令到幽深嘅上天都唔能夠正常化育，驚散咗野獸群，搞到雀鳥連夜晚都亂咁叫，連災禍都波及到草木同昆蟲。唉！"
 audio = "/media/zhuangzi/ch11/s036.mp3"
 

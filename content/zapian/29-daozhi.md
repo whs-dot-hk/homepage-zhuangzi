@@ -98,7 +98,7 @@ audio = "/media/zhuangzi/ch29/s009.mp3"
 [[extra.sentences]]
 id = 10
 zh = "為我告之：『爾作言造語，妄稱文、武，冠枝木之冠，帶死牛之脅，多辭繆說，不耕而食，不織而衣，搖脣鼔舌，擅生是非，以迷天下之主，使天下學士不反其本，妄作孝悌，而儌倖於封侯富貴者也。"
-jyutping = "wai6 ngo5 gou3 zi1: ji5 zok3 jin4 zou6 jyu5, mong5 cing1 man4, mou5, gun3 zi1 muk6 zi1 gun1, daai3 sei2 ngau4 zi1 hip3, do1 ci4 mau6 syut3, bat1 gaang1 ji4 sik6, bat1 zik1 ji4 ji3, jiu4 seon4 gu2 sit3, sin6 sang1 si6 fei1, ji5 mai4 tin1 haa6 zi1 zyu2, si2 tin1 haa6 hok6 si6 bat1 faan2 kei4 bun2, mong5 zok3 haau3 dai6, ji4 hiu1 hang6 jyu1 fung1 hau4 fu3 gwai3 ze2 jaa5."
+jyutping = "wai6 ngo5 gou3 zi1: ji5 zok3 jin4 zou6 jyu5, mong5 cing1 man4, mou5, gun3 zi1 muk6 zi1 gun1, daai3 sei2 ngau4 zi1 hip3, do1 ci4 mau6 syut3, bat1 gaang1 ji4 sik6, bat1 zik1 ji4 ji3, jiu4 seon4 gu2 sit3, sin6 sang1 si6 fei1, ji5 mai4 tin1 haa6 zi1 zyu2, si2 tin1 haa6 hok6 si6 bat1 faan2 kei4 bun2, mong5 zok3 haau3 dai6, ji4 giu2 hang6 jyu1 fung1 hau4 fu3 gwai3 ze2 jaa5."
 yue = "你同我話佢知：『你成日編造言論，胡亂抬舉周文王、周武王，頭戴裝飾到似樹枝咁繁複嘅高帽，腰綁一條死牛皮做嘅大帶，講埋啲多餘又荒謬嘅邪說；自己唔耕田又有飯食，唔織布又有衫著，淨係靠擺弄嘴皮、搖動舌頭，隨便製造是非，用嚟迷惑天下君主，搞到天下讀書人都唔肯返歸自然本性，胡亂作啲孝悌禮法出嚟，其實都係想僥倖撈個封侯富貴啫！"
 audio = "/media/zhuangzi/ch29/s010.mp3"
 
@@ -140,7 +140,7 @@ audio = "/media/zhuangzi/ch29/s015.mp3"
 [[extra.sentences]]
 id = 16
 zh = "將軍有意聽臣，臣請南使吳、越，北使齊、魯，東使宋、衞，西使晉、楚，使為將軍造大城數百里，立數十萬戶之邑，尊將軍為諸侯，與天下更始，罷兵休卒，收養昆弟，共祭先祖。此聖人才士之行，而天下之願也。」"
-jyutping = "zoeng3 gwan1 jau5 ji3 ting1 san4, san4 cing2 naam4 si3 ng4, jyut6, bak1 si3 cai4, lou5, dung1 si3 sung3, wai6, sai1 si3 zeon3, co2, si2 wai6 zoeng3 gwan1 zou6 daai6 sing4 sou3 baak3 lei5, laap6 sou3 sap6 maan6 wu6 zi1 jap1, zyun1 zoeng3 gwan1 wai4 zyu1 hau4, jyu5 tin1 haa6 gang1 ci2, baa6 bing1 jau1 zeot1, sau1 joeng5 kwan1 dai6, gung6 zai3 sin1 zou2. ci2 sing3 jan4 coi4 si6 zi1 hang6, ji4 tin1 haa6 zi1 jyun6 jaa5."
+jyutping = "zoeng3 gwan1 jau5 ji3 ting1 san4, san4 cing2 naam4 si3 ng4, jyut6, bak1 si3 cai4, lou5, dung1 si3 sung3, wai6, sai1 si3 zeon3, co2, si2 wai6 zoeng3 gwan1 zou6 daai6 sing4 sou3 baak3 lei5, laap6 sou3 sap6 maan6 wu6 zi1 jap1, zyun1 zoeng3 gwan1 wai4 zyu1 hau4, jyu5 tin1 haa6 gang1 ci2, baa6 bing1 jau1 zeot1, sau1 joeng5 gwan1 dai6, gung6 zai3 sin1 zou2. ci2 sing3 jan4 coi4 si6 zi1 hang6, ji4 tin1 haa6 zi1 jyun6 jaa5."
 yue = "如果將軍有意聽從我嘅勸告，我願意南下去出使吳國、越國，北上出使齊國、魯國，東去出使宋國、衛國，西往出使晉國、楚國，說服各國為將軍建造方圓幾百里嘅大城池，設立幾十萬戶人口嘅封邑，尊奉將軍做諸侯，同天下人一齊改過自新、重新開始；遣散軍隊休息士卒，照顧返兄弟親族，一齊祭祀祖先。呢啲先至係聖人才士嘅作為，亦係天下人心所願啊。」"
 audio = "/media/zhuangzi/ch29/s016.mp3"
 
@@ -280,7 +280,7 @@ audio = "/media/zhuangzi/ch29/s035.mp3"
 [[extra.sentences]]
 id = 36
 zh = "操有時之具，而託於無窮之間，忽然無異騏驥之馳過隙也。不能悅其志意，養其壽命者，皆非通道者也。丘之所言，皆吾之所棄也。"
-jyutping = "cou1 jau5 si4 zi1 geoi6, ji4 tok3 jyu1 mou4 kung4 zi1 gaan1, fat1 jin4 mou4 ji6 kei4 kei3 zi1 ci4 gwo3 kwik1 jaa5. bat1 nang4 jyut6 kei4 zi3 ji3, joeng5 kei4 sau6 ming6 ze2, gaai1 fei1 tung1 dou6 ze2 jaa5. jau1 zi1 so2 jin4, gaai1 ng4 zi1 so2 hei3 jaa5."
+jyutping = "cou1 jau5 si4 zi1 geoi6, ji4 tok3 jyu1 mou4 kung4 zi1 gaan1, fat1 jin4 mou4 ji6 kei4 gei3 zi1 ci4 gwo3 kwik1 jaa5. bat1 nang4 jyut6 kei4 zi3 ji3, joeng5 kei4 sau6 ming6 ze2, gaai1 fei1 tung1 dou6 ze2 jaa5. jau1 zi1 so2 jin4, gaai1 ng4 zi1 so2 hei3 jaa5."
 yue = "憑住一個壽命有限嘅身體，寄託喺無窮無盡嘅天地之間，一轉眼就過去，同駿馬喺門縫前面一閃而過完全冇分別。如果連自己嘅心意都唔識得令佢歡悅，自己條命都唔識得去保養，呢啲人根本全部都唔係通曉大道嘅人！你孔丘講嗰套，全部都係我所拋棄唔要嘅嘢。"
 audio = "/media/zhuangzi/ch29/s036.mp3"
 
@@ -308,7 +308,7 @@ audio = "/media/zhuangzi/ch29/s039.mp3"
 [[extra.sentences]]
 id = 40
 zh = "丘所謂無病而自灸也。疾走，料虎頭，編虎須，幾不免虎口哉！」"
-jyutping = "jau1 so2 wai6 mou4 beng6 ji4 zi6 gau3 jaa5. zat6 zau2, liu2 fu2 tau4, pin1 fu2 seoi1, gei1 bat1 min5 fu2 hau2 zoi1!"
+jyutping = "jau1 so2 wai6 mou4 beng6 ji4 zi6 gau3 jaa5. zat6 zau2, liu6 fu2 tau4, pin1 fu2 seoi1, gei1 bat1 min5 fu2 hau2 zoi1!"
 yue = "我孔丘今次真係叫做冇病自己走去針灸（自討苦吃）！急急腳衝埋去摸老虎個頭、仲想幫老虎紮鬍鬚，爭啲連命都冇埋，差啲逃唔出虎口啊！」"
 audio = "/media/zhuangzi/ch29/s040.mp3"
 

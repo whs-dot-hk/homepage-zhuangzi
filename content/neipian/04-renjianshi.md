@@ -308,7 +308,7 @@ audio = "/media/zhuangzi/ch04/s039.mp3"
 [[extra.sentences]]
 id = 40
 zh = "形就而入，且為顚為滅，為崩為蹶；心和而出，且為聲為名，為妖為孽。"
-jyutping = "jing4 zau6 ji4 jap6, ce2 wai4 din1 wai4 mit6, wai4 bang1 wai4 kyut3; sam1 wo4 ji4 ceot1, ce2 wai4 sing1 wai4 ming4, wai4 jiu1 wai4 jip6."
+jyutping = "jing4 zau6 ji4 jap6, ce2 wai4 din1 wai4 mit6, wai4 bang1 wai4 kyut3; sam1 wo4 ji4 ceot1, ce2 wai4 sing1 wai4 ming4, wai4 jiu1 wai4 jit6."
 yue = "「點解呢？因為如果外在順從而跟埋一齊陷落，將來就會同佢一齊傾覆滅亡、一齊崩潰跌倒；如果內心嘅和善太過顯露出嚟，就會變成博取好名聲、沽名釣譽嘅做法，喺暴虐者眼中反而成為惹厭嘅妖孽禍胎！"
 audio = "/media/zhuangzi/ch04/s040.mp3"
 

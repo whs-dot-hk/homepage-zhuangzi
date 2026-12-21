@@ -203,7 +203,7 @@ audio = "/media/zhuangzi/ch07/s024.mp3"
 [[extra.sentences]]
 id = 25
 zh = "儵與忽謀報渾沌之德，曰：「人皆有七竅，以視聽食息，此獨無有，嘗試鑿之。」日鑿一竅，七日而渾沌死。"
-jyutping = "suk1 jyu5 fat1 mau4 bou3 wan6 deon6 zi1 dak1, jyut6: jan4 gaai1 jau5 cat1 hiu3, ji5 si6 ting1 sik6 sik1, ci2 duk6 mou4 jau5, soeng4 si3 zok6 zi1. jat6 zok6 jat1 hiu3, cat1 jat6 ji4 wan6 deon6 sei2."
+jyutping = "suk1 jyu5 fat1 mau4 bou3 wan6 deon6 zi1 dak1, jyut6: jan4 gaai1 jau5 cat1 kiu3, ji5 si6 ting1 sik6 sik1, ci2 duk6 mou4 jau5, soeng4 si3 zok6 zi1. jat6 zok6 jat1 kiu3, cat1 jat6 ji4 wan6 deon6 sei2."
 yue = "儵同忽一齊商量點樣報答渾沌嘅恩德，就話：「個個人都有眼耳口鼻七個孔竅（七竅），用嚟睇嘢、聽嘢、食嘢同呼吸，淨係得佢一個咩都冇，不如我哋試下幫佢鑿返出嚟啦！」於是佢哋每日幫渾沌鑿一個孔竅，鑿到第七日，渾沌就咁死咗喇。"
 audio = "/media/zhuangzi/ch07/s025.mp3"
 

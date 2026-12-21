@@ -287,7 +287,7 @@ audio = "/media/zhuangzi/ch23/s036.mp3"
 [[extra.sentences]]
 id = 37
 zh = "出無本，入無竅，有實而無乎處，有長而無乎本剽，有所出而無竅者有實。有實而無乎處者，宇也；有長而無本剽者，宙也。"
-jyutping = "ceot1 mou4 bun2, jap6 mou4 hiu3, jau5 sat6 ji4 mou4 fu4 cyu3, jau5 coeng4 ji4 mou4 fu4 bun2 piu3, jau5 so2 ceot1 ji4 mou4 hiu3 ze2 jau5 sat6. jau5 sat6 ji4 mou4 fu4 cyu3 ze2, jyu5 jaa5; jau5 coeng4 ji4 mou4 bun2 piu3 ze2, zau6 jaa5."
+jyutping = "ceot1 mou4 bun2, jap6 mou4 kiu3, jau5 sat6 ji4 mou4 fu4 cyu3, jau5 coeng4 ji4 mou4 fu4 bun2 piu3, jau5 so2 ceot1 ji4 mou4 kiu3 ze2 jau5 sat6. jau5 sat6 ji4 mou4 fu4 cyu3 ze2, jyu5 jaa5; jau5 coeng4 ji4 mou4 bun2 piu3 ze2, zau6 jaa5."
 yue = "佢生出嚟睇唔見源頭（無本），返入去亦睇唔見孔竅（無竅）；佢實實在在存在，但又搵唔到固定嘅處所（無乎處）；佢綿延不斷，但又搵唔到開頭同盡頭（無乎本剽）。明明有萬物從中生出但又無出入口，就證明佢係真實存在嘅。實存而無固定方所限制嘅，就係空間（宇）；綿延長久而無始無終嘅，就係時間（宙）。"
 audio = "/media/zhuangzi/ch23/s037.mp3"
 

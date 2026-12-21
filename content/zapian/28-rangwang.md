@@ -112,21 +112,21 @@ audio = "/media/zhuangzi/ch28/s011.mp3"
 [[extra.sentences]]
 id = 12
 zh = "越人三世弑其君，王子搜患之，逃乎丹穴，而越國無君，求王子搜不得，從之丹穴。王子搜不肯出，越人薰之以艾，乘以玉輿。"
-jyutping = "jyut6 jan4 saam1 sai3 si3 kei4 gwan1, wong4 zi2 sau2 waan6 zi1, tou4 fu4 daan1 jyut6, ji4 jyut6 gwok3 mou4 gwan1, kau4 wong4 zi2 sau2 bat1 dak1, cung4 zi1 daan1 jyut6. wong4 zi2 sau2 bat1 hang2 ceot1, jyut6 jan4 fan1 zi1 ji5 ngaai6, sing4 ji5 juk6 jyu4."
+jyutping = "jyut6 jan4 saam1 sai3 si3 kei4 gwan1, wong4 zi2 sau1 waan6 zi1, tou4 fu4 daan1 jyut6, ji4 jyut6 gwok3 mou4 gwan1, kau4 wong4 zi2 sau1 bat1 dak1, cung4 zi1 daan1 jyut6. wong4 zi2 sau1 bat1 hang2 ceot1, jyut6 jan4 fan1 zi1 ji5 ngaai6, sing4 ji5 juk6 jyu4."
 yue = "越國嘅人連續三代都殺死佢哋嘅國君，王子搜好驚呢件事，於是逃走躲入深山丹穴入面，搞到越國冇咗國君。越國人四圍搵王子搜都搵唔到，最後追蹤到去丹穴。王子搜死都唔肯出嚟，越國人就喺洞口燒艾草用煙薰逼佢出嚟，然後扶佢坐上華貴嘅玉車。"
 audio = "/media/zhuangzi/ch28/s012.mp3"
 
 [[extra.sentences]]
 id = 13
 zh = "王子搜援綏登車，仰天而呼曰：「君乎！君乎！獨不可以舍我乎？」王子搜非惡為君也，惡為君之患也。"
-jyutping = "wong4 zi2 sau2 wun4 seoi1 dang1 ce1, joeng5 tin1 ji4 fu1 jyut6: gwan1 fu4! gwan1 fu4! duk6 bat1 ho2 ji5 se2 ngo5 fu4? wong4 zi2 sau2 fei1 wu3 wai4 gwan1 jaa5, wu3 wai4 gwan1 zi1 waan6 jaa5."
+jyutping = "wong4 zi2 sau1 wun4 seoi1 dang1 ce1, joeng5 tin1 ji4 fu1 jyut6: gwan1 fu4! gwan1 fu4! duk6 bat1 ho2 ji5 se2 ngo5 fu4? wong4 zi2 sau1 fei1 wu3 wai4 gwan1 jaa5, wu3 wai4 gwan1 zi1 waan6 jaa5."
 yue = "王子搜拉住車上條繩索登車，抬起頭望住個天大嗌：「做國君呀！做國君呀！難道真係唔可以放過我咩？」王子搜並唔係討厭做國君，而係討厭做國君所帶嚟嘅殺身禍患。"
 audio = "/media/zhuangzi/ch28/s013.mp3"
 
 [[extra.sentences]]
 id = 14
 zh = "若王子搜者，可謂不以國傷生矣，此固越人之所欲得為君也。"
-jyutping = "joek6 wong4 zi2 sau2 ze2, ho2 wai6 bat1 ji5 gwok3 soeng1 sang1 ji5, ci2 gu3 jyut6 jan4 zi1 so2 juk6 dak1 wai4 gwan1 jaa5."
+jyutping = "joek6 wong4 zi2 sau1 ze2, ho2 wai6 bat1 ji5 gwok3 soeng1 sang1 ji5, ci2 gu3 jyut6 jan4 zi1 so2 juk6 dak1 wai4 gwan1 jaa5."
 yue = "好似王子搜呢種人，真係算得上唔肯為咗國家權位而傷害自己性命喇；正正因為佢咁重生命而唔貪權位，先至係越國人最想搵返嚟做國君嘅原因呀。"
 audio = "/media/zhuangzi/ch28/s014.mp3"
 
@@ -287,7 +287,7 @@ audio = "/media/zhuangzi/ch28/s036.mp3"
 [[extra.sentences]]
 id = 37
 zh = "曾子居衞，縕袍無表，顏色腫噲，手足胼胝，三日不舉火，十年不製衣，正冠而纓絕，捉衿而肘見，納屨而踵決，曳縰而歌商頌，聲滿天地，若出金石，天子不得臣，諸侯不得友。"
-jyutping = "zang1 zi2 geoi1 wai6, wan3 pou4 mou4 biu2, ngaan4 sik1 zung2 faai3, sau2 zuk1 pin4 zi1, saam1 jat6 bat1 geoi2 fo2, sap6 nin4 bat1 zai3 ji1, zing3 gun1 ji4 jing1 zyut6, zuk1 kam1 ji4 zaau2 jin6, naap6 geoi3 ji4 zung2 kyut3, jai5 si2 ji4 go1 soeng1 zung6, sing1 mun5 tin1 dei6, joek6 ceot1 gam1 sek6, tin1 zi2 bat1 dak1 san4, zyu1 hau4 bat1 dak1 jau5."
+jyutping = "zang1 zi2 geoi1 wai6, wan3 pou4 mou4 biu2, ngaan4 sik1 zung2 faai3, sau2 zuk1 pin4 zi1, saam1 jat6 bat1 geoi2 fo2, sap6 nin4 bat1 zai3 ji1, zing3 gun1 ji4 jing1 zyut6, zuk1 kam1 ji4 zaau2 jin6, naap6 geoi3 ji4 zung2 kyut3, jai6 si2 ji4 go1 soeng1 zung6, sing1 mun5 tin1 dei6, joek6 ceot1 gam1 sek6, tin1 zi2 bat1 dak1 san4, zyu1 hau4 bat1 dak1 jau5."
 yue = "曾子住喺衞國嗰陣，著住件用亂麻絲做夾綿、連面布都磨爛埋嘅舊袍，營養不良到面色浮腫，手腳生滿厚繭，成日三日都冇米落鑊開火煮飯，十年都冇造過一件新衫；佢想拉正頂帽，條帽帶就斷；拉一拉件衫領，個手肘就穿窿露咗出嚟；想拉好隻鞋著入去，個鞋踭就爆開；但係佢拖住隻爛鞋行路，照樣高聲吟唱《商頌》，歌聲洪亮到充滿天地之間，好似鐘磬金石發出嘅樂聲咁清越！連天子都唔能夠收佢做臣下，諸侯都唔敢隨便同佢稱兄道弟。"
 audio = "/media/zhuangzi/ch28/s037.mp3"
 

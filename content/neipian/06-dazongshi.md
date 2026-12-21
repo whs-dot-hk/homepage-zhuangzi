@@ -175,7 +175,7 @@ audio = "/media/zhuangzi/ch06/s020.mp3"
 [[extra.sentences]]
 id = 21
 zh = "狶韋氏得之，以挈天地；伏戲得之，以襲氣母；維斗得之，終古不忒；日月得之，終古不息；堪坏得之，以襲崐崘；馮夷得之，以遊大川；"
-jyutping = "hei1 wai4 si6 dak1 zi1, ji5 kit3 tin1 dei6; fuk6 hei1 dak1 zi1, ji5 zaap6 hei3 mou5; wai4 dau2 dak1 zi1, zung1 gu2 bat1 tik1; jat6 jyut6 dak1 zi1, zung1 gu2 bat1 sik1; ham1 pui1 dak1 zi1, ji5 zaap6 kwan1 leon4; pang4 ji4 dak1 zi1, ji5 jau4 daai6 cyun1;"
+jyutping = "hei1 wai4 si6 dak1 zi1, ji5 kit3 tin1 dei6; fuk6 hei1 dak1 zi1, ji5 zaap6 hei3 mou5; wai4 dau2 dak1 zi1, zung1 gu2 bat1 tik1; jat6 jyut6 dak1 zi1, zung1 gu2 bat1 sik1; ham1 pui1 dak1 zi1, ji5 zaap6 gwan1 leon4; pang4 ji4 dak1 zi1, ji5 jau4 daai6 cyun1;"
 yue = "狶韋氏領悟咗大道，用佢嚟提領整理天地萬物；伏羲氏得到大道，用佢嚟契合宇宙元氣本源；北斗星得到大道，萬古以嚟運行都毫無差錯；太陽同月亮得到大道，千秋萬代運作不息；神明堪坏得到大道，得以守護管理崑崙山；河神馮夷得到大道，得以暢遊黃河大川；"
 audio = "/media/zhuangzi/ch06/s021.mp3"
 
@@ -378,7 +378,7 @@ audio = "/media/zhuangzi/ch06/s049.mp3"
 [[extra.sentences]]
 id = 50
 zh = "故曰：魚相忘乎江湖，人相忘乎道術。」子貢曰：「敢問畸人？」曰：「畸人者，畸於人而侔於天。"
-jyutping = "gu3 jyut6: jyu4 soeng1 mong4 fu4 gong1 wu4, jan4 soeng1 mong4 fu4 dou6 seot6. zi2 gung3 jyut6: gam2 man6 kei1 jan4? jyut6: kei1 jan4 ze2, kei1 jyu1 jan4 ji4 mau4 jyu1 tin1."
+jyutping = "gu3 jyut6: jyu4 soeng1 mong4 fu4 gong1 wu4, jan4 soeng1 mong4 fu4 dou6 seot6. zi2 gung3 jyut6: gam2 man6 gei1 jan4? jyut6: gei1 jan4 ze2, gei1 jyu1 jan4 ji4 mau4 jyu1 tin1."
 yue = "所以話：魚喺江湖大水之中彼此相忘，人喺大道之中亦忘懷世俗機巧。」子貢再問：「咁請問咩係『畸人』（奇特超俗嘅人）呢？」孔子答：「所謂『畸人』，就係喺世俗人眼中顯得格格不入，但其實完全合乎自然大道（侔於天）嘅人。"
 audio = "/media/zhuangzi/ch06/s050.mp3"
 

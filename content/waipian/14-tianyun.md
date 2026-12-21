@@ -147,7 +147,7 @@ audio = "/media/zhuangzi/ch14/s016.mp3"
 [[extra.sentences]]
 id = 17
 zh = "汝委蛇，故怠。吾又奏之以無怠之聲，調之以自然之命，故若混逐叢生，林樂而無形，布揮而不曳，幽昏而無聲，動於無方，居於窈冥，或謂之死，或謂之生，或謂之實，或謂之榮，行流散徙，不主常聲。"
-jyutping = "jyu5 wai1 ji4, gu3 toi5. ng4 jau6 zau3 zi1 ji5 mou4 toi5 zi1 sing1, tiu4 zi1 ji5 zi6 jin4 zi1 ming6, gu3 joek6 wan6 zuk6 cung4 sang1, lam4 lok6 ji4 mou4 jing4, bou3 fai1 ji4 bat1 jai5, jau1 fan1 ji4 mou4 sing1, dung6 jyu1 mou4 fong1, geoi1 jyu1 miu5 ming5, waak6 wai6 zi1 sei2, waak6 wai6 zi1 sang1, waak6 wai6 zi1 sat6, waak6 wai6 zi1 wing4, hang4 lau4 saan3 saai2, bat1 zyu2 soeng4 sing1."
+jyutping = "jyu5 wai1 ji4, gu3 toi5. ng4 jau6 zau3 zi1 ji5 mou4 toi5 zi1 sing1, tiu4 zi1 ji5 zi6 jin4 zi1 ming6, gu3 joek6 wan6 zuk6 cung4 sang1, lam4 lok6 ji4 mou4 jing4, bou3 fai1 ji4 bat1 jai6, jau1 fan1 ji4 mou4 sing1, dung6 jyu1 mou4 fong1, geoi1 jyu1 miu5 ming5, waak6 wai6 zi1 sei2, waak6 wai6 zi1 sang1, waak6 wai6 zi1 sat6, waak6 wai6 zi1 wing4, hang4 lau4 saan3 saai2, bat1 zyu2 soeng4 sing1."
 yue = "你達到隨順無心，所以先至覺得鬆弛懈怠。跟住我再為你演奏連『鬆怠』都化掉嘅無聲之樂，用自然天命去調和，所以佢就好似萬物混同追逐、叢聚而生，如同萬物並樂（林樂）卻冇固定形相，廣布揮灑而唔會牽強拖曳，幽深昏暗而聽唔見聲響，喺冇特定方向嘅地方律動，安居於深邃冥漠之中；有人話佢係死，有人話佢係生，有人話佢係結實，有人話佢係繁榮，流動散佈遷徙，唔會死守任何固定嘅音調。"
 audio = "/media/zhuangzi/ch14/s017.mp3"
 

@@ -126,7 +126,7 @@ audio = "/media/zhuangzi/ch18/s013.mp3"
 [[extra.sentences]]
 id = 14
 zh = "支離叔與滑介叔觀於冥伯之丘，崐崘之虛，黃帝之所休。俄而柳生其左肘，其意蹷蹷然惡之。支離叔曰：「子惡之乎？」滑介叔曰：「亡，予何惡？"
-jyutping = "zi1 lei4 suk1 jyu5 gwat1 gaai3 suk1 gun1 jyu1 ming5 baak3 zi1 jau1, kwan1 leon4 zi1 heoi1, wong4 dai3 zi1 so2 jau1. ngo4 ji4 lau4 sang1 kei4 zo2 zaau2, kei4 ji3 kyut3 kyut3 jin4 wu3 zi1. zi1 lei4 suk1 jyut6: zi2 wu3 zi1 fu4? gwat1 gaai3 suk1 jyut6: mou4, jyu4 ho4 wu3?"
+jyutping = "zi1 lei4 suk1 jyu5 gwat1 gaai3 suk1 gun1 jyu1 ming5 baak3 zi1 jau1, gwan1 leon4 zi1 heoi1, wong4 dai3 zi1 so2 jau1. ngo4 ji4 lau4 sang1 kei4 zo2 zaau2, kei4 ji3 kyut3 kyut3 jin4 wu3 zi1. zi1 lei4 suk1 jyut6: zi2 wu3 zi1 fu4? gwat1 gaai3 suk1 jyut6: mou4, jyu4 ho4 wu3?"
 yue = "支離叔同滑介叔一齊去到冥伯之丘、崑崙山墟——亦即係傳說中黃帝曾經休息嘅地方——觀賞天地變化。點知忽然間，滑介叔左邊手臂肘生咗一個大肉瘤（柳，通「瘤」），佢神情有啲驚動不安（蹷蹷然），好似好厭惡個瘤咁。支離叔見到就問佢：「你好討厭呢個瘤咩？」滑介叔答：「冇啊，我有乜嘢好討厭呢？"
 audio = "/media/zhuangzi/ch18/s014.mp3"
 
@@ -203,7 +203,7 @@ audio = "/media/zhuangzi/ch18/s024.mp3"
 [[extra.sentences]]
 id = 25
 zh = "且汝獨不聞邪？昔者海鳥止於魯郊，魯侯御而觴之于廟，奏九韶以為樂，具太牢以為膳。鳥乃眩視憂悲，不敢食一臠，不敢飲一杯，三日而死。"
-jyutping = "ce2 jyu5 duk6 bat1 man4 je4? sik1 ze2 hoi2 niu5 zi2 jyu1 lou5 gaau1, lou5 hau4 jyu6 ji4 soeng1 zi1 jyu1 miu6, zau3 gau2 siu4 ji5 wai4 ngok6, geoi6 taai3 lou4 ji5 wai4 sin6. niu5 naai5 jyun4 si6 jau1 bei1, bat1 gam2 sik6 jat1 lyun5, bat1 gam2 jam2 jat1 bui1, saam1 jat6 ji4 sei2."
+jyutping = "ce2 jyu5 duk6 bat1 man4 je4? sik1 ze2 hoi2 niu5 zi2 jyu1 lou5 gaau1, lou5 hau4 jyu6 ji4 soeng1 zi1 jyu1 miu6, zau3 gau2 siu4 ji5 wai4 ngok6, geoi6 taai3 lou4 ji5 wai4 sin6. niu5 naai5 jyun6 si6 jau1 bei1, bat1 gam2 sik6 jat1 lyun5, bat1 gam2 jam2 jat1 bui1, saam1 jat6 ji4 sei2."
 yue = "況且你唔係聽過呢件事咩？從前有隻海鳥飛嚟停喺魯國郊外，魯侯竟然親自去迎接，仲喺宗廟擺酒宴款待佢，演奏尊貴嘅《九韶》雅樂畀佢聽，準備牛羊豬三牲齊備嘅太牢盛宴作為膳食。點知隻海鳥睇到眼花撩亂、又驚又憂愁（眩視憂悲），連一塊細肉都唔敢食，連一杯酒都唔敢飲，過咗三日就死咗。"
 audio = "/media/zhuangzi/ch18/s025.mp3"
 

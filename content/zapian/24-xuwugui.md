@@ -91,7 +91,7 @@ audio = "/media/zhuangzi/ch24/s008.mp3"
 [[extra.sentences]]
 id = 9
 zh = "夫逃虛空者，藜藋柱乎鼪鼬之逕，踉位其空，聞人足音，跫然而喜矣，有況乎昆弟親戚之謦欬其側者乎？久矣夫，莫以真人之言謦欬吾君之側乎！」"
-jyutping = "fu4 tou4 heoi1 hung1 ze2, lai4 diu6 cyu5 fu4 sang1 jau6 zi1 ging3, loeng6 wai6 kei4 hung1, man4 jan4 zuk1 jam1, kung4 jin4 ji4 hei2 ji5, jau6 fong3 fu4 kwan1 dai6 can1 cik1 zi1 hing3 koi3 kei4 zak1 ze2 fu4? gau2 ji5 fu4, mok6 ji5 zan1 jan4 zi1 jin4 hing3 koi3 ng4 gwan1 zi1 zak1 fu4!"
+jyutping = "fu4 tou4 heoi1 hung1 ze2, lai4 diu6 cyu5 fu4 sang1 jau6 zi1 ging3, loeng6 wai6 kei4 hung1, man4 jan4 zuk1 jam1, kung4 jin4 ji4 hei2 ji5, jau6 fong3 fu4 gwan1 dai6 can1 cik1 zi1 hing3 koi3 kei4 zak1 ze2 fu4? gau2 ji5 fu4, mok6 ji5 zan1 jan4 zi1 jin4 hing3 koi3 ng4 gwan1 zi1 zak1 fu4!"
 yue = "「嗰啲逃到荒涼無人地方嘅人，雜草（藜藋）塞滿黃鼠狼出沒嘅小路，佢哋喺空曠荒野中行到趑趄不前，一聽到人嘅腳步聲，『跫』一聲就已經欣喜若狂，更何況係自己兄弟親戚喺身邊輕聲咳兩聲、傾下偈（謦欬）呢！太耐冇人用真正貼近人性、真人嘅說話喺我哋君主身邊輕聲講過嘢喇！」"
 audio = "/media/zhuangzi/ch24/s009.mp3"
 
@@ -140,7 +140,7 @@ audio = "/media/zhuangzi/ch24/s015.mp3"
 [[extra.sentences]]
 id = 16
 zh = "君亦必無盛鶴列於麗譙之間，無徒驥於錙壇之宮，無藏逆於得，無以巧勝人，無以謀勝人，無以戰勝人。"
-jyutping = "gwan1 jik6 bit1 mou4 sing6 hok6 lit6 jyu1 lai6 ciu4 zi1 gaan1, mou4 tou4 kei3 jyu1 zi1 taan4 zi1 gung1, mou4 cong4 jik6 jyu1 dak1, mou4 ji5 haau2 sing3 jan4, mou4 ji5 mau4 sing3 jan4, mou4 ji5 zin3 sing3 jan4."
+jyutping = "gwan1 jik6 bit1 mou4 sing6 hok6 lit6 jyu1 lai6 ciu4 zi1 gaan1, mou4 tou4 gei3 jyu1 zi1 taan4 zi1 gung1, mou4 cong4 jik6 jyu1 dak1, mou4 ji5 haau2 sing3 jan4, mou4 ji5 mau4 sing3 jan4, mou4 ji5 zin3 sing3 jan4."
 yue = "「君主你亦一定要避免喺高大華麗嘅城樓（麗譙）之間擺開好似白鶴展翼咁威武嘅軍陣，唔好喺錙壇宮室附近屯駐步兵同騎兵，唔好將悖逆私心暗藏喺『求得功利』嘅念頭之中，唔好用機巧勝過人，唔好用陰謀勝過人，唔好用戰爭勝過人。」"
 audio = "/media/zhuangzi/ch24/s016.mp3"
 
@@ -161,7 +161,7 @@ audio = "/media/zhuangzi/ch24/s018.mp3"
 [[extra.sentences]]
 id = 19
 zh = "黃帝將見大隗乎具茨之山，方明為御，昌㝢驂乘，張若、謵朋前馬，昆閽、滑稽後車，至於襄城之野，七聖皆迷，無所問塗。"
-jyutping = "wong4 dai3 zoeng1 gin3 daai6 ngai5 fu4 geoi6 ci4 zi1 saan1, fong1 ming4 wai4 jyu6, coeng1 jyu5 caam1 sing6, zoeng1 joek6, zaap6 pang4 cin4 maa5, kwan1 fan1, gwat1 kai1 hau6 ce1, zi3 jyu1 soeng1 sing4 zi1 je5, cat1 sing3 gaai1 mai4, mou4 so2 man6 tou4."
+jyutping = "wong4 dai3 zoeng1 gin3 daai6 ngai5 fu4 geoi6 ci4 zi1 saan1, fong1 ming4 wai4 jyu6, coeng1 jyu5 caam1 sing6, zoeng1 joek6, zaap6 pang4 cin4 maa5, gwan1 fan1, gwat1 kai1 hau6 ce1, zi3 jyu1 soeng1 sing4 zi1 je5, cat1 sing3 gaai1 mai4, mou4 so2 man6 tou4."
 yue = "黃帝準備去具茨山拜見高人「大隗」，由方明駕車，昌㝢做隨車護衛，張若同謵朋喺馬前開路，昆閽同滑稽跟喺車後護駕；去到襄城嘅荒野時，七位聖賢竟然全部迷失方向，完全唔知可以向邊個問路。"
 audio = "/media/zhuangzi/ch24/s019.mp3"
 
@@ -532,7 +532,7 @@ audio = "/media/zhuangzi/ch24/s071.mp3"
 [[extra.sentences]]
 id = 72
 zh = "舜有羶行，百姓悅之，故三徙成都，至鄧之墟，而十有萬家。堯聞舜之賢，舉之童土之地，曰：「冀得其來之澤。」"
-jyutping = "seon3 jau5 zin1 hang6, baak3 sing3 jyut6 zi1, gu3 saam1 saai2 sing4 dou1, zi3 dang6 zi1 heoi1, ji4 sap6 jau6 maan6 gaa1. jiu4 man4 seon3 zi1 jin4, geoi2 zi1 tung4 tou2 zi1 dei6, jyut6: kei3 dak1 kei4 loi4 zi1 zaak6."
+jyutping = "seon3 jau5 zin1 hang6, baak3 sing3 jyut6 zi1, gu3 saam1 saai2 sing4 dou1, zi3 dang6 zi1 heoi1, ji4 sap6 jau6 maan6 gaa1. jiu4 man4 seon3 zi1 jin4, geoi2 zi1 tung4 tou2 zi1 dei6, jyut6: gei3 dak1 kei4 loi4 zi1 zaak6."
 yue = "舜就有呢種惹人追逐嘅「羶行」（賢德之名），百姓好鍾意佢，所以佢三次搬屋都好快聚集成一個大都市，去到鄧地嘅廢墟，竟然吸引咗十幾萬戶人跟住嚟。堯聽聞舜咁賢能，就舉薦佢去貧瘠草木不生嘅「童土之地」，話：「希望得到佢帶嚟嘅恩澤。」"
 audio = "/media/zhuangzi/ch24/s072.mp3"
 

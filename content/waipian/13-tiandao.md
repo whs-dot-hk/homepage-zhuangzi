@@ -210,7 +210,7 @@ audio = "/media/zhuangzi/ch13/s025.mp3"
 [[extra.sentences]]
 id = 26
 zh = "倒道而言，迕道而說者，人之所治也，安能治人？驟而語形名賞罰，此有知治之具，非知治之道，可用於天下，不足以用天下，此之謂辯士，一曲之人也。"
-jyutping = "dou2 dou6 ji4 jin4, ng5 dou6 ji4 syut3 ze2, jan4 zi1 so2 zi6 jaa5, on1 nang4 zi6 jan4? zaau6 ji4 jyu5 jing4 ming4 soeng2 fat6, ci2 jau5 zi1 zi6 zi1 geoi6, fei1 zi1 zi6 zi1 dou6, ho2 jung6 jyu1 tin1 haa6, bat1 zuk1 ji5 jung6 tin1 haa6, ci2 zi1 wai6 bin6 si6, jat1 kuk1 zi1 jan4 jaa5."
+jyutping = "dou2 dou6 ji4 jin4, ng6 dou6 ji4 syut3 ze2, jan4 zi1 so2 zi6 jaa5, on1 nang4 zi6 jan4? zaau6 ji4 jyu5 jing4 ming4 soeng2 fat6, ci2 jau5 zi1 zi6 zi1 geoi6, fei1 zi1 zi6 zi1 dou6, ho2 jung6 jyu1 tin1 haa6, bat1 zuk1 ji5 jung6 tin1 haa6, ci2 zi1 wai6 bin6 si6, jat1 kuk1 zi1 jan4 jaa5."
 yue = "顛倒大道次序去立論、違背大道規律（迕，逆）去游說嘅人，本身只係應該俾人管理嘅下屬角色，又點有資格去治理他人呢？急於大談形名賞罰嘅人，只係識得治理嘅工具技術，唔係識得治理嘅大道；呢啲人只可以俾天下君主所用，唔足以反過嚟駕馭天下，呢種人就叫做口舌辯士，只見到片面道理（一曲）嘅人。"
 audio = "/media/zhuangzi/ch13/s026.mp3"
 

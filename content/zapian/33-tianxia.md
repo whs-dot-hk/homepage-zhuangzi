@@ -217,7 +217,7 @@ audio = "/media/zhuangzi/ch33/s026.mp3"
 [[extra.sentences]]
 id = 27
 zh = "以堅白同異之辯相訾，以觭偶不仵之辭相應，以巨子為聖人，皆願為之尸，冀得為其後世，至今不決。墨翟、禽滑釐之意則是，其行則非也。"
-jyutping = "ji5 gin1 baak6 tung4 ji6 zi1 bin6 soeng1 zi2, ji5 gei1 ngau5 bat1 ng5 zi1 ci4 soeng1 jing3, ji5 geoi6 zi2 wai4 sing3 jan4, gaai1 jyun6 wai4 zi1 si1, kei3 dak1 wai4 kei4 hau6 sai3, zi3 gam1 bat1 kyut3. mak6 dik6, kam4 gwat1 lei4 zi1 ji3 zak1 si6, kei4 hang6 zak1 fei1 jaa5."
+jyutping = "ji5 gin1 baak6 tung4 ji6 zi1 bin6 soeng1 zi2, ji5 gei1 ngau5 bat1 ng5 zi1 ci4 soeng1 jing3, ji5 geoi6 zi2 wai4 sing3 jan4, gaai1 jyun6 wai4 zi1 si1, gei3 dak1 wai4 kei4 hau6 sai3, zi3 gam1 bat1 kyut3. mak6 dik6, kam4 gwat1 lei4 zi1 ji3 zak1 si6, kei4 hang6 zak1 fei1 jaa5."
 yue = "佢哋用「堅白」、「同異」呢類邏輯詭辯互相攻訐，用奇偶唔相合（觭偶不仵）嘅怪論互相駁斥，各自推舉自己派系嘅領袖「巨子」做聖人，個個都想做祭主代表，希望繼承做後代掌門，爭拗到今日都未有定論。其實墨翟同禽滑釐當初救世嘅立意係啱嘅，但具體做法就行錯方向。"
 audio = "/media/zhuangzi/ch33/s027.mp3"
 
@@ -322,7 +322,7 @@ audio = "/media/zhuangzi/ch33/s041.mp3"
 [[extra.sentences]]
 id = 42
 zh = "推而後行，曳而後往，若飄風之還，若羽之旋，若磨石之隧。全而無非，動靜無過，未嘗有罪。是何故？"
-jyutping = "teoi1 ji4 hau6 hang4, jai5 ji4 hau6 wong5, joek6 piu1 fung1 zi1 syun4, joek6 jyu5 zi1 syun4, joek6 mo6 sek6 zi1 seoi6. cyun4 ji4 mou4 fei1, dung6 zing6 mou4 gwo3, mei6 soeng4 jau5 zeoi6. si6 ho4 gu3?"
+jyutping = "teoi1 ji4 hau6 hang4, jai6 ji4 hau6 wong5, joek6 piu1 fung1 zi1 syun4, joek6 jyu5 zi1 syun4, joek6 mo6 sek6 zi1 seoi6. cyun4 ji4 mou4 fei1, dung6 zing6 mou4 gwo3, mei6 soeng4 jau5 zeoi6. si6 ho4 gu3?"
 yue = "人哋推一推佢先郁一步，人哋拖一拖佢先跟住行，好似旋風咁隨氣流打轉，好似羽毛咁隨風飄旋，好似磨石咁俾人推動先轉。周全而無非議，無論郁定停都唔會有過失，從來未曾犯過罪責。呢個係咩原因呢？"
 audio = "/media/zhuangzi/ch33/s042.mp3"
 
@@ -490,7 +490,7 @@ audio = "/media/zhuangzi/ch33/s065.mp3"
 [[extra.sentences]]
 id = 66
 zh = "南方有畸人焉，曰黃繚，問天地所以不墜不陷、風雨雷霆之故，惠施不辭而應，不慮而對。"
-jyutping = "naam4 fong1 jau5 kei1 jan4 jin4, jyut6 wong4 liu4, man6 tin1 dei6 so2 ji5 bat1 zeoi6 bat1 haam6, fung1 jyu5 leoi4 ting4 zi1 gu3, wai6 si1 bat1 ci4 ji4 jing3, bat1 leoi6 ji4 deoi3."
+jyutping = "naam4 fong1 jau5 gei1 jan4 jin4, jyut6 wong4 liu4, man6 tin1 dei6 so2 ji5 bat1 zeoi6 bat1 haam6, fung1 jyu5 leoi4 ting4 zi1 gu3, wai6 si1 bat1 ci4 ji4 jing3, bat1 leoi6 ji4 deoi3."
 yue = "南方有個超俗奇人叫黃繚，問惠施天地點解唔會跌落嚟又唔會陷落去，仲有風雨雷霆形成嘅原因，惠施完全唔推辭，諗都唔使諗就即刻應對。"
 audio = "/media/zhuangzi/ch33/s066.mp3"
 

@@ -147,7 +147,7 @@ audio = "/media/zhuangzi/ch21/s016.mp3"
 [[extra.sentences]]
 id = 17
 zh = "孔子見老耼，老耼新沐，方將被髮而乾，慹然似非人。孔子便而待之，少焉，見曰：「丘也眩與？其信然與？"
-jyutping = "hung2 zi2 gin3 lou5 daam1, lou5 daam1 san1 muk6, fong1 zoeng1 pei1 faat3 ji4 gon1, zap1 jin4 ci5 fei1 jan4. hung2 zi2 bin6 ji4 doi6 zi1, siu2 jin4, gin3 jyut6: jau1 jaa5 jyun4 jyu4? kei4 seon3 jin4 jyu4?"
+jyutping = "hung2 zi2 gin3 lou5 daam1, lou5 daam1 san1 muk6, fong1 zoeng1 pei1 faat3 ji4 gon1, zap1 jin4 ci5 fei1 jan4. hung2 zi2 bin6 ji4 doi6 zi1, siu2 jin4, gin3 jyut6: jau1 jaa5 jyun6 jyu4? kei4 seon3 jin4 jyu4?"
 yue = "孔子去拜見老聃，當時老聃啱啱洗完頭，正將頭髮披散開嚟晾乾，成個人靜止不動好似唔係有血氣嘅活人咁。孔子退避喺一旁靜靜等候，過咗一陣，先至上前拜見講：「係我孔丘眼花呀，定係真係見到咁樣嘅境界呢？"
 audio = "/media/zhuangzi/ch21/s017.mp3"
 
