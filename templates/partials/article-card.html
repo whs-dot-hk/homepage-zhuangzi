@@ -14,12 +14,12 @@
       {% endif %}
     </div>
     <h3 class="ledger-title">
-      <a href="{{ item.permalink | safe }}">{{ item.title }}</a>
+      <a href="{{ item.path | safe }}">{{ item.title }}</a>
     </h3>
     <p class="ledger-excerpt">{{ item.description }}</p>
   </div>
   <div class="ledger-meta">
     <span>{% if item.extra.stratum %}{{ item.extra.stratum }} · {% endif %}{% if item.extra.key_concepts %}{{ item.extra.key_concepts }}{% endif %}</span>
-    <a class="ledger-arrow" href="{{ item.permalink | safe }}" aria-hidden="true" tabindex="-1">進入朗讀 →</a>
+    <a class="ledger-arrow" href="{{ item.path | safe }}" aria-hidden="true" tabindex="-1">進入朗讀 →</a>
   </div>
 </article>

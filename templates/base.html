@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/site.css">
+  <style>{{ load_data(path="static/css/site.min.css") | safe }}</style>
   {% block adsense %}
   {% if config.extra.adsense_client %}
   <meta name="google-adsense-account" content="{{ config.extra.adsense_client }}">
