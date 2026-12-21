@@ -1,10 +1,10 @@
 +++
 title = "關於本站及《莊子》底本說明"
-description = "莊子粵語讀本（zhuangzi.whs.hk）嘅創立初衷、採用嘅古籍校勘底本、香港粵拼審音標準及作者黃向生簡介。"
+description = "莊子粵語讀本（zhuangzi.whs.hk）嘅創立初衷、採用嘅古籍校勘底本、香港粵拼審音標準及作者 Wong Heung Sang 簡介。"
 template = "trust-page.html"
 +++
 
-**莊子粵語讀本**（`https://zhuangzi.whs.hk`）係一個由香港寫作人兼系統工程師**黃向生（Wong Heung Sang）**獨立編撰同維護嘅全廣東話《莊子》有聲古籍研讀平台。
+**莊子粵語讀本**（`https://zhuangzi.whs.hk`）係一個由香港寫作人兼系統工程師 **Wong Heung Sang** 獨立編撰同維護嘅全廣東話《莊子》有聲古籍研讀平台。
 
 本站專注於先秦道家經典**《莊子》全書三十三篇**——將嚴謹嘅文獻底本校勘、香港語言學學會粵語拼音（Jyutping）、真人級香港廣東話逐句朗讀音檔，同埋貼近現代人處境嘅廣東話白話解讀結合埋一齊。
 
@@ -32,7 +32,7 @@ template = "trust-page.html"
 
 ## 關於作者
 
-**黃向生（Wong Heung Sang）**居於香港，從事系統工程研發與古典文獻數碼化寫作，同時主理技術工程網站 [WHS Lab (`whs.hk`)](https://whs.hk) 及本《莊子》粵語研讀網站。
+**Wong Heung Sang** 居於香港，從事系統工程研發與古典文獻數碼化寫作，同時主理技術工程網站 [WHS Lab (`whs.hk`)](https://whs.hk) 及本《莊子》粵語研讀網站。
 
 - **所在地：** 香港特別行政區
 - **聯絡及勘誤電郵：** [contact@whs.hk](mailto:contact@whs.hk)

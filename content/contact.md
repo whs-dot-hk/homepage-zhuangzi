@@ -1,6 +1,6 @@
 +++
 title = "聯絡作者及字音勘誤"
-description = "就《莊子》粵語讀本（zhuangzi.whs.hk）嘅粵音審訂、古文譯解或網站功能向作者黃向生提出意見及勘誤。"
+description = "就《莊子》粵語讀本（zhuangzi.whs.hk）嘅粵音審訂、古文譯解或網站功能向作者 Wong Heung Sang 提出意見及勘誤。"
 template = "trust-page.html"
 +++
 
@@ -8,7 +8,7 @@ template = "trust-page.html"
 
 ## 直接聯絡方式
 
-- **編撰及維護：** 黃向生（Wong Heung Sang）
+- **編撰及維護：** Wong Heung Sang
 - **電子郵件：** **[contact@whs.hk](mailto:contact@whs.hk)**
 - **所在地：** 香港特別行政區
 - **系列主站：** [whs.hk](https://whs.hk)

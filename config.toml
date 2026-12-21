@@ -19,12 +19,12 @@ external_links_no_referrer = true
 site_url = "https://zhuangzi.whs.hk"
 parent_site_url = "https://whs.hk"
 adsense_client = "ca-pub-7747712454888576"
-author_name = "黃向生 (Wong Heung Sang)"
+author_name = "Wong Heung Sang"
 author_role = "香港古典文獻研讀者・系統工程師"
 author_location = "香港"
 author_email = "contact@whs.hk"
 author_youtube = "https://www.youtube.com/@swimming-bookstore"
-author_bio = "黃向生居於香港，長期研讀先秦道家典籍與歷代注疏（郭象、成玄英、憨山德清、王夫之），致力以地道廣東話語音、粵拼及現代認知心法整理《莊子》全書三十三篇。"
+author_bio = "Wong Heung Sang 居於香港，長期研讀先秦道家典籍與歷代注疏（郭象、成玄英、憨山德清、王夫之），致力以地道廣東話語音、粵拼及現代認知心法整理《莊子》全書三十三篇。"
 
 [[extra.categories]]
 title = "內篇"

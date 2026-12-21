@@ -6,7 +6,7 @@ template = "trust-page.html"
 
 *最後更新日期：2026 年 12 月 21 日*
 
-本私隱政策說明由**黃向生（Wong Heung Sang）**於香港營運嘅**莊子粵語讀本**（`https://zhuangzi.whs.hk/`）喺你瀏覽篇章、收聽粵語朗讀或使用互動檢索工具時，點樣收集、使用及保護相關資訊。
+本私隱政策說明由 **Wong Heung Sang** 於香港營運嘅**莊子粵語讀本**（`https://zhuangzi.whs.hk/`）喺你瀏覽篇章、收聽粵語朗讀或使用互動檢索工具時，點樣收集、使用及保護相關資訊。
 
 ## 一、毋須註冊帳戶或提交個人資料
 
@@ -35,4 +35,4 @@ template = "trust-page.html"
 
 ## 五、聯絡查詢
 
-如對本私隱政策有任何疑問，請電郵聯絡 **黃向生**：**[contact@whs.hk](mailto:contact@whs.hk)**。
+如對本私隱政策有任何疑問，請電郵聯絡 **Wong Heung Sang**：**[contact@whs.hk](mailto:contact@whs.hk)**。
