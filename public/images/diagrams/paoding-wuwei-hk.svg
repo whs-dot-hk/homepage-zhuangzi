@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" role="img" aria-label="莊子庖丁解牛三階段心法圖">
+  <rect width="860" height="310" rx="6" fill="#faf7f0" stroke="#c5b69c" stroke-width="2"/>
+  <text x="28" y="40" font-family="serif" font-size="20" font-weight="bold" fill="#181715">《養生主》庖丁解牛：由蠻力硬劈到「以無厚入有間」嘅三階段心法</text>
+  <text x="28" y="64" font-family="sans-serif" font-size="12.5" fill="#6e675d">族庖每月換刀（硬劈骨頭）· 良庖每年換刀（硬割肌肉）· 庖丁十九年解數千牛而刀刃如新（順空隙游走）</text>
+
+  <g font-family="sans-serif">
+    <rect x="28" y="88" width="250" height="192" fill="#fffdf9" stroke="#c5b69c"/>
+    <text x="46" y="116" font-size="12" font-weight="bold" fill="#6e675d">第一階段 · 初解牛時</text>
+    <text x="46" y="142" font-family="serif" font-size="16.5" font-weight="bold" fill="#181715">「所見無非牛者」</text>
+    <text x="46" y="170" font-size="12.5" fill="#3f3c37">• 眼見只係一成嚿龐大難題</text>
+    <text x="46" y="192" font-size="12.5" fill="#3f3c37">• 未摸清內部紋理與關節</text>
+    <text x="46" y="214" font-size="12.5" fill="#3f3c37">• 靠意志蠻力硬碰阻力</text>
+    <text x="46" y="260" font-size="12" font-weight="bold" fill="#9e2a1b">耗損：好似族庖折刀傷神</text>
+
+    <rect x="305" y="88" width="250" height="192" fill="#fffdf9" stroke="#b39055" stroke-width="1.6"/>
+    <text x="323" y="116" font-size="12" font-weight="bold" fill="#9e2a1b">第二階段 · 三年之後</text>
+    <text x="323" y="142" font-family="serif" font-size="16.5" font-weight="bold" fill="#181715">「未嘗見全牛也」</text>
+    <text x="323" y="170" font-size="12.5" fill="#3f3c37">• 睇穿系統結構與筋骨脈絡</text>
+    <text x="323" y="192" font-size="12.5" fill="#3f3c37">• 依乎天理，批大郤、導大窾</text>
+    <text x="323" y="214" font-size="12.5" fill="#3f3c37">• 避開硬骨，專走空隙通道</text>
+    <text x="323" y="260" font-size="12" font-weight="bold" fill="#9e2a1b">進階：由技術拆解進入規律</text>
+
+    <rect x="582" y="88" width="250" height="192" fill="#e8f0ec" stroke="#163a2e" stroke-width="2"/>
+    <text x="600" y="116" font-size="12" font-weight="bold" fill="#163a2e">第三階段 · 十九年功力</text>
+    <text x="600" y="142" font-family="serif" font-size="16.5" font-weight="bold" fill="#181715">「以神遇而不以目視」</text>
+    <text x="600" y="170" font-size="12.5" fill="#3f3c37">• 官知止而神欲行，游刃有餘</text>
+    <text x="600" y="192" font-size="12.5" fill="#3f3c37">• 遇死結（族）即放慢微動</text>
+    <text x="600" y="214" font-size="12.5" fill="#3f3c37">• 事成即「善刀而藏之」收鞘</text>
+    <text x="600" y="260" font-size="12" font-weight="bold" fill="#163a2e">境界：刀刃若新發於硎（零內耗）</text>
+  </g>
+</svg>

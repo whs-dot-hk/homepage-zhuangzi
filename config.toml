@@ -1,6 +1,7 @@
 base_url = "https://zhuangzi.whs.hk"
-title = "Zhuangzi"
-description = "Bilingual textual commentary on all 33 chapters of the Zhuangzi (莊子), classical parable anatomy, and applied cognitive frameworks for effortless skill mastery (wuwei), perspective-shifting, and burnout resilience."
+title = "莊子"
+description = "《莊子》全書三十三篇粵語逐句朗讀網站：收錄內篇、外篇、雜篇完整繁體原文、香港語言學學會粵拼（Jyutping）、真人級廣東話語音逐句播放、地道廣東話白話譯解及現代心法導讀。"
+default_language = "zh-HK"
 compile_sass = false
 generate_feeds = true
 feed_filenames = ["atom.xml"]
@@ -9,7 +10,7 @@ minify_html = false
 generate_sitemap = true
 
 [markdown]
-smart_punctuation = true
+smart_punctuation = false
 external_links_target_blank = true
 external_links_no_follow = false
 external_links_no_referrer = true
@@ -18,37 +19,37 @@ external_links_no_referrer = true
 site_url = "https://zhuangzi.whs.hk"
 parent_site_url = "https://whs.hk"
 adsense_client = "ca-pub-7747712454888576"
-author_name = "Wong Heung Sang"
-author_role = "Classical Chinese Reader & Systems Thinker"
-author_location = "Hong Kong"
+author_name = "黃向生 (Wong Heung Sang)"
+author_role = "香港古典文獻研讀者・系統工程師"
+author_location = "香港"
 author_email = "contact@whs.hk"
 author_youtube = "https://www.youtube.com/@swimming-bookstore"
-author_bio = "Wong Heung Sang is a Hong Kong-based writer and software engineer who reads the Warring States Daoist classics alongside traditional Chinese commentaries (Guo Xiang, Cheng Xuanying, Wang Fuzhi) and modern cognitive science."
+author_bio = "黃向生居於香港，長期研讀先秦道家典籍與歷代注疏（郭象、成玄英、憨山德清、王夫之），致力以地道廣東話語音、粵拼及現代認知心法整理《莊子》全書三十三篇。"
 
 [[extra.categories]]
-title = "Inner Chapters"
-slug = "inner-chapters"
-zh = "內篇"
-eyebrow = "Neipian · Chapters 1–7"
-desc = "Complete bilingual commentary on Zhuang Zhou's seven core chapters—from Xiaoyaoyou and Qiwulun to Cook Ding, Xinzhai, Zuowang, and Hundun."
+title = "內篇"
+slug = "neipian"
+zh = "第 1–7 篇"
+eyebrow = "莊周核心哲學・共七篇"
+desc = "莊周親撰嘅哲學核心：《逍遙遊》、《齊物論》、《養生主》、《人間世》、《德充符》、《大宗師》、《應帝王》全文逐句粵語朗讀及廣東話解讀。"
 
 [[extra.categories]]
-title = "Outer & Misc"
-slug = "outer-miscellaneous"
-zh = "外雜篇"
-eyebrow = "Waipian & Zapian · Ch. 8–33"
-desc = "Autumn Floods (Qiushui), Mastering Life (Dasheng), the Primitivist critique, the Empty Boat, Under Heaven (Tianxia), and Guo Xiang's 33-chapter redaction."
+title = "外篇"
+slug = "waipian"
+zh = "第 8–22 篇"
+eyebrow = "莊學延伸與辯難・共十五篇"
+desc = "涵蓋《駢拇》、《馬蹄》、《胠篋》原始派批判，以及《秋水》濠梁之辯、《至樂》鼓盆而歌、《達生》梓慶削鐻、《山木》虛舟之喻等名篇逐句朗讀。"
 
 [[extra.categories]]
-title = "Parables & Text"
-slug = "parables-commentary"
-zh = "寓言與注疏"
-eyebrow = "Hermeneutics & Logic"
-desc = "The Butterfly Dream, Huizi's logical debates, Goblet Words (zhiyan), Zhuangzi vs. Laozi, 1,700 years of Chinese commentators, and English translation reviews."
+title = "雜篇"
+slug = "zapian"
+zh = "第 23–33 篇"
+eyebrow = "後學、重言與學術史・共十一篇"
+desc = "收錄《庚桑楚》、《徐無鬼》郢人運斤、《外物》無用之用、《寓言》三言理論、《讓王》、《漁父》及先秦哲學總結《天下》篇全文粵語朗讀。"
 
 [[extra.categories]]
-title = "Applied Practice"
-slug = "applied-practice"
-zh = "現代心法"
-eyebrow = "Flow, Burnout & Clarity"
-desc = "Practical cognitive protocols from the Zhuangzi: wuwei vs. modern flow state, the use of uselessness, the Empty Boat anger reset, and high-stakes choking."
+title = "莊子心法"
+slug = "topics"
+zh = "現代應用專題"
+eyebrow = "心流・解倦・情緒管理"
+desc = "以地道廣東話深入拆解《莊子》現代應用：庖丁解牛與心流、無用之用抗倦怠、虛舟效應化解職場衝突、心齋坐忘與高壓失常（外重內拙）。"

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}{{ page.title }} — {{ config.title }} (莊子){% endblock %}
+{% block title %}{{ page.title }} — {{ config.title }}粵語專題解讀{% endblock %}
 {% block description %}{{ page.description }}{% endblock %}
 {% block og_title %}{{ page.title }}{% endblock %}
 {% block og_description %}{{ page.description }}{% endblock %}
@@ -19,8 +19,8 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Zhuangzi Home", "item": "{{ config.extra.site_url }}/" },
-      { "@type": "ListItem", "position": 2, "name": {{ page.extra.category | default(value="Commentary") | json_encode | safe }}, "item": "{{ config.extra.site_url }}/{{ page.extra.category_slug }}/" },
+      { "@type": "ListItem", "position": 1, "name": "莊子首頁", "item": "{{ config.extra.site_url }}/" },
+      { "@type": "ListItem", "position": 2, "name": {{ page.extra.category | default(value="莊子心法") | json_encode | safe }}, "item": "{{ config.extra.site_url }}/{{ page.extra.category_slug }}/" },
       { "@type": "ListItem", "position": 3, "name": {{ page.title | json_encode | safe }}, "item": "{{ page.permalink | safe }}" }
     ]
   },
@@ -35,17 +35,12 @@
     "description": {{ page.description | json_encode | safe }},
     "image": "{{ config.extra.site_url }}/images/og-zhuangzi.png",
     "datePublished": {{ page.date | date(format="%Y-%m-%dT%H:%M:%SZ") | json_encode | safe }},
-    "dateModified": {{ page.updated | default(value=page.date) | date(format="%Y-%m-%dT%H:%M:%SZ") | json_encode | safe }},
-    "wordCount": {{ page.word_count }},
-    "timeRequired": "PT{{ page.reading_time }}M",
-    "inLanguage": "en",
+    "dateModified": {% if page.updated %}{{ page.updated | date(format="%Y-%m-%dT%H:%M:%SZ") | json_encode | safe }}{% else %}{{ page.date | date(format="%Y-%m-%dT%H:%M:%SZ") | json_encode | safe }}{% endif %},
+    "inLanguage": "zh-HK",
     "about": {
       "@type": "Book",
-      "name": "Zhuangzi (莊子)"
+      "name": "莊子"
     },
-    {% if page.extra.keywords %}
-    "keywords": {{ page.extra.keywords | json_encode | safe }},
-    {% endif %}
     "author": {
       "@type": "Person",
       "name": {{ config.extra.author_name | json_encode | safe }},
@@ -54,7 +49,7 @@
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Zhuangzi (zhuangzi.whs.hk)",
+      "name": "莊子 · zhuangzi.whs.hk",
       "url": "{{ config.extra.site_url }}/",
       "logo": {
         "@type": "ImageObject",
@@ -86,8 +81,8 @@
 
 {% block content %}
 <div class="wrap monograph-article-shell">
-  <nav class="crumb-trail" aria-label="Breadcrumb">
-    <a href="/">Zhuangzi</a>
+  <nav class="crumb-trail" aria-label="麵包屑導航">
+    <a href="/">莊子首頁</a>
     <span aria-hidden="true">·</span>
     <a href="/{{ page.extra.category_slug }}/">{{ page.extra.category }}</a>
     <span aria-hidden="true">·</span>
@@ -98,37 +93,30 @@
     <div class="essay-rubric-row">
       <a class="rubric-desk-link" href="/{{ page.extra.category_slug }}/">{{ page.extra.category }}</a>
       {% if page.extra.chinese_focus %}
-      <span class="slip-tag" lang="zh-Hant">{{ page.extra.chinese_focus }}</span>
+      <span class="slip-tag">{{ page.extra.chinese_focus }}</span>
       {% endif %}
     </div>
 
     <h1 class="essay-h1">{{ page.title }}</h1>
     <p class="essay-standfirst">{{ page.description }}</p>
 
-    <dl class="colophon-meta-grid" aria-label="Essay provenance and study metadata">
+    <dl class="colophon-meta-grid" aria-label="文章資訊">
       <div class="meta-cell">
-        <dt>Commentary By</dt>
-        <dd><a href="/about/">{{ config.extra.author_name }}</a> ({{ config.extra.author_location }})</dd>
+        <dt>撰文</dt>
+        <dd><a href="/about/">{{ config.extra.author_name }}</a></dd>
       </div>
       <div class="meta-cell">
-        <dt>Edition Status</dt>
-        <dd>
-          <time datetime="{{ page.date | date(format='%Y-%m-%d') }}">{{ page.date | date(format="%b %e, %Y") }}</time>
-          {% if page.updated and page.updated != page.date %}
-          · Rev. <time datetime="{{ page.updated | date(format='%Y-%m-%d') }}">{{ page.updated | date(format="%b %e, %Y") }}</time>
-          {% endif %}
-        </dd>
+        <dt>更新日期</dt>
+        <dd><time datetime="{{ page.date | date(format='%Y-%m-%d') }}">{{ page.date | date(format="%Y-%m-%d") }}</time></dd>
       </div>
       <div class="meta-cell">
-        <dt>Study Scope</dt>
-        <dd>{{ page.reading_time }} min read · {{ page.word_count }} words</dd>
+        <dt>對應原典</dt>
+        <dd><code>{{ page.extra.base_text | default(value="《莊子》三十三篇") }}</code></dd>
       </div>
-      {% if page.extra.base_text %}
       <div class="meta-cell">
-        <dt>Source Locus</dt>
-        <dd><code>{{ page.extra.base_text }}</code></dd>
+        <dt>核心概念</dt>
+        <dd>{{ page.extra.key_concepts | default(value="逍遙 · 齊物 · 無為") }}</dd>
       </div>
-      {% endif %}
     </dl>
   </header>
 
@@ -136,7 +124,7 @@
     <article class="reading-sheet">
       {% if page.toc %}
       <details class="mobile-toc-drawer">
-        <summary>Sections in This Commentary ({{ page.toc | length }})</summary>
+        <summary>本文段落目錄（共 {{ page.toc | length }} 節）</summary>
         <ol class="mobile-toc-items">
           {% for h in page.toc %}
           <li><a href="#{{ h.id }}">{{ h.title }}</a></li>
@@ -152,8 +140,8 @@
       {% if page.extra.faqs %}
       <section class="study-qa-block" aria-labelledby="qa-title">
         <div class="qa-head">
-          <span class="monograph-kicker" style="margin:0;">Philological &amp; Practical Clarifications</span>
-          <h2 id="qa-title" class="qa-title">Frequently Asked Study Questions</h2>
+          <span class="monograph-kicker" style="margin:0;">常見問題</span>
+          <h2 id="qa-title" class="qa-title">延伸閱讀問答</h2>
         </div>
         <div class="qa-items">
           {% for faq in page.extra.faqs %}
@@ -166,48 +154,26 @@
       </section>
       {% endif %}
 
-      {% if page.higher or page.lower %}
-      <nav class="seq-pager" aria-label="Sequential reading navigation within {{ page.extra.category }}">
-        {% if page.higher %}
-        <a class="seq-card" href="{{ page.higher.permalink | safe }}">
-          <span class="seq-dir">← Previous in {{ page.extra.category }}</span>
-          <strong>{{ page.higher.title }}</strong>
-        </a>
-        {% else %}
-        <div></div>
-        {% endif %}
-        {% if page.lower %}
-        <a class="seq-card seq-card-next" href="{{ page.lower.permalink | safe }}">
-          <span class="seq-dir">Next in {{ page.extra.category }} →</span>
-          <strong>{{ page.lower.title }}</strong>
-        </a>
-        {% endif %}
-      </nav>
-      {% endif %}
-
-      <footer class="scholar-colophon" aria-label="Author and textual verification note">
+      <footer class="scholar-colophon" aria-label="作者介紹">
         <div class="colophon-head">
-          <span class="chop-stamp" aria-hidden="true" lang="zh-Hant">黃</span>
+          <span class="chop-stamp" aria-hidden="true">黃</span>
           <div>
-            <h3>Researched &amp; Written by <a href="/about/">{{ config.extra.author_name }}</a></h3>
+            <h3>撰文及校勘：<a href="/about/">{{ config.extra.author_name }}</a></h3>
             <p class="colophon-role">{{ config.extra.author_role }} · {{ config.extra.author_location }}</p>
           </div>
         </div>
         <p>{{ config.extra.author_bio }}</p>
-        <p class="colophon-fine">
-          Classical Chinese passages verified against Guo Qingfan’s <em>Zhuangzi Jishi</em> (<span lang="zh-Hant">《莊子集釋》</span>). Spot a Pinyin tone or commentator variant? Consult our <a href="/editorial-policy/">Textual &amp; Editorial Policy</a> or email <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a>.
-        </p>
       </footer>
 
       {% set cat_sec = get_section(path=page.extra.category_slug ~ "/_index.md") %}
-      <section class="more-ledger-block" aria-label="More guides in {{ page.extra.category }}">
+      <section class="more-ledger-block" aria-label="更多專題文章">
         <div class="more-ledger-head">
-          <h2>More Commentary in {{ page.extra.category }}</h2>
-          <a href="/{{ page.extra.category_slug }}/">All {{ cat_sec.pages | length }} essays →</a>
+          <h2>更多「{{ page.extra.category }}」專題</h2>
+          <a href="/{{ page.extra.category_slug }}/">查看全部 →</a>
         </div>
         <div class="ledger-grid">
           {% set_global shown = 0 %}
-          {% for other in cat_sec.pages | reverse %}
+          {% for other in cat_sec.pages %}
             {% if other.permalink != page.permalink and shown < 4 %}
               {% set_global shown = shown + 1 %}
               {% set card_page = other %}
@@ -218,10 +184,10 @@
       </section>
     </article>
 
-    <aside class="margin-rail" aria-label="Essay outline and canonical index">
+    <aside class="margin-rail" aria-label="文章目錄與內篇直達">
       {% if page.toc %}
       <nav class="rail-card">
-        <p class="rail-label">Essay Contents</p>
+        <p class="rail-label">本文目錄</p>
         <ol class="rail-toc">
           {% for h in page.toc %}
           <li><a href="#{{ h.id }}">{{ h.title }}</a></li>
@@ -231,22 +197,23 @@
       {% endif %}
 
       <div class="rail-card rail-card-accent">
-        <p class="rail-label">33-Chapter Concordance</p>
+        <p class="rail-label">三十三篇粵語朗讀</p>
         <p class="rail-copy">
-          Filter all 33 chapters by Hanzi, Pinyin, authorship stratum, or match modern work &amp; life dilemmas to primary passages.
+          隨時跳去《莊子》全書三十三篇逐句粵語有聲讀本，邊聽廣東話發音邊睇白話解讀。
         </p>
-        <a class="rail-btn" href="/chapter-explorer/">Open 33-Chapter Index →</a>
+        <a class="rail-btn" href="/chapter-explorer/">打開三十三篇總覽 →</a>
       </div>
 
-      <nav class="rail-card" aria-label="Canonical Inner Chapters quick jump">
-        <p class="rail-label">Inner Chapters (<span lang="zh-Hant">內篇</span>)</p>
+      <nav class="rail-card" aria-label="內篇七篇直達">
+        <p class="rail-label">內篇七篇直達</p>
         <ul class="rail-mini-links">
-          <li><a href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">Ch. 1 · <span lang="zh-Hant">逍遙遊</span> Xiaoyaoyou</a></li>
-          <li><a href="/inner-chapters/qiwulun-equalizing-assessments-of-things-chapter-2/">Ch. 2 · <span lang="zh-Hant">齊物論</span> Qiwulun</a></li>
-          <li><a href="/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/">Ch. 3 · <span lang="zh-Hant">養生主</span> Yangshengzhu</a></li>
-          <li><a href="/inner-chapters/renjianshi-in-the-human-world-chapter-4/">Ch. 4 · <span lang="zh-Hant">人間世</span> Renjianshi</a></li>
-          <li><a href="/inner-chapters/dechongfu-markers-of-full-virtue-chapter-5/">Ch. 5 · <span lang="zh-Hant">德充符</span> Dechongfu</a></li>
-          <li><a href="/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/">Ch. 6–7 · <span lang="zh-Hant">大宗師・應帝王</span></a></li>
+          <li><a href="/neipian/01-xiaoyaoyou/">第一篇 · 逍遙遊</a></li>
+          <li><a href="/neipian/02-qiwulun/">第二篇 · 齊物論</a></li>
+          <li><a href="/neipian/03-yangshengzhu/">第三篇 · 養生主</a></li>
+          <li><a href="/neipian/04-renjianshi/">第四篇 · 人間世</a></li>
+          <li><a href="/neipian/05-dechongfu/">第五篇 · 德充符</a></li>
+          <li><a href="/neipian/06-dazongshi/">第六篇 · 大宗師</a></li>
+          <li><a href="/neipian/07-yingdiwang/">第七篇 · 應帝王</a></li>
         </ul>
       </nav>
     </aside>

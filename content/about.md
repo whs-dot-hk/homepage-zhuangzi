@@ -1,39 +1,40 @@
 +++
-title = "About Zhuangzi (zhuangzi.whs.hk) & Base Editions"
-description = "Author background, philological base editions, and why zhuangzi.whs.hk pairs Classical Chinese commentary on all 33 chapters of the Zhuangzi with non-mystical cognitive practice."
+title = "關於本站及《莊子》底本說明"
+description = "莊子粵語讀本（zhuangzi.whs.hk）嘅創立初衷、採用嘅古籍校勘底本、香港粵拼審音標準及作者黃向生簡介。"
 template = "trust-page.html"
 +++
 
-**Zhuangzi** (`莊子` · `https://zhuangzi.whs.hk`) is an independent bilingual study resource and commentary publication written and maintained by **Wong Heung Sang**, a writer and software systems engineer based in **Hong Kong**.
+**莊子粵語讀本**（`https://zhuangzi.whs.hk`）係一個由香港寫作人兼系統工程師**黃向生（Wong Heung Sang）**獨立編撰同維護嘅全廣東話《莊子》有聲古籍研讀平台。
 
-Focused exclusively on the **33-chapter *Zhuangzi* (`《莊子》`)**, this site bridges rigorous pre-Qin Classical Chinese philology and practical modern psychology.
+本站專注於先秦道家經典**《莊子》全書三十三篇**——將嚴謹嘅文獻底本校勘、香港語言學學會粵語拼音（Jyutping）、真人級香港廣東話逐句朗讀音檔，同埋貼近現代人處境嘅廣東話白話解讀結合埋一齊。
 
-## Why `zhuangzi.whs.hk` Exists
+## 點解要建立全廣東話《莊子》逐句有聲讀本？
 
-English-language readers searching online for the *Zhuangzi* usually encounter one of two extremes:
-1. **Uncontextualized quote-aggregators or 19th-century public-domain dumps** that flatten razor-sharp Warring States logical debates into vague New Age platitudes—often misquoting passages that never existed in Classical Chinese.
-2. **Specialist monographs behind academic paywalls** that illuminate textual strata brilliantly, yet stop short of asking how Cook Ding's blade, the Pivot of the Dao (`道樞`), the Empty Boat (`虛舟`), or the Archery Paradox (`外重內拙`) actually operate inside an overwhelmed modern engineer, researcher, or leader's working memory.
+喺香港以粵語誦讀先秦古文，有一種獨特嘅音韻優勢：粵語完整保留咗中古漢語嘅入聲（`-p`、`-t`、`-k`）同九聲六調，讀起《逍遙遊》嘅汪洋恣肆、《齊物論》嘅抑揚頓挫、或者《養生主》庖丁解牛「砉然嚮然，奏刀騞然」嘅節奏感，比欠缺入聲嘅現代方言更能體會原文嘅鏗鏘氣勢。
 
-Growing up in Hong Kong reading Classical Chinese alongside systems engineering and cognitive science, I built `zhuangzi.whs.hk` to publish the bilingual *Zhuangzi* companion I always wanted on my own desk: **every essay quotes the exact Traditional Classical Chinese lines, supplies Pinyin and original philological translation, checks traditional commentators, and translates the underlying cognitive mechanism into clear, non-mystical practice.**
+然而網上常見嘅《莊子》資源往往有三大缺口：
+1. **有原文冇粵音：** 遇到《莊子》大量生僻字、古音破讀同通假字（例如「女」通「汝」讀 `jyu5`、「惡乎」讀 `wu1 fu4`、「不龜手」讀 `bat1 gwan1 sau2`、「窾」讀 `fun2`、「硎」讀 `jing4`），讀者好難確定廣東話正確讀法。
+2. **白話翻譯脫離香港語感：** 一般書面譯本生硬拗口，或者流於空泛雞湯，未能講清楚莊子背後嚴密嘅思想推演。
+3. **缺乏逐句點播與連讀工具：** 想一邊聽標準廣東話朗讀、一邊對照原文同白話意思，以前幾乎搵唔到完整涵蓋內、外、雜三十三篇嘅免費工具。
 
-## Primary Classical & Scholarly Editions Used
+因此，我建立 `zhuangzi.whs.hk`，將全書三十三篇拆解成 **1,529 個自然句讀單位**，每句提供獨立廣東話朗讀按鈕、全篇連續播放、語速調節、粵拼開關及地道廣東話白話譯解。
 
-All Classical Chinese citations and textual notes on `zhuangzi.whs.hk` are verified directly against four standard philological reference editions:
+## 本站採用嘅古籍校勘底本與參考注疏
 
-| Reference Edition | Compiler / Commentator | Role in Our Commentary |
+本站所有原文句讀、異文取捨及導讀解說，均以以下權威學術版本為依據：
+
+| 典籍名稱 | 撰者／編者 | 喺本站中嘅用途 |
 | :--- | :--- | :--- |
-| **`《莊子集釋》` (*Zhuangzi Jishi*, 1895)** | **Guo Qingfan (`郭慶藩`)**, Chung Hwa Book Co. critical variorum | Primary base text containing **Guo Xiang's *Note* (`郭象注`)**, **Cheng Xuanying's *Subcommentary* (`成玄英疏`)**, **Lu Deming's *Jingdian Shiwen* (`陸德明釋文`)**, and Qing *kaozheng* notes |
-| **`《莊子解》` (*Zhuangzi Jie*)** | **Wang Fuzhi (`王夫之`, 1619–1692)** | Structural synthesis of the *Neipian* and practical survival hermeneutics for *Yangshengzhu* and *Renjianshi* |
-| **`《莊子內篇注》`** | **Hanshan Deqing (`憨山德清`, 1546–1623)** | Contemplative ego-deconstruction analysis across Chapters 1–7 |
-| **`《莊子今注今譯》`** | **Chen Guying (`陳鼓應`)**, revised Traditional Chinese edition | Modern collations, archaeological bamboo-slip parallels, and vernacular cross-checks |
+| **《莊子集釋》** | 清・郭慶藩編（中華書局新編諸子集成） | 全書三十三篇核心原文底本，兼採郭象《注》、成玄英《疏》及陸德明《經典釋文》古音記載 |
+| **《莊子解》及《莊子通》** | 明末清初・王夫之（船山） | 剖析內篇七篇內在結構，以及《養生主》、《人間世》亂世安身與保命養神之學 |
+| **《莊子內篇注》** | 明・憨山德清 | 參照心性修煉與破除「我執」（吾喪我）嘅實踐詮釋 |
+| **《莊子今注今譯》** | 陳鼓應註譯（繁體增訂本） | 現代標點分段參照及戰國竹簡文獻比對 |
 
-For English-speaking readers comparing modern print translations, see our detailed side-by-side review of [Burton Watson, Brook Ziporyn, A.C. Graham, Victor Mair, and James Legge](/parables-commentary/comparing-english-translations-zhuangzi-watson-ziporyn-mair-graham/).
+## 關於作者
 
-## About the Author
+**黃向生（Wong Heung Sang）**居於香港，從事系統工程研發與古典文獻數碼化寫作，同時主理技術工程網站 [WHS Lab (`whs.hk`)](https://whs.hk) 及本《莊子》粵語研讀網站。
 
-**Wong Heung Sang** (`黃向生`) writes and builds technical and humanities publications from **Hong Kong SAR**, including systems-engineering benchmarks at [WHS Lab (`whs.hk`)](https://whs.hk) and Classical Daoist textual commentary here at `zhuangzi.whs.hk`.
-
-- **Location:** Hong Kong SAR
-- **Editorial & Errata Contact:** [contact@whs.hk](mailto:contact@whs.hk)
-- **Video Essays & Channel:** [@swimming-bookstore on YouTube](https://www.youtube.com/@swimming-bookstore)
-- **Editorial Standards:** Review our [Textual & Editorial Policy](/editorial-policy/) for full details on citation verification, translation choices, and editorial independence.
+- **所在地：** 香港特別行政區
+- **聯絡及勘誤電郵：** [contact@whs.hk](mailto:contact@whs.hk)
+- **YouTube 頻道：** [@swimming-bookstore](https://www.youtube.com/@swimming-bookstore)
+- **編審規範：** 詳見本站[文本校勘及粵音審訂原則](/editorial-policy/)。

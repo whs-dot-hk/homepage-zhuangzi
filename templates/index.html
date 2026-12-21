@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Zhuangzi (莊子) — Complete 33-Chapter Commentary, Parables &amp; Applied Philosophy{% endblock %}
+{% block title %}莊子 — 全書三十三篇粵語逐句朗讀、香港粵拼及廣東話白話解讀{% endblock %}
 {% block description %}{{ config.description }}{% endblock %}
 
 {% block head %}
@@ -9,11 +9,11 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Zhuangzi (莊子)",
+    "name": "莊子 · 粵語全書讀本",
     "alternateName": "zhuangzi.whs.hk",
     "url": "{{ config.extra.site_url }}/",
     "description": {{ config.description | json_encode | safe }},
-    "inLanguage": ["en", "zh-Hant"],
+    "inLanguage": "zh-HK",
     "publisher": {
       "@type": "Person",
       "name": {{ config.extra.author_name | json_encode | safe }},
@@ -28,14 +28,14 @@
   {
     "@context": "https://schema.org",
     "@type": "Book",
-    "name": "Zhuangzi (莊子)",
+    "name": "莊子",
     "author": {
       "@type": "Person",
-      "name": "Zhuang Zhou (莊周)"
+      "name": "莊周"
     },
-    "inLanguage": "zh",
+    "inLanguage": "zh-HK",
     "numberOfPages": 33,
-    "description": "Foundational Warring States philosophical text comprising 7 Inner Chapters, 15 Outer Chapters, and 11 Miscellaneous Chapters redacted by Guo Xiang."
+    "description": "先秦道家經典《莊子》郭象三十三篇定本（內篇七篇、外篇十五篇、雜篇十一篇），附全書 1,529 句粵語朗讀、香港粵拼及廣東話白話解讀。"
   }
 ]
 </script>
@@ -46,92 +46,92 @@
   <div class="wrap">
     <div class="frontispiece-frame">
       <div class="frontispiece-lead">
-        <p class="monograph-kicker">Complete 33-Chapter Bilingual Study Edition · Hong Kong</p>
-        <h1 class="monograph-headline">The Complete <em>Zhuangzi</em> (<span lang="zh-Hant" class="nowrap">《莊子》</span>), Read With Philological Rigor and Modern Cognitive Clarity</h1>
+        <p class="monograph-kicker">香港廣東話有聲古籍讀本 · 全書三十三篇完整收錄</p>
+        <h1 class="monograph-headline">《莊子》全書三十三篇，逐句粵語朗讀、粵拼校注與廣東話心法解讀</h1>
         <p class="monograph-subhead">
-          Original chapter-by-chapter Classical Chinese commentary across all 7 Inner, 15 Outer, and 11 Miscellaneous chapters—connecting traditional commentators (Guo Xiang, Cheng Xuanying, Hanshan Deqing, Wang Fuzhi) with practical frameworks for unforced skill (<span lang="zh-Hant">無為</span>), perspective-shifting (<span lang="zh-Hant">齊物</span>), and burnout immunity (<span lang="zh-Hant">無用之用</span>).
+          依郭慶藩《莊子集釋》底本完整收錄內篇七篇、外篇十五篇、雜篇十一篇共 <strong>1,529 句原文</strong>。每一句都配備真人級香港廣東話朗讀音檔、香港語言學學會粵拼（Jyutping）同地道廣東話白話譯解，並結合郭象、成玄英、憨山德清、王夫之歷代注疏，拆解「無為」、「齊物」與「無用之用」嘅現代處世智慧。
         </p>
 
-        <div class="curriculum-tracks" aria-label="Three guided starting tracks">
-          <a class="curriculum-step" href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">
-            <span class="step-num">Track 01 · Canonical Core</span>
-            <strong>Start at Chapter 1: <em>Xiaoyaoyou</em></strong>
-            <span>Read the 7 Inner Chapters in sequence →</span>
+        <div class="curriculum-tracks" aria-label="三條入門研讀路線">
+          <a class="curriculum-step" href="/neipian/01-xiaoyaoyou/">
+            <span class="step-num">路線一 · 由頭聽起</span>
+            <strong>由第一篇《逍遙遊》開始</strong>
+            <span>順序收聽內篇七篇核心哲學 →</span>
           </a>
-          <a class="curriculum-step" href="/applied-practice/cook-ding-wuwei-vs-modern-flow-state-skill-mastery/">
-            <span class="step-num">Track 02 · Modern Practice</span>
-            <strong>Flow, Choking &amp; Burnout Protocols</strong>
-            <span>Cook Ding, Empty Boat &amp; Useless Tree →</span>
+          <a class="curriculum-step" href="/topics/paoding-flow-wuwei/">
+            <span class="step-num">路線二 · 現代心法</span>
+            <strong>心流、抗倦怠與情緒解鉤</strong>
+            <span>庖丁解牛、虛舟效應與無用之樹 →</span>
           </a>
           <a class="curriculum-step" href="/chapter-explorer/">
-            <span class="step-num">Track 03 · Full Concordance</span>
-            <strong>All 33 Chapters &amp; Dilemma Finder</strong>
-            <span>Filter by Hanzi, stratum, or life problem →</span>
+            <span class="step-num">路線三 · 全書檢索</span>
+            <strong>三十三篇總覽及處境配對</strong>
+            <span>按篇名、學派或人生難題即時查找 →</span>
           </a>
         </div>
       </div>
 
-      <aside class="bamboo-folio" aria-label="Canonical Classical Passage Spotlight">
+      <aside class="bamboo-folio" aria-label="經典名句粵語示範">
         <div class="folio-inner">
           <div class="folio-top">
-            <span class="folio-label">Canonical Maxim · Ch. 3 <em>Yangshengzhu</em></span>
-            <span class="folio-seal" lang="zh-Hant">內篇</span>
+            <span class="folio-label">名句試聽 · 內篇第三《養生主》</span>
+            <span class="folio-seal">庖丁解牛</span>
           </div>
-          <blockquote class="folio-zh" lang="zh-Hant">
+          <blockquote class="folio-zh">
             彼節者有間，而刀刃者無厚；以無厚入有間，恢恢乎其於遊刃必有餘地矣。
           </blockquote>
-          <p class="folio-py">Bǐ jié zhě yǒu jiàn, ér dāorèn zhě wú hòu; yǐ wú hòu rù yǒu jiàn, huīhuī hū qí yú yóurèn bì yǒu yúdì yǐ.</p>
+          <p class="folio-py">bei2 zit3 ze2 jau5 gaan3, ji4 dou1 jan6 ze2 mou4 hau5; ji5 mou4 hau5 jap6 jau5 gaan3, fui1 fui1 fu4 kei4 jyu1 jau4 jan6 bat1 jau5 jyu4 dei6 ji5.</p>
           <p class="folio-en">
-            “Those joints have spaces, while the blade’s edge has zero thickness. Insert what has zero thickness into where there is space—vast indeed is the room to spare for the wandering blade.”
+            廣東話解讀：「牛骨關節之間本來就有空隙，而刀鋒薄到好似冇厚度咁；將冇厚度嘅刀鋒順住有空隙嘅地方滑入去，闊落到把刀點樣游走都大把空位剩！」
           </p>
           <div class="folio-foot">
-            <span>Verified against Guo Qingfan’s <em>Zhuangzi Jishi</em> (<span lang="zh-Hant">《莊子集釋》</span>)</span>
-            <a href="/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/">Study Ch. 3 →</a>
+            <span>依《莊子集釋》校勘 · 附逐句粵語音檔</span>
+            <a href="/neipian/03-yangshengzhu/">收聽《養生主》全篇 →</a>
           </div>
         </div>
       </aside>
     </div>
 
-    <nav class="neipian-spine" aria-label="Direct index of the Seven Inner Chapters">
+    <nav class="neipian-spine" aria-label="莊周內篇七篇直達">
       <div class="spine-head">
-        <span class="monograph-kicker" style="margin:0;">The Authentic Core of Zhuang Zhou (<span lang="zh-Hant">莊周內篇七章</span>)</span>
-        <a href="/inner-chapters/">Inner Chapters Overview →</a>
+        <span class="monograph-kicker" style="margin:0;">莊周親撰核心 · 內篇七篇粵語朗讀直達</span>
+        <a href="/neipian/">查看內篇導論 →</a>
       </div>
       <div class="spine-grid">
-        <a class="spine-cell" href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">
-          <span class="spine-ch">Ch. 01</span>
-          <strong lang="zh-Hant">逍遙遊</strong>
-          <span>Xiaoyaoyou · Free Wandering</span>
+        <a class="spine-cell" href="/neipian/01-xiaoyaoyou/">
+          <span class="spine-ch">第一篇</span>
+          <strong>逍遙遊</strong>
+          <span>鯤鵬之變・無待自由</span>
         </a>
-        <a class="spine-cell" href="/inner-chapters/qiwulun-equalizing-assessments-of-things-chapter-2/">
-          <span class="spine-ch">Ch. 02</span>
-          <strong lang="zh-Hant">齊物論</strong>
-          <span>Qiwulun · Equalizing Things</span>
+        <a class="spine-cell" href="/neipian/02-qiwulun/">
+          <span class="spine-ch">第二篇</span>
+          <strong>齊物論</strong>
+          <span>天籟道樞・莊周夢蝶</span>
         </a>
-        <a class="spine-cell" href="/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/">
-          <span class="spine-ch">Ch. 03</span>
-          <strong lang="zh-Hant">養生主</strong>
-          <span>Yangshengzhu · Cook Ding</span>
+        <a class="spine-cell" href="/neipian/03-yangshengzhu/">
+          <span class="spine-ch">第三篇</span>
+          <strong>養生主</strong>
+          <span>庖丁解牛・薪盡火傳</span>
         </a>
-        <a class="spine-cell" href="/inner-chapters/renjianshi-in-the-human-world-chapter-4/">
-          <span class="spine-ch">Ch. 04</span>
-          <strong lang="zh-Hant">人間世</strong>
-          <span>Renjianshi · Mind-Fasting</span>
+        <a class="spine-cell" href="/neipian/04-renjianshi/">
+          <span class="spine-ch">第四篇</span>
+          <strong>人間世</strong>
+          <span>心齋聽氣・無用大樹</span>
         </a>
-        <a class="spine-cell" href="/inner-chapters/dechongfu-markers-of-full-virtue-chapter-5/">
-          <span class="spine-ch">Ch. 05</span>
-          <strong lang="zh-Hant">德充符</strong>
-          <span>Dechongfu · Inner Wholeness</span>
+        <a class="spine-cell" href="/neipian/05-dechongfu/">
+          <span class="spine-ch">第五篇</span>
+          <strong>德充符</strong>
+          <span>鑑於止水・內在完整</span>
         </a>
-        <a class="spine-cell" href="/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/">
-          <span class="spine-ch">Ch. 06</span>
-          <strong lang="zh-Hant">大宗師</strong>
-          <span>Dazongshi · Sitting &amp; Forgetting</span>
+        <a class="spine-cell" href="/neipian/06-dazongshi/">
+          <span class="spine-ch">第六篇</span>
+          <strong>大宗師</strong>
+          <span>真人坐忘・相忘江湖</span>
         </a>
-        <a class="spine-cell" href="/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/">
-          <span class="spine-ch">Ch. 07</span>
-          <strong lang="zh-Hant">應帝王</strong>
-          <span>Yingdiwang · Mirror &amp; Hundun</span>
+        <a class="spine-cell" href="/neipian/07-yingdiwang/">
+          <span class="spine-ch">第七篇</span>
+          <strong>應帝王</strong>
+          <span>用心若鏡・渾沌開竅</span>
         </a>
       </div>
     </nav>
@@ -147,20 +147,20 @@
     <div class="desk-split">
       <header class="desk-rail">
         <div class="desk-numeral-row">
-          <span class="desk-numeral" lang="zh-Hant">{{ numerals[loop.index0] }}</span>
+          <span class="desk-numeral">{{ numerals[loop.index0] }}</span>
           <span class="desk-eyebrow">{{ cat.eyebrow }}</span>
         </div>
         <h2 id="desk-{{ cat.slug }}" class="desk-heading">
           <a href="/{{ cat.slug }}/">{{ cat.title }}</a>
-          <span class="desk-heading-zh" lang="zh-Hant">{{ cat.zh }}</span>
+          <span class="desk-heading-zh">{{ cat.zh }}</span>
         </h2>
         <p class="desk-summary">{{ cat.desc }}</p>
-        <a class="desk-all-btn" href="/{{ cat.slug }}/">Read all {{ cat_sec.pages | length }} guides in {{ cat.title }} →</a>
+        <a class="desk-all-btn" href="/{{ cat.slug }}/">瀏覽「{{ cat.title }}」全部 {{ cat_sec.pages | length }} 篇 →</a>
       </header>
 
       <div class="ledger-grid">
-        {% for page in cat_sec.pages | reverse %}
-        {% if loop.index <= 6 %}
+        {% for page in cat_sec.pages %}
+        {% if loop.index <= 8 %}
         {% include "partials/article-card.html" %}
         {% endif %}
         {% endfor %}
@@ -170,16 +170,16 @@
   {% endif %}
   {% endfor %}
 
-  <aside class="concordance-plate" aria-label="Interactive 33-Chapter Concordance and Dilemma Matcher">
+  <aside class="concordance-plate" aria-label="三十三篇互動檢索及處境配對">
     <div class="plate-inner">
       <div>
-        <span class="monograph-kicker">Interactive Bilingual Reference &amp; Cognitive Matcher</span>
-        <h2>Explore All 33 Chapters by Authorship Stratum, Parable, or Modern Dilemma</h2>
+        <span class="monograph-kicker">互動古籍檢索工具 · 現代心理處境配對</span>
+        <h2>《莊子》全書三十三篇總覽及人生難題配對器</h2>
         <p>
-          Search across all 7 Inner, 15 Outer, and 11 Miscellaneous chapters by Hanzi, Pinyin, or philosophical school (Zhuang Zhou, Primitivist, Yangist, Huang-Lao Syncretist)—or select a modern pressure pattern (burnout, high-stakes choking, conflict, grief) to jump straight to the primary Classical Chinese text.
+          支援以篇名、粵拼、內外雜分卷、學派（莊周本派、原始派、楊朱派、黃老派）即時篩選三十三篇；亦可以直接揀選你而家面對緊嘅處境——職場過勞、高壓失常、人際衝突、過度內耗、生死離別——即時跳去對應嘅《莊子》原文同粵語朗讀。
         </p>
       </div>
-      <a class="plate-cta" href="/chapter-explorer/">Launch 33-Chapter Concordance →</a>
+      <a class="plate-cta" href="/chapter-explorer/">打開三十三篇總覽 →</a>
     </div>
   </aside>
 </div>

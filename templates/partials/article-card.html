@@ -2,12 +2,16 @@
 <article class="ledger-entry">
   <div class="ledger-entry-top">
     <div class="ledger-tags">
-      {% if item.extra.chinese_focus %}
-      <span class="slip-tag" lang="zh-Hant">{{ item.extra.chinese_focus }}</span>
-      {% elif item.extra.category %}
-      <span class="slip-tag">{{ item.extra.category }}</span>
+      {% if item.extra.chapter_num %}
+      <span class="slip-tag">第 {{ item.extra.chapter_num }} 篇 · {{ item.extra.division_zh }}</span>
+      {% elif item.extra.chinese_focus %}
+      <span class="slip-tag">{{ item.extra.chinese_focus }}</span>
       {% endif %}
-      <span class="read-time">{{ item.reading_time }} min read</span>
+      {% if item.extra.sentence_count %}
+      <span class="read-time">🔊 共 {{ item.extra.sentence_count }} 句粵語朗讀</span>
+      {% else %}
+      <span class="read-time">閱讀約 {{ item.reading_time }} 分鐘</span>
+      {% endif %}
     </div>
     <h3 class="ledger-title">
       <a href="{{ item.permalink | safe }}">{{ item.title }}</a>
@@ -15,7 +19,7 @@
     <p class="ledger-excerpt">{{ item.description }}</p>
   </div>
   <div class="ledger-meta">
-    <span><time datetime="{{ item.date | date(format='%Y-%m-%d') }}">{{ item.date | date(format="%b %e, %Y") }}</time>{% if item.extra.key_concepts %} · {{ item.extra.key_concepts }}{% endif %}</span>
-    <a class="ledger-arrow" href="{{ item.permalink | safe }}" aria-hidden="true" tabindex="-1">Read →</a>
+    <span>{% if item.extra.stratum %}{{ item.extra.stratum }} · {% endif %}{% if item.extra.key_concepts %}{{ item.extra.key_concepts }}{% endif %}</span>
+    <a class="ledger-arrow" href="{{ item.permalink | safe }}" aria-hidden="true" tabindex="-1">進入朗讀 →</a>
   </div>
 </article>

@@ -1,4 +1,4 @@
 +++
-title = "Zhuangzi (莊子) — Complete 33-Chapter Commentary, Parables & Applied Philosophy"
-description = "Bilingual textual commentary on all 33 chapters of the Zhuangzi (莊子), classical parable anatomy, and applied cognitive frameworks for effortless skill mastery (wuwei), perspective-shifting, and burnout resilience."
+title = "莊子 — 全書三十三篇粵語逐句朗讀、香港粵拼及廣東話白話解讀"
+description = "《莊子》全書三十三篇粵語逐句朗讀網站：收錄內篇、外篇、雜篇完整繁體原文、香港語言學學會粵拼（Jyutping）、真人級廣東話語音逐句播放、地道廣東話白話譯解及現代心法導讀。"
 +++

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{# Disable AdSense Auto Ads on non-monetized trust, contact, and legal pages #}
+{# 政策及說明頁面停用 AdSense 自動廣告，符合 Google AdSense 規範 #}
 {% block adsense %}{% endblock %}
 
 {% block title %}{{ page.title }} — {{ config.title }} (zhuangzi.whs.hk){% endblock %}
@@ -10,17 +10,17 @@
 
 {% block content %}
 <div class="wrap" style="padding:2.5rem 0 4rem;max-width:52rem;">
-  <nav class="governance-tabs" aria-label="Publication policies and editorial standards">
-    <a class="gov-tab{% if current_path == '/about/' %} is-current{% endif %}" href="/about/">About &amp; Editions</a>
-    <a class="gov-tab{% if current_path == '/editorial-policy/' %} is-current{% endif %}" href="/editorial-policy/">Editorial Policy</a>
-    <a class="gov-tab{% if current_path == '/contact/' %} is-current{% endif %}" href="/contact/">Contact</a>
-    <a class="gov-tab{% if current_path == '/privacy/' %} is-current{% endif %}" href="/privacy/">Privacy Policy</a>
-    <a class="gov-tab{% if current_path == '/terms/' %} is-current{% endif %}" href="/terms/">Terms &amp; Disclaimer</a>
+  <nav class="governance-tabs" aria-label="網站說明及政策選單">
+    <a class="gov-tab{% if current_path == '/about/' %} is-current{% endif %}" href="/about/">關於本站及底本</a>
+    <a class="gov-tab{% if current_path == '/editorial-policy/' %} is-current{% endif %}" href="/editorial-policy/">校勘及粵音原則</a>
+    <a class="gov-tab{% if current_path == '/contact/' %} is-current{% endif %}" href="/contact/">聯絡及勘誤</a>
+    <a class="gov-tab{% if current_path == '/privacy/' %} is-current{% endif %}" href="/privacy/">私隱及 Cookie 政策</a>
+    <a class="gov-tab{% if current_path == '/terms/' %} is-current{% endif %}" href="/terms/">使用條款及免責聲明</a>
   </nav>
 
   <article class="reading-sheet">
     <header style="margin-bottom:1.75rem;padding-bottom:1.35rem;border-bottom:3px double var(--rule-strong);">
-      <p class="monograph-kicker">Scholarship Transparency &amp; Publication Governance</p>
+      <p class="monograph-kicker">學術透明度與網站治理規範</p>
       <h1 class="essay-h1" style="margin-bottom:0.65rem;">{{ page.title }}</h1>
       <p class="essay-standfirst" style="margin:0;">{{ page.description }}</p>
     </header>

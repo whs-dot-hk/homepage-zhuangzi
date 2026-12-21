@@ -1,11 +1,9 @@
 {% extends "base.html" %}
 
-{% block title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
+{% block title %}{{ section.title }} — {{ config.title }}粵語全書讀本{% endblock %}
 {% block description %}{{ section.description }}{% endblock %}
-{% block og_title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
+{% block og_title %}{{ section.title }} — {{ config.title }}{% endblock %}
 {% block og_description %}{{ section.description }}{% endblock %}
-{% block tw_title %}{{ section.title }} — {{ config.title }} (莊子){% endblock %}
-{% block tw_description %}{{ section.description }}{% endblock %}
 
 {% block head %}
 <script type="application/ld+json">
@@ -14,8 +12,8 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Zhuangzi Home", "item": "{{ config.extra.site_url }}/" },
-      { "@type": "ListItem", "position": 2, "name": "33-Chapter Concordance & Dilemma Finder", "item": "{{ config.extra.site_url }}/chapter-explorer/" }
+      { "@type": "ListItem", "position": 1, "name": "莊子首頁", "item": "{{ config.extra.site_url }}/" },
+      { "@type": "ListItem", "position": 2, "name": "三十三篇總覽及處境配對", "item": "{{ config.extra.site_url }}/chapter-explorer/" }
     ]
   },
   {
@@ -26,7 +24,7 @@
     "url": "{{ config.extra.site_url }}/chapter-explorer/",
     "applicationCategory": "ReferenceApplication",
     "operatingSystem": "Any (Browser)",
-    "inLanguage": ["en", "zh-Hant"],
+    "inLanguage": "zh-HK",
     "author": {
       "@type": "Person",
       "name": {{ config.extra.author_name | json_encode | safe }},
@@ -40,14 +38,12 @@
 {% block content %}
 <header class="desk-banner">
   <div class="wrap">
-    <nav class="crumb-trail" aria-label="Breadcrumb">
-      <a href="/">Zhuangzi</a>
+    <nav class="crumb-trail" aria-label="麵包屑導航">
+      <a href="/">莊子首頁</a>
       <span aria-hidden="true">·</span>
-      <span>Interactive Reference</span>
-      <span aria-hidden="true">·</span>
-      <span>33-Chapter Concordance</span>
+      <span>三十三篇總覽及處境索引</span>
     </nav>
-    <p class="monograph-kicker">Interactive Bilingual Concordance · Guo Xiang 33-Chapter Recension</p>
+    <p class="monograph-kicker">互動檢索工具 · 郭象三十三篇定本 · 全書 1,529 句粵語有聲</p>
     <h1 class="monograph-headline">{{ section.title }}</h1>
     <p class="monograph-subhead">{{ section.description }}</p>
   </div>
@@ -57,33 +53,33 @@
   <section class="dilemma-panel" aria-labelledby="dilemma-heading">
     <div class="dilemma-head">
       <div>
-        <span class="monograph-kicker" style="margin-bottom:0.25rem;">Applied Cognitive Diagnostic</span>
-        <h2 id="dilemma-heading" class="tool-panel-title">1. Match a Modern Work or Life Dilemma to Exact <em>Zhuangzi</em> Passages</h2>
+        <span class="monograph-kicker" style="margin-bottom:0.25rem;">現代心理與職場處境配對</span>
+        <h2 id="dilemma-heading" class="tool-panel-title">一、揀選你面對緊嘅現實難題，即時配對《莊子》處方與粵語原文</h2>
       </div>
-      <p style="margin:0;font-size:0.89rem;color:var(--ink-soft);">Select a pressure pattern to surface the Classical Chinese mechanism and primary source chapter:</p>
+      <p style="margin:0;font-size:0.89rem;color:var(--ink-soft);">點擊下方處境標籤，查看莊子對應嘅名句、粵拼及原篇連結：</p>
     </div>
 
-    <div class="dilemma-buttons" id="dilemma-buttons" role="tablist" aria-label="Select a real-life dilemma">
-      <button type="button" class="dilemma-btn is-selected" data-dilemma="burnout" role="tab" aria-selected="true">Hyper-Utility &amp; Career Burnout</button>
-      <button type="button" class="dilemma-btn" data-dilemma="choking" role="tab" aria-selected="false">Choking Under High Stakes</button>
-      <button type="button" class="dilemma-btn" data-dilemma="conflict" role="tab" aria-selected="false">Anger &amp; Workplace Friction</button>
-      <button type="button" class="dilemma-btn" data-dilemma="overthinking" role="tab" aria-selected="false">Binary Overthinking &amp; Dogmatism</button>
-      <button type="button" class="dilemma-btn" data-dilemma="plateau" role="tab" aria-selected="false">Skill &amp; Creative Plateau</button>
-      <button type="button" class="dilemma-btn" data-dilemma="grief" role="tab" aria-selected="false">Grief, Loss &amp; Radical Change</button>
+    <div class="dilemma-buttons" id="dilemma-buttons" role="tablist" aria-label="揀選人生或職場難題">
+      <button type="button" class="dilemma-btn is-selected" data-dilemma="burnout" role="tab" aria-selected="true">過度優化與職場倦怠</button>
+      <button type="button" class="dilemma-btn" data-dilemma="choking" role="tab" aria-selected="false">高壓比賽／面試失常</button>
+      <button type="button" class="dilemma-btn" data-dilemma="conflict" role="tab" aria-selected="false">無名火起與人際磨擦</button>
+      <button type="button" class="dilemma-btn" data-dilemma="overthinking" role="tab" aria-selected="false">非黑即白與精神內耗</button>
+      <button type="button" class="dilemma-btn" data-dilemma="plateau" role="tab" aria-selected="false">技術樽頸與用力過猛</button>
+      <button type="button" class="dilemma-btn" data-dilemma="grief" role="tab" aria-selected="false">親友離世與人生巨變</button>
     </div>
 
     <div class="dilemma-result" id="dilemma-result" aria-live="polite">
       <div class="dilemma-result-main">
-        <div class="dilemma-maxim" id="dilemma-maxim" lang="zh-Hant">人皆知有用之用，而莫知無用之用也。</div>
-        <div class="dilemma-pinyin" id="dilemma-pinyin">Rén jiē zhī yǒuyòng zhī yòng, ér mò zhī wúyòng zhī yòng yě. — Ch. 4 <em>Renjianshi</em></div>
-        <p class="dilemma-translation" id="dilemma-translation">“Everyone knows the usefulness of being useful, yet no one knows the usefulness of being useless.”</p>
+        <div class="dilemma-maxim" id="dilemma-maxim">人皆知有用之用，而莫知無用之用也。</div>
+        <div class="dilemma-pinyin" id="dilemma-pinyin">jan4 gaai1 zi1 jau5 jung6 zi1 jung6, ji4 mok6 zi1 mou4 jung6 zi1 jung6 jaa5. — 內篇第四《人間世》</div>
+        <p class="dilemma-translation" id="dilemma-translation">「世人都識得『有用』嘅好處，偏偏唔識得『無用』先至係保命養神嘅大用。」</p>
         <p class="dilemma-diagnosis" id="dilemma-diagnosis">
-          Straight timber is felled first; sweet wells run dry earliest. When you optimize 100% of your schedule around immediate legibility to employers or metrics, you strip away the unmonetized slack where long-term survival, health, and creative optionality live.
+          山上面生得最筆直嘅樹木最先俾人斬去起屋，甜水井最先被人打乾。當你將每一分鐘都變成公司或者KPI可以榨取嘅「有用工具」，你就掘走咗腳板底四寸以外支撐你企穩嘅大地（《外物》容足之外）。留返唔標價嘅空間，先保得住長遠生命力。
         </p>
       </div>
       <div class="dilemma-result-links" id="dilemma-links">
-        <a class="btn-primary" href="/applied-practice/usefulness-of-uselessness-burnout-career-optionality/">Read Applied Protocol →</a>
-        <a class="track-chip" href="/inner-chapters/renjianshi-in-the-human-world-chapter-4/">Read Ch. 4 Textual Commentary →</a>
+        <a class="btn-primary" href="/neipian/04-renjianshi/">收聽《人間世》粵語朗讀 →</a>
+        <a class="track-chip" href="/topics/wuyong-burnout/">閱讀「無用之用」心法專題 →</a>
       </div>
     </div>
   </section>
@@ -91,60 +87,60 @@
   <section class="explorer-panel" aria-labelledby="concordance-heading">
     <div class="explorer-controls">
       <div style="margin-bottom:1.1rem;">
-        <span class="monograph-kicker" style="margin-bottom:0.25rem;">Complete Textual Architecture (Ch. 1–33)</span>
-        <h2 id="concordance-heading" class="tool-panel-title">2. Search &amp; Filter All 33 Chapters of the <em>Zhuangzi</em></h2>
+        <span class="monograph-kicker" style="margin-bottom:0.25rem;">全書三十三篇總目錄（第 1–33 篇）</span>
+        <h2 id="concordance-heading" class="tool-panel-title">二、搜尋及篩選《莊子》全書三十三篇有聲讀本</h2>
       </div>
 
       <div class="filter-grid">
         <div class="calc-field">
-          <label for="ch-search">Search Hanzi, Pinyin, Parable, or Concept</label>
-          <input id="ch-search" class="calc-input" type="search" placeholder="e.g. Cook Ding, 齊物論, butterfly, Huizi, wuwei, Hundun...">
+          <label for="ch-search">搜尋篇名、粵拼、寓言或哲學關鍵詞</label>
+          <input id="ch-search" class="calc-input" type="search" placeholder="例如：庖丁解牛、齊物論、夢蝶、惠施、虛舟、渾沌...">
         </div>
 
         <div class="calc-field">
-          <label for="ch-division">Canonical Division (Guo Xiang Edition)</label>
+          <label for="ch-division">內外雜分卷（郭象定本）</label>
           <select id="ch-division" class="calc-select">
-            <option value="all" selected>All 33 Chapters (7 Inner + 15 Outer + 11 Misc)</option>
-            <option value="Inner">Inner Chapters · 內篇 (Ch. 1–7)</option>
-            <option value="Outer">Outer Chapters · 外篇 (Ch. 8–22)</option>
-            <option value="Misc">Miscellaneous Chapters · 雜篇 (Ch. 23–33)</option>
+            <option value="all" selected>全部三十三篇（內7 + 外15 + 雜11）</option>
+            <option value="內篇">內篇（第 1–7 篇）</option>
+            <option value="外篇">外篇（第 8–22 篇）</option>
+            <option value="雜篇">雜篇（第 23–33 篇）</option>
           </select>
         </div>
 
         <div class="calc-field">
-          <label for="ch-stratum">Scholarly Authorship Stratum</label>
+          <label for="ch-stratum">文獻學派脈絡</label>
           <select id="ch-stratum" class="calc-select">
-            <option value="all" selected>All Textual Strata</option>
-            <option value="Zhuang Zhou Core">Zhuang Zhou Core (莊周本派)</option>
-            <option value="Later Zhuangist">Zhuangist School Disciples (莊學後學)</option>
-            <option value="Primitivist">Primitivist Critique (原始派 · Ch. 8–11)</option>
-            <option value="Syncretist">Huang-Lao Syncretist (黃老合流派)</option>
-            <option value="Yangist">Yangist Self-Preservation (楊朱重生派)</option>
+            <option value="all" selected>全部學派脈絡</option>
+            <option value="莊周本派">莊周本派（內篇核心）</option>
+            <option value="莊學後學">莊學後學（闡發內篇）</option>
+            <option value="原始派">原始派（批判禮法制度 · 第 8–11 篇）</option>
+            <option value="黃老合流派">黃老合流派（無為治道與學術史）</option>
+            <option value="楊朱重生派">楊朱重生派（貴生輕利 · 第 28–31 篇）</option>
           </select>
         </div>
 
         <div class="calc-field">
-          <label for="ch-track">Curated Reading Track</label>
+          <label for="ch-track">主題共讀路線</label>
           <select id="ch-track" class="calc-select">
-            <option value="all" selected>Complete Canonical Sequence (1 → 33)</option>
-            <option value="starter">First-Time Reader's Essential 7</option>
-            <option value="mastery">Skill Mastery, Craft &amp; Flow Track</option>
-            <option value="logic">Skepticism, Language &amp; Huizi Debates</option>
-            <option value="autonomy">Autonomy, Politics &amp; Strategic Uselessness</option>
-            <option value="mortality">Illness, Grief &amp; Cosmic Transformation</option>
+            <option value="all" selected>全書順序（第 1 → 33 篇）</option>
+            <option value="starter">新手必讀七大名篇</option>
+            <option value="mastery">技進乎道・心流與技藝篇</option>
+            <option value="logic">名辯邏輯・莊子與惠施交鋒</option>
+            <option value="autonomy">亂世保身・無用之用與逍遙</option>
+            <option value="mortality">生死物化・哀傷與豁達</option>
           </select>
         </div>
       </div>
 
       <div class="explorer-status-bar">
-        <span id="ch-count-label">Showing all <strong>33</strong> of 33 chapters</span>
-        <button type="button" id="ch-reset-btn" class="reset-link-btn">Reset filters</button>
+        <span id="ch-count-label">顯示緊全部 <strong>33</strong> / 33 篇</span>
+        <button type="button" id="ch-reset-btn" class="reset-link-btn">重設篩選條件</button>
       </div>
     </div>
 
     <div class="chapters-table-wrap" id="chapters-list" aria-live="polite">
       <noscript>
-        <p>Enable JavaScript for instant client-side filtering across all 33 chapters, or browse the complete textual overview and reading order below.</p>
+        <p>請開啟瀏覽器 JavaScript 以使用即時篩選功能，或直接喺下方目錄瀏覽全書三十三篇說明。</p>
       </noscript>
     </div>
   </section>

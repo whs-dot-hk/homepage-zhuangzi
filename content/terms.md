@@ -1,29 +1,29 @@
 +++
-title = "Terms of Use & Educational Disclaimer"
-description = "Terms governing access to zhuangzi.whs.hk, original bilingual copyright notice, and educational mental-wellness disclaimer."
+title = "使用條款及免責聲明"
+description = "使用莊子粵語讀本（zhuangzi.whs.hk）嘅服務條款、版權聲明及心理健康教育免責聲明。"
 template = "trust-page.html"
 +++
 
-*Last updated: December 20, 2026*
+*最後更新日期：2026 年 12 月 21 日*
 
-By accessing or using **Zhuangzi** (`https://zhuangzi.whs.hk/`), you agree to the following Terms of Use.
+當你瀏覽或使用 **莊子粵語讀本**（`https://zhuangzi.whs.hk/`），即表示你同意遵守以下使用條款。
 
-## 1. Educational & Humanities Purpose (Not Clinical Advice)
+## 一、人文教育用途（非醫療或臨床心理建議）
 
-All essays, Classical Chinese translations, cognitive frameworks, and interactive tools on `zhuangzi.whs.hk`—including discussions of burnout, workplace conflict, high-stakes anxiety, bereavement, and contemplative focus (*Xinzhai*, *Zuowang*)—are provided strictly for **general philosophical, historical, and educational reflection**.
+本站所有《莊子》原文譯解、廣東話導讀、現代處境配對以及關於過勞倦怠、職場磨擦、高壓焦慮、生死哀傷、「心齋」與「坐忘」嘅討論，純粹屬於**古典哲學、歷史文化及一般教育反思分享**。
 
-Nothing on `zhuangzi.whs.hk` constitutes medical advice, psychological diagnosis, psychiatric care, or licensed psychotherapy. If you are experiencing severe clinical burnout, depression, acute grief trauma, or a mental-health crisis, please consult a qualified physician or licensed mental-health professional.
+本站任何內容均唔構成醫療診斷、精神科建議或註冊心理輔導治療。如果你正經歷嚴重情緒困擾、抑鬱、創傷或心理危機，請務必尋求註冊醫生或專業心理輔導人員協助。
 
-## 2. Intellectual Property & Fair Citation
+## 二、知識產權與合理引用
 
-- **Public-Domain Ancient Text:** The pre-Qin Classical Chinese text of the *Zhuangzi* and pre-20th-century classical Chinese commentaries (`郭象注`, `成玄英疏`, `王夫之莊子解`, `郭慶藩莊子集釋`) belong to the global cultural public domain.
-- **Original Commentary, Translations, Diagrams & Code:** All original English translations, philological essays, comparative tables, custom SVG conceptual diagrams, HTML/CSS templates, and JavaScript concordance data on `zhuangzi.whs.hk` are **&copy; 2026 Wong Heung Sang. All rights reserved.**
-- **Academic & Classroom Quotation:** Teachers, students, and writers are welcome to quote brief excerpts (up to 150 words) with clear attribution and a direct hyperlink to the canonical `https://zhuangzi.whs.hk/...` URL. Bulk scraping, automated republication, or mirroring of articles or diagrams without written permission is prohibited.
+- **公有領域古籍原文：** 先秦《莊子》原文及清代以前歷代古注（如郭象《注》、成玄英《疏》、王夫之《莊子解》、郭慶藩《莊子集釋》）屬人類共同文化公有領域遺產。
+- **本站原創譯解與設計版權：** 本站所有原創廣東話白話譯解、篇章導讀、專題文章、自製 SVG 哲學圖表、粵音校訂數據、網頁設計及互動程式碼，版權均屬 **&copy; 2026 黃向生（Wong Heung Sang）** 所有。
+- **教學及非商業引用：** 歡迎學校教師、學生及讀書會於非商業教學中引用簡短段落，並請註明出處及附上指向 `https://zhuangzi.whs.hk/` 對應頁面嘅連結。未經書面許可，嚴禁以爬蟲程式批量抓取、鏡像複製或整站轉載本站原創譯文及音訊庫。
 
-## 3. Accuracy & Limitation of Liability
+## 三、免責與責任限制
 
-While every Classical Chinese citation and Pinyin transcription is checked carefully against standard critical editions, `zhuangzi.whs.hk` is provided on an **"as-is" and "as-available"** basis without warranties of any kind. Under no circumstances shall the author or publisher be liable for indirect or consequential damages arising from reliance on site content.
+雖然本站已盡力核對每一句古文標點、粵拼讀音及廣東話譯解，惟本站所有內容均按「現狀（as-is）」提供，不附帶任何明示或暗示保證。對於因使用或依賴本站資訊而引致嘅任何直接或間接損失，作者概不承擔法律責任。
 
-## 4. Governing Law & Contact
+## 四、適用法律與聯絡
 
-These Terms are governed by the laws of the **Hong Kong Special Administrative Region**. Direct any permissions or legal inquiries to **[contact@whs.hk](mailto:contact@whs.hk)**.
+本條款受**中華人民共和國香港特別行政區**法律管轄並按其詮釋。如有任何版權或條款查詢，請電郵至 **[contact@whs.hk](mailto:contact@whs.hk)**。

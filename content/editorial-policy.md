@@ -1,31 +1,30 @@
 +++
-title = "Textual, Translation & Editorial Policy"
-description = "How zhuangzi.whs.hk verifies Classical Chinese citations, distinguishes textual authorship strata, maintains original bilingual commentary, and separates monetization from scholarship."
+title = "文本校勘、粵音審訂及編譯原則"
+description = "zhuangzi.whs.hk 點樣校對《莊子》三十三篇原文、審訂古漢語粵拼讀音、撰寫原創廣東話解讀，以及維持內容與廣告獨立。"
 template = "trust-page.html"
 +++
 
-*Last updated: December 20, 2026*
+*最後更新日期：2026 年 12 月 21 日*
 
-**Zhuangzi** (`zhuangzi.whs.hk`) is dedicated to publishing original, philologically accurate, and practically useful bilingual scholarship on the *Zhuangzi* (`《莊子》`). Because Classical Chinese philosophical texts suffer widespread misattribution on the open web, every essay and interactive concordance entry adheres to four strict editorial rules.
+`zhuangzi.whs.hk` 致力提供準確、嚴謹而且貼近香港讀者語感嘅《莊子》全書有聲讀本。為確保古籍品質同原創深度，本站遵守以下四項編審原則：
 
-## 1. Direct Source Verification & Bilingual Transparency
+## 一、原文校勘與異文取捨標準
 
-1. **Zero Unverified "Zhuangzi Quotes":** No passage is attributed to Zhuangzi without verifying its exact chapter and Classical Chinese wording in Guo Qingfan's *Zhuangzi Jishi* (`《莊子集釋》`). Every major quotation displays the **Traditional Chinese original (`繁體原文`)**, **Hanyu Pinyin with tone marks**, and an **original English translation** tailored to clarify the surrounding philosophical argument.
-2. **Explicit Textual Strata Attribution:** Rather than treating all 33 chapters as an undifferentiated monolith, our guides and [Interactive 33-Chapter Concordance](/chapter-explorer/) explicitly distinguish Zhuang Zhou's **Seven Inner Chapters (`內篇`)** from the **Primitivist (`原始派`)**, **Yangist (`楊朱派`)**, **Huang-Lao Syncretist (`黃老派`)**, and **Zhuangist School (`莊學後學`)** strata preserved across Chapters 8–33.
-3. **100% Original Commentary (Zero Public-Domain Padding):** We never republish raw public-domain translation chapters (such as James Legge's 1891 text) as standalone pages. Every article is an original critical essay synthesizing character-level semantics, historical Chinese commentators, and modern cognitive psychology.
+1. **底本依據：** 全書三十三篇（共八萬餘字、切分為 1,529 句）均以郭象三十三篇定本及郭慶藩《莊子集釋》為基準，統一採用香港常用繁體字形規範（如將古刻本異體「无、爲、眞、衆、湌」規範為「無、為、真、眾、餐」），方便現代讀者閱讀及語音合成準確發音。
+2. **分明學派脈絡：** 本站唔會將三十三篇籠統混為一談，而係喺每篇標明文獻學界公認嘅學派脈絡——區分**莊周本派（內篇）**、**莊學後學**、**原始派（外篇第 8–11 篇）**、**黃老合流派**及**楊朱重生派（雜篇第 28–31 篇）**，幫助讀者理解各篇語氣同思想重心嘅差異。
 
-## 2. Distinction Between Philosophical Reflection and Clinical Care
+## 二、香港粵拼（Jyutping）與古音破讀處理
 
-Our **Applied Cognitive Practice (`現代心法`)** guides examine how Zhuangzi's parables illuminate everyday work habits, skill acquisition, conflict appraisal, performance anxiety, and bereavement reflection. These essays are **humanities and educational discussions**, never medical, psychiatric, or clinical psychotherapy diagnosis or treatment.
+本站拼音採用**香港語言學學會粵語拼音方案（LSHK Jyutping）**，並針對先秦文言常見嘅通假字同破讀字作專門校訂：
+- 例如「女知之乎」嘅「女」通「汝」，校訂為 `jyu5` 而非現代「女性」嘅 `neoi5`；
+- 「惡乎往而不可哉」嘅疑問詞「惡乎」，校訂為 `wu1 fu4` 而非「罪惡」嘅 `ok3`；
+- 「宋人有善為不龜手之藥者」嘅「龜」通「皸」（皮膚皸裂），校訂為 `gwan1` 而非烏龜嘅 `gwai1`。
 
-## 3. Editorial Independence & Advertising Disclosure
+## 三、原創廣東話白話譯解與心理免責界線
 
-- **No Sponsored Book Rankings or Paid Placements:** Our translation comparisons and edition recommendations are 100% independent; we accept zero payment or publisher sponsorship in exchange for favorable reviews.
-- **Contextual Advertising:** To keep all 33-chapter study guides, SVG diagrams, and interactive concordance tools completely free without paywalls or mandatory registration, `zhuangzi.whs.hk` displays contextual advertisements via **Google AdSense** on editorial and reference pages (advertising scripts are disabled on legal, policy, contact, and 404 error screens). Advertisers have zero influence over editorial content.
+- **百分百原創地道廣東話解讀：** 本站並非搬字過紙嘅公版古籍資料庫。全書 1,529 句均配以重新撰寫嘅地道香港廣東話白話譯解，每篇另附數百至過千字嘅原創哲學導讀、歷代注家觀點對照同常見問答。
+- **人文教育定位：** 「莊子心法」專題探討嘅職場抗倦怠、情緒解鉤及生死觀，均屬哲學與人文思考分享，並唔構成任何醫療、精神科或臨床心理治療建議。
 
-## 4. Corrections & Philological Notes
+## 四、編務獨立與廣告披露
 
-Pre-Qin Classical Chinese contains rich character variants (`異文`), phonetic loan graphs (`通假字`), and syntactic ambiguities debated across dynasties.
-- Typographical or Pinyin tone fixes are updated promptly with a `Revised` date stamp in the article header.
-- Substantive textual discussions or alternative commentator readings submitted by readers are credited via an explicit **Philological Note**.
-- Send textual feedback or errata directly to **[contact@whs.hk](mailto:contact@whs.hk)**.
+為維持全站三十三篇有聲讀本、1,529 條粵語音檔同互動檢索工具完全免費開放、唔設付費牆，本站於內容及工具頁面透過 **Google AdSense** 展示相關廣告（所有政策、私隱、聯絡及 404 錯誤頁面均已停用廣告腳本）。廣告商對本站嘅古籍詮釋與內容編排絕無任何影響。如發現任何字音、粵拼或譯文錯漏，歡迎電郵至 **[contact@whs.hk](mailto:contact@whs.hk)** 指正。

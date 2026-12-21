@@ -1,0 +1,279 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — 粵語逐句朗讀、粵拼及廣東話白話譯解 | {{ config.title }}{% endblock %}
+{% block description %}{{ page.description }}{% endblock %}
+{% block og_title %}{{ page.title }} — 粵語逐句朗讀及廣東話白話譯解{% endblock %}
+{% block og_description %}{{ page.description }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block tw_title %}{{ page.title }} — 莊子粵語逐句朗讀{% endblock %}
+{% block tw_description %}{{ page.description }}{% endblock %}
+
+{% block progress_bar %}
+<div class="reading-meter" aria-hidden="true"><div class="reading-meter-fill" id="reading-meter-fill"></div></div>
+{% endblock %}
+
+{% block head %}
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "莊子首頁", "item": "{{ config.extra.site_url }}/" },
+      { "@type": "ListItem", "position": 2, "name": {{ page.extra.division_zh | json_encode | safe }}, "item": "{{ config.extra.site_url }}/{{ page.extra.division_slug }}/" },
+      { "@type": "ListItem", "position": 3, "name": {{ page.title | json_encode | safe }}, "item": "{{ page.permalink | safe }}" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Chapter",
+    "name": {{ page.title | json_encode | safe }},
+    "position": {{ page.extra.chapter_num }},
+    "description": {{ page.description | json_encode | safe }},
+    "url": "{{ page.permalink | safe }}",
+    "inLanguage": "zh-HK",
+    "isPartOf": {
+      "@type": "Book",
+      "name": "莊子"
+    },
+    "author": {
+      "@type": "Person",
+      "name": {{ config.extra.author_name | json_encode | safe }},
+      "url": "{{ config.extra.site_url }}/about/"
+    }
+  }
+  {% if page.extra.faqs %},
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {% for faq in page.extra.faqs %}
+      {
+        "@type": "Question",
+        "name": {{ faq.q | json_encode | safe }},
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": {{ faq.a | json_encode | safe }}
+        }
+      }{% if not loop.last %},{% endif %}
+      {% endfor %}
+    ]
+  }
+  {% endif %}
+]
+</script>
+{% endblock %}
+
+{% block content %}
+<div class="wrap monograph-article-shell">
+  <nav class="crumb-trail" aria-label="麵包屑導航">
+    <a href="/">莊子首頁</a>
+    <span aria-hidden="true">·</span>
+    <a href="/{{ page.extra.division_slug }}/">{{ page.extra.division_zh }}</a>
+    <span aria-hidden="true">·</span>
+    <span>第 {{ page.extra.chapter_num }} 篇：《{{ page.extra.chapter_zh }}》</span>
+  </nav>
+
+  <header class="essay-masthead">
+    <div class="essay-rubric-row">
+      <a class="rubric-desk-link" href="/{{ page.extra.division_slug }}/">《莊子・{{ page.extra.division_zh }}》第 {{ page.extra.chapter_num }} 篇</a>
+      <span class="slip-tag">粵拼：{{ page.extra.title_jyutping }}</span>
+      <span class="slip-tag">🔊 全篇 {{ page.extra.sentence_count }} 句粵語有聲</span>
+    </div>
+
+    <h1 class="essay-h1">{{ page.title }}</h1>
+    <p class="essay-standfirst">{{ page.description }}</p>
+
+    <dl class="colophon-meta-grid" aria-label="篇章資料">
+      <div class="meta-cell">
+        <dt>學派脈絡</dt>
+        <dd>{{ page.extra.stratum }}</dd>
+      </div>
+      <div class="meta-cell">
+        <dt>原文規模</dt>
+        <dd>全篇 {{ page.extra.char_count }} 字 · 分 {{ page.extra.sentence_count }} 句朗讀</dd>
+      </div>
+      <div class="meta-cell">
+        <dt>核心概念</dt>
+        <dd>{{ page.extra.key_concepts }}</dd>
+      </div>
+      <div class="meta-cell">
+        <dt>底本與粵音</dt>
+        <dd><code>莊子集釋 · 香港粵拼</code></dd>
+      </div>
+    </dl>
+  </header>
+
+  <section class="audio-console" aria-label="粵語朗讀控制列">
+    <div class="audio-console-row">
+      <div class="audio-console-btns">
+        <button type="button" class="audio-primary-btn" id="play-all-btn">
+          <span aria-hidden="true">▶</span> 全篇連續朗讀
+        </button>
+        <button type="button" class="audio-ctrl-btn" id="speed-toggle-btn">語速：1.0×</button>
+        <button type="button" class="audio-ctrl-btn" id="jyutping-toggle-btn" aria-pressed="true">粵拼：顯示中</button>
+        <button type="button" class="audio-ctrl-btn" id="trans-toggle-btn" aria-pressed="true">白話譯解：顯示中</button>
+      </div>
+      <div class="audio-console-jumps">
+        <a href="#fulltext-reader">逐句原文朗讀 ↓</a>
+        <a href="#chapter-guide">廣東話篇章導讀 ↓</a>
+      </div>
+    </div>
+    <p class="audio-status-line" id="audio-status-text" aria-live="polite">
+      點擊下方任何一句「▶ 粵語」或上方「全篇連續朗讀」，即可收聽香港廣東話逐句發音。
+    </p>
+  </section>
+
+  <div class="monograph-columns">
+    <article class="reading-sheet">
+      <section id="fulltext-reader" class="sentence-reader-section" style="margin-top:0;padding-top:0;border-top:0;" aria-labelledby="reader-heading">
+        <div class="reader-section-head">
+          <div>
+            <span class="monograph-kicker" style="margin:0;">壹 · 全文逐句粵語朗讀（共 {{ page.extra.sentence_count }} 句）</span>
+            <h2 id="reader-heading" class="reader-h2">《{{ page.extra.chapter_zh }}》原文、香港粵拼及廣東話白話譯解</h2>
+          </div>
+        </div>
+
+        <div class="sentence-list" id="sentence-reader-list">
+          {% set total_sents = page.extra.sentences | length %}
+          {% for s in page.extra.sentences %}
+          <div class="sentence-card" id="s{{ s.id }}">
+            <div class="sentence-rail">
+              <a class="sent-num" href="#s{{ s.id }}" title="第 {{ s.id }} 句固定連結">#{{ s.id }}</a>
+              <button
+                type="button"
+                class="sent-play-btn"
+                data-audio="{{ s.audio }}"
+                data-idx="{{ s.id }}"
+                data-total="{{ total_sents }}"
+                data-zh="{{ s.zh }}"
+                aria-label="以粵語朗讀第 {{ s.id }} 句">
+                <span class="sent-play-icon" aria-hidden="true">▶</span>
+                <span class="sent-play-label">粵語</span>
+              </button>
+            </div>
+
+            <div class="sentence-body">
+              <p class="sent-zh">{{ s.zh }}</p>
+              <p class="sent-jp">{{ s.jyutping }}</p>
+              <p class="sent-yue">{{ s.yue }}</p>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section id="chapter-guide" class="chapter-guide-section" style="margin-top:2.6rem;padding-top:1.85rem;border-top:3px double var(--rule-strong);" aria-label="廣東話篇章導讀">
+        <div class="section-flag-bar">
+          <span class="monograph-kicker" style="margin:0;">貳 · 廣東話篇章導讀、歷代注疏與現代心法</span>
+        </div>
+        <div class="entry-prose">
+          {{ page.content | safe }}
+        </div>
+      </section>
+
+      {% if page.extra.faqs %}
+      <section class="study-qa-block" aria-labelledby="qa-title">
+        <div class="qa-head">
+          <span class="monograph-kicker" style="margin:0;">叁 · 常見研讀疑問</span>
+          <h2 id="qa-title" class="qa-title">《{{ page.extra.chapter_zh }}》學習問答</h2>
+        </div>
+        <div class="qa-items">
+          {% for faq in page.extra.faqs %}
+          <details class="qa-card" {% if loop.first %}open{% endif %}>
+            <summary>{{ faq.q }}</summary>
+            <p>{{ faq.a }}</p>
+          </details>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      <nav class="seq-pager" aria-label="前後篇章導航">
+        {% if page.extra.prev_url %}
+        <a class="seq-card" href="{{ page.extra.prev_url }}">
+          <span class="seq-dir">← 上一篇</span>
+          <strong>{{ page.extra.prev_title }}</strong>
+        </a>
+        {% else %}
+        <div></div>
+        {% endif %}
+        {% if page.extra.next_url %}
+        <a class="seq-card seq-card-next" href="{{ page.extra.next_url }}">
+          <span class="seq-dir">下一篇 →</span>
+          <strong>{{ page.extra.next_title }}</strong>
+        </a>
+        {% endif %}
+      </nav>
+
+      <footer class="scholar-colophon" aria-label="編者與校勘說明">
+        <div class="colophon-head">
+          <span class="chop-stamp" aria-hidden="true">黃</span>
+          <div>
+            <h3>編撰及粵音校對：<a href="/about/">{{ config.extra.author_name }}</a></h3>
+            <p class="colophon-role">{{ config.extra.author_role }} · {{ config.extra.author_location }}</p>
+          </div>
+        </div>
+        <p>{{ config.extra.author_bio }}</p>
+        <p class="colophon-fine">
+          原文依郭慶藩《莊子集釋》校勘，粵拼採用香港語言學學會（LSHK）方案並校訂古漢語破讀字音。如發現字音或譯解勘誤，歡迎參閱<a href="/editorial-policy/">文本校勘原則</a>或電郵至 <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a>。
+        </p>
+      </footer>
+    </article>
+
+    <aside class="margin-rail" aria-label="章節側欄索引">
+      <div class="rail-card rail-card-accent">
+        <p class="rail-label">本篇快速跳轉</p>
+        <ul class="rail-mini-links">
+          <li><a href="#fulltext-reader">壹 · 全文 {{ page.extra.sentence_count }} 句粵語朗讀</a></li>
+          <li><a href="#chapter-guide">貳 · 廣東話篇章導讀</a></li>
+          {% if page.extra.faqs %}<li><a href="#qa-title">叁 · 常見學習問答</a></li>{% endif %}
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <p class="rail-label">三十三篇全文檢索</p>
+        <p class="rail-copy">
+          按篇名、學派、寓言或現代人生處境（倦怠、失常、憤怒、生死）即時搜尋全書三十三篇。
+        </p>
+        <a class="rail-btn" href="/chapter-explorer/">打開三十三篇總覽 →</a>
+      </div>
+
+      <nav class="rail-card" aria-label="內篇七篇快速切換">
+        <p class="rail-label">內篇七篇直達</p>
+        <ul class="rail-mini-links">
+          <li><a href="/neipian/01-xiaoyaoyou/">第一篇 · 逍遙遊</a></li>
+          <li><a href="/neipian/02-qiwulun/">第二篇 · 齊物論</a></li>
+          <li><a href="/neipian/03-yangshengzhu/">第三篇 · 養生主</a></li>
+          <li><a href="/neipian/04-renjianshi/">第四篇 · 人間世</a></li>
+          <li><a href="/neipian/05-dechongfu/">第五篇 · 德充符</a></li>
+          <li><a href="/neipian/06-dazongshi/">第六篇 · 大宗師</a></li>
+          <li><a href="/neipian/07-yingdiwang/">第七篇 · 應帝王</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/js/cantonese-audio.js" defer></script>
+<script>
+(function(){
+  var bar = document.getElementById("reading-meter-fill");
+  if (!bar) return;
+  var ticking = false;
+  window.addEventListener("scroll", function(){
+    if (!ticking) {
+      window.requestAnimationFrame(function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        var p = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+        bar.style.width = p.toFixed(1) + "%";
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+})();
+</script>
+{% endblock %}

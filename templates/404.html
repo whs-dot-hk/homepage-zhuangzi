@@ -1,24 +1,24 @@
 {% extends "base.html" %}
 
-{# Never serve AdSense scripts on 404 error screens (strict AdSense policy requirement) #}
+{# 404 錯誤頁嚴格停用 AdSense 廣告腳本 #}
 {% block adsense %}{% endblock %}
 {% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
-{% block title %}Page Not Found (404) — {{ config.title }} (zhuangzi.whs.hk){% endblock %}
-{% block description %}The requested URL could not be found on zhuangzi.whs.hk.{% endblock %}
+{% block title %}搵唔到呢一頁 (404) — {{ config.title }} (zhuangzi.whs.hk){% endblock %}
+{% block description %}你所查詢嘅網址喺 zhuangzi.whs.hk 上並不存在。{% endblock %}
 
 {% block content %}
 <div class="wrap" style="padding:3.75rem 0 5rem;max-width:54rem;">
   <div class="reading-sheet">
-    <p class="monograph-kicker">HTTP 404 · Pathless Wandering</p>
-    <h1 class="essay-h1">That passage is not at this URL.</h1>
+    <p class="monograph-kicker">HTTP 404 · 迷途無何有之鄉</p>
+    <h1 class="essay-h1">搵唔到呢個網址對應嘅篇章。</h1>
     <p class="essay-standfirst">
-      <strong>Zhuangzi</strong> (<code>zhuangzi.whs.hk</code>) provides bilingual commentary across all 33 chapters of the <em>Zhuangzi</em> (<span lang="zh-Hant">《莊子》</span>), classical parables, and applied cognitive practice. Choose a study desk below:
+      <strong>莊子粵語讀本</strong>（<code>zhuangzi.whs.hk</code>）完整收錄《莊子》全書三十三篇粵語逐句朗讀、粵拼及廣東話白話譯解。你可以由以下四個分卷繼續瀏覽：
     </p>
 
     <div class="ledger-grid" style="margin-top:1.75rem;">
       {% for cat in config.extra.categories %}
       <a class="curriculum-step" href="/{{ cat.slug }}/">
-        <span class="step-num">{{ cat.eyebrow }} · <span lang="zh-Hant">{{ cat.zh }}</span></span>
+        <span class="step-num">{{ cat.eyebrow }} · {{ cat.zh }}</span>
         <strong>{{ cat.title }}</strong>
         <span>{{ cat.desc }}</span>
       </a>
@@ -26,7 +26,7 @@
     </div>
 
     <p style="margin:1.85rem 0 0;">
-      <a href="/">← Return to Zhuangzi Frontispiece</a> · <a href="/chapter-explorer/">Open 33-Chapter Interactive Concordance →</a>
+      <a href="/">← 返回《莊子》首頁</a> · <a href="/chapter-explorer/">打開三十三篇全文檢索 →</a>
     </p>
   </div>
 </div>

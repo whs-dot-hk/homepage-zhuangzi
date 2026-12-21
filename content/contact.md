@@ -1,20 +1,20 @@
 +++
-title = "Contact & Philological Errata"
-description = "How to reach Wong Heung Sang regarding textual notes, Classical Chinese glosses, study inquiries, or site feedback for zhuangzi.whs.hk."
+title = "聯絡作者及字音勘誤"
+description = "就《莊子》粵語讀本（zhuangzi.whs.hk）嘅粵音審訂、古文譯解或網站功能向作者黃向生提出意見及勘誤。"
 template = "trust-page.html"
 +++
 
-**Zhuangzi** (`zhuangzi.whs.hk`) welcomes correspondence from students of Classical Chinese, philosophy instructors, translators, and readers applying the *Zhuangzi* in modern craft and work.
+歡迎各位研讀《莊子》嘅香港讀者、中文科老師、哲學同好就本站嘅粵語讀音、粵拼標注或廣東話白話譯解提出寶貴意見。
 
-## Direct Editorial Contact
+## 直接聯絡方式
 
-- **Editor & Author:** Wong Heung Sang (`黃向生`)
-- **Email:** **[contact@whs.hk](mailto:contact@whs.hk)**
-- **Location:** Hong Kong SAR
-- **Parent Publication:** [whs.hk](https://whs.hk)
+- **編撰及維護：** 黃向生（Wong Heung Sang）
+- **電子郵件：** **[contact@whs.hk](mailto:contact@whs.hk)**
+- **所在地：** 香港特別行政區
+- **系列主站：** [whs.hk](https://whs.hk)
 
-## What to Include When Reporting a Textual Note or Issue
+## 提交字音或譯文勘誤小貼士
 
-1. **Philological & Translation Notes:** Please include the article URL, the chapter and Classical Chinese clause in question, and the specific edition or commentary (`郭象注`, `成玄英疏`, `經典釋文`, `王夫之莊子解`, `陳鼓應今注`, etc.) supporting an alternative parse or variant reading.
-2. **Interactive Concordance Feedback:** If you spot a broken filter or browser rendering bug on the [33-Chapter Interactive Concordance](/chapter-explorer/), let us know your browser and device platform.
-3. **No Paid Guest Posts or Link Exchanges:** `zhuangzi.whs.hk` is an authored scholarly and cognitive-practice publication. We do not accept paid guest articles, SEO link insertions, or sponsored product reviews.
+1. **註明篇章及句號：** 每句原文左方都有獨立句號連結（例如 `《逍遙遊》#12`），來信請附上篇章網址同句號，並說明建議讀音或所據注本（如陸德明《經典釋文》、郭象《注》、陳鼓應《今注》等），方便我哋快速核對修正。
+2. **音檔或播放器問題：** 如果發現個別句子嘅粵語音檔未能正常播放，請告知你使用緊嘅瀏覽器同裝置型號。
+3. **不接受付費軟文或連結交換：** 本站為純原創古籍研讀平台，恕不接受任何商業付費投稿、廣告軟文或外部連結買賣。

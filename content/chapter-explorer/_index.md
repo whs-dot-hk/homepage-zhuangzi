@@ -1,31 +1,28 @@
 +++
-title = "Complete 33-Chapter Zhuangzi Concordance, Reading Path Builder & Dilemma Finder"
-description = "Interactive bilingual reference to all 33 chapters of the Zhuangzi (7 Inner, 15 Outer, 11 Miscellaneous)—filterable by Hanzi/Pinyin, textual authorship stratum, parables, and modern cognitive dilemmas."
+title = "《莊子》全書三十三篇總覽、全文檢索及人生處境配對器"
+description = "互動搜尋《莊子》內篇、外篇、雜篇全書三十三篇（共 1,529 句粵語有聲原文），支援按學派、主題路線及現代職場人生難題即時配對原典。"
 template = "chapter-explorer.html"
 +++
 
-## How the 33 Chapters of the *Zhuangzi* Are Organized
+## 《莊子》三十三篇定本結構與粵語研讀指南
 
-The extant *Zhuangzi* (`《莊子》`), edited and annotated by **Guo Xiang (`郭象`, d. 312 CE)** from an earlier 52-chapter Western Han collection, preserves **thirty-three chapters** divided into three traditional sections:
+現存通行嘅《莊子》三十三篇本，係由西晉哲學家**郭象（卒於公元 312 年）**喺漢代流傳嘅五十二篇本基礎上刪定作注而成，全書共八萬餘字（本站精細切分為 **1,529 句粵語有聲朗讀單位**），分為三大卷：
 
-- **Inner Chapters (`內篇` *Neipian*, Chapters 1–7):** Seven thematic essays carrying three-character conceptual titles, universally recognized by traditional and modern philologists as the authentic philosophical core of **Zhuang Zhou (`莊周`, c. 369–286 BCE)**.
-- **Outer Chapters (`外篇` *Waipian*, Chapters 8–22):** Fifteen essays named after their opening characters, bringing together fierce **Primitivist (`原始派`, Ch. 8–11)** critiques of institutional conformity, **Huang-Lao Syncretist (`黃老派`, Ch. 12–16)** treatises on *wuwei* governance, and luminous **Zhuangist School (`莊學後學`, Ch. 17–22)** dialogues on perspectivism, grief, and skill mastery.
-- **Miscellaneous Chapters (`雜篇` *Zapian*, Chapters 23–33):** Eleven heterogeneous chapters preserving inner-cultivation fragments (`Ch. 23–27`), **Yangist (`楊朱派`, Ch. 28–31)** narratives defending personal autonomy against thrones and militarism, deathbed stories of Zhuangzi (`Ch. 32`), and China's earliest critical history of philosophy (`Ch. 33 Tianxia`).
+- **《內篇》七篇（第 1–7 篇）：** 莊周親撰嘅思想核心，篇名均為三字哲學主題，由《逍遙遊》、《齊物論》一路推進到《養生主》、《人間世》、《德充符》、《大宗師》及《應帝王》。
+- **《外篇》十五篇（第 8–22 篇）：** 匯集「原始派」（第 8–11 篇）對禮法規訓嘅犀利批判、「黃老合流派」（第 12–16 篇）嘅無為治道，以及「莊學後學」（第 17–22 篇）闡發內篇嘅千古名篇（如《秋水》、《至樂》、《達生》、《山木》）。
+- **《雜篇》十一篇（第 23–33 篇）：** 收錄內修語錄與寓言（第 23–27 篇）、「楊朱重生派」捍衛個體尊嚴嘅故事（第 28–31 篇）、莊子晚年軼事（第 32 篇《列禦寇》），以及總結先秦諸子百家得失嘅《天下》篇（第 33 篇）。
 
-### Quick Reference Glossary of Core *Zhuangzi* Concepts
+### 《莊子》十大核心概念粵音速查表
 
-| Classical Term | Pinyin | Primary Source Chapter | Core Philosophical & Cognitive Meaning |
+| 原典詞彙 | 香港粵拼（Jyutping） | 出處篇章 | 核心哲學與現代心法意義 |
 | :--- | :--- | :--- | :--- |
-| **`逍遙遊`** | *Xiāoyáoyóu* | [Ch. 1 *Xiaoyaoyou*](/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/) | Unconditioned cognitive and existential mobility (`無待` *wudai*) independent of external rank or fixed props |
-| **`齊物` / `道樞`** | *Qíwù* / *Dàoshū* | [Ch. 2 *Qiwulun*](/inner-chapters/qiwulun-equalizing-assessments-of-things-chapter-2/) | Stepping out of co-arising binary dogmatism (`成心`) into the open center of the hinge-ring (`環中`) to respond adaptively |
-| **`無為` / `神遇`** | *Wúwéi* / *Shényù* | [Ch. 3 *Yangshengzhu*](/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/) | Effortless, non-coercive action guided by internalized structural grain (`依乎天理`) rather than brute force |
-| **`心齋`** | *Xīnzhāi* | [Ch. 4 *Renjianshi*](/inner-chapters/renjianshi-in-the-human-world-chapter-4/) | Fasting of the Heart-Mind: dropping pre-loaded conceptual tallies (`止於符`) to listen receptively with empty *qi* (`虛而待物`) |
-| **`無用之用`** | *Wúyòng zhī yòng* | [Ch. 1, 4, 26](/applied-practice/usefulness-of-uselessness-burnout-career-optionality/) | The protective and generative value of unmonetized space, structural slack, and refusing total extractive legibility |
-| **`坐忘`** | *Zuòwàng* | [Ch. 6 *Dazongshi*](/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/) | Sitting and Forgetting: letting bodily bracing, status armor, and compulsive cleverness drop away (`離形去知`) |
-| **`用心若鏡`** | *Yòngxīn ruò jìng* | [Ch. 7 *Yingdiwang*](/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/) | Using awareness like a clean mirror—neither running ahead in dread (`不迎`) nor hoarding ruminative residue (`不藏`) |
-| **`物化`** | *Wùhuà* | [Ch. 2 & Ch. 18](/parables-commentary/butterfly-dream-zhuang-zhou-meng-die-wuhua/) | The Transformation of Things: inhabiting each distinct phase of life wholeheartedly without clinging when seasons turn |
-| **`外重內拙`** | *Wàizhòng nèizhuō* | [Ch. 19 *Dasheng*](/applied-practice/archery-paradox-choking-under-pressure-stakes-anxiety/) | The Archery Paradox: attaching heavy ego-stakes to external rewards degrades smooth internal skill execution |
-| **`虛舟`** | *Xūzhōu* | [Ch. 20 *Shanmu*](/applied-practice/empty-boat-protocol-cognitive-reframing-anger-conflict/) | The Empty Boat: recognizing how hostile ego-attribution manufactures rage out of impersonal collisions |
-| **`卮言`** | *Zhīyán* | [Ch. 27 *Yuyan*](/parables-commentary/zhiyan-yuyan-zhongyan-zhuangzi-three-modes-of-language/) | Goblet Words: self-emptying tipping-vessel speech that dislodges fixed bias without installing a new orthodoxy |
-
-For deeper historical background on how these 33 chapters came together, read **[Architecture of the 33-Chapter *Zhuangzi*: From the 52-Chapter Han Edition to Guo Xiang](/outer-miscellaneous/thirty-three-chapters-structure-guo-xiang-authorship/)**.
+| **逍遙遊／無待** | `siu1 jiu4 jau4` / `mou4 doi6` | [第一篇《逍遙遊》](/neipian/01-xiaoyaoyou/) | 唔再將內心安穩綁死喺外在職位、掌聲或特定順風條件之上嘅精神自由 |
+| **齊物／道樞** | `cai4 mat6` / `dou6 syu1` | [第二篇《齊物論》](/neipian/02-qiwulun/) | 跳出非黑即白嘅「成心」對立，退返圓環中心嘅門軸空位靈活應變 |
+| **依乎天理／遊刃有餘** | `ji1 fu4 tin1 lei5` | [第三篇《養生主》](/neipian/03-yangshengzhu/) | 唔同硬骨頭死頂，順住事物天然結構嘅縫隙落刀，十九年唔傷心神鋒芒 |
+| **心齋（聽之以氣）** | `sam1 zaai1` | [第四篇《人間世》](/neipian/04-renjianshi/) | 放低腦入面預先寫好嘅對號入座劇本（心止於符），以虛空清明接收實況 |
+| **無用之用** | `mou4 jung6 zi1 jung6` | [《人間世》及《外物》](/topics/wuyong-burnout/) | 拒絕令人生每一寸時間都被功利榨乾，保留支撐雙腳企穩嘅留白大地 |
+| **坐忘** | `zo6 mong4` | [第六篇《大宗師》](/neipian/06-dazongshi/) | 「墮肢體，黜聰明，離形去知」——卸下繃緊身軀、角色面具同算計小聰明 |
+| **用心若鏡** | `jung6 sam1 joek6 geng3` | [第七篇《應帝王》](/neipian/07-yingdiwang/) | 「不將不迎，應而不藏」——事前唔焦慮預演，事後唔反芻記恨，當下如實回應 |
+| **物化** | `mat6 faa3` | [《齊物論》及《至樂》](/topics/grief-wuhua/) | 全心活好當下每一個生命階段，季節轉換時順應變化而唔死抓舊我 |
+| **外重內拙** | `ngoi6 cung5 noi6 zyut6` | [第十九篇《達生》](/waipian/19-dasheng/) | 射箭悖論：外在獎金同面子睇得越重，大腦越干預純熟技術而導致失常 |
+| **虛舟** | `heoi1 zau1` | [第二十篇《山木》](/waipian/20-shanmu/) | 看穿日常衝突入面嘅無心慣性，抽走「針對我」嘅投射，瞬間平息怒火 |

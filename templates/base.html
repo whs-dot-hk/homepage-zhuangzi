@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-HK">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% block robots %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endblock %}
-  <title>{% block title %}{{ config.title }} (莊子) — Complete 33-Chapter Commentary, Parables &amp; Applied Philosophy{% endblock %}</title>
+  <title>{% block title %}{{ config.title }} — 全書三十三篇粵語逐句朗讀、粵拼及廣東話白話解讀{% endblock %}</title>
   <meta name="description" content="{% block description %}{{ config.description }}{% endblock %}">
   <meta name="author" content="{{ config.extra.author_name }}">
   <meta name="theme-color" content="#163a2e">
-  <meta property="og:site_name" content="Zhuangzi · 莊子 (zhuangzi.whs.hk)">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="{% block og_title %}{{ config.title }} (莊子) — Complete 33-Chapter Commentary &amp; Cognitive Practice{% endblock %}">
+  <meta property="og:site_name" content="莊子 · 粵語逐句朗讀與白話解讀 (zhuangzi.whs.hk)">
+  <meta property="og:locale" content="zh_HK">
+  <meta property="og:title" content="{% block og_title %}{{ config.title }} — 全書三十三篇粵語逐句朗讀及白話解讀{% endblock %}">
   <meta property="og:description" content="{% block og_description %}{{ config.description }}{% endblock %}">
   <meta property="og:type" content="{% block og_type %}website{% endblock %}">
   <meta property="og:image" content="{{ config.extra.site_url }}/images/og-zhuangzi.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Zhuangzi (莊子) — Complete 33-Chapter Bilingual Study Edition at zhuangzi.whs.hk">
+  <meta property="og:image:alt" content="莊子全書三十三篇・粵語逐句朗讀與廣東話白話解讀 (zhuangzi.whs.hk)">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% block tw_title %}{{ config.title }} (莊子) — Complete 33-Chapter Commentary{% endblock %}">
+  <meta name="twitter:title" content="{% block tw_title %}{{ config.title }} — 全書三十三篇粵語逐句朗讀{% endblock %}">
   <meta name="twitter:description" content="{% block tw_description %}{{ config.description }}{% endblock %}">
   <meta name="twitter:image" content="{{ config.extra.site_url }}/images/og-zhuangzi.png">
   {% if config.extra.site_url and current_path %}
@@ -26,10 +26,10 @@
   <meta property="og:url" content="{{ config.extra.site_url }}{{ current_path }}">
   {% endif %}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" type="application/atom+xml" title="Zhuangzi (莊子) Atom Feed" href="/atom.xml">
+  <link rel="alternate" type="application/atom+xml" title="莊子粵語讀本 Atom 訂閱" href="/atom.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Serif+TC:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/site.css">
   {% block adsense %}
   {% if config.extra.adsense_client %}
@@ -40,18 +40,18 @@
   {% block head %}{% endblock %}
 </head>
 <body>
-  <a class="skip-nav" href="#page-main">Skip to main content</a>
+  <a class="skip-nav" href="#page-main">跳去主要內容</a>
   {% block progress_bar %}{% endblock %}
 
-  <div class="colophon-ribbon" role="region" aria-label="Canonical quick navigation">
+  <div class="colophon-ribbon" role="region" aria-label="快速章節導航">
     <div class="wrap ribbon-flex">
-      <span class="ribbon-tagline"><span lang="zh-Hant">莊子全書三十三篇</span> · Bilingual Classical Chinese Philology &amp; Applied Philosophy</span>
-      <nav class="ribbon-jumps" aria-label="Quick canonical jumps">
-        <a href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">Ch. 1 Xiaoyaoyou</a>
-        <a href="/inner-chapters/qiwulun-equalizing-assessments-of-things-chapter-2/">Ch. 2 Qiwulun</a>
-        <a href="/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/">Cook Ding</a>
-        <a href="/parables-commentary/comparing-english-translations-zhuangzi-watson-ziporyn-mair-graham/">Translations</a>
-        <a href="/editorial-policy/">Textual Method</a>
+      <span class="ribbon-tagline">《莊子》全書三十三篇 · 粵語真人級逐句朗讀 · 香港粵拼 · 廣東話白話解讀</span>
+      <nav class="ribbon-jumps" aria-label="名篇直達">
+        <a href="/neipian/01-xiaoyaoyou/">第一篇・逍遙遊</a>
+        <a href="/neipian/02-qiwulun/">第二篇・齊物論</a>
+        <a href="/neipian/03-yangshengzhu/">第三篇・養生主（庖丁解牛）</a>
+        <a href="/waipian/17-qiushui/">第十七篇・秋水</a>
+        <a href="/zapian/33-tianxia/">第三十三篇・天下</a>
       </nav>
     </div>
   </div>
@@ -59,40 +59,40 @@
   <header class="masthead">
     <div class="wrap masthead-row">
       <a class="monograph-mark" href="/">
-        <span class="chop-stamp" aria-hidden="true" lang="zh-Hant">莊</span>
+        <span class="chop-stamp" aria-hidden="true">莊</span>
         <span class="mark-lockup">
-          <span class="mark-en">Zhuangzi</span>
-          <span class="mark-zh" lang="zh-Hant">莊子</span>
+          <span class="mark-en">莊子</span>
+          <span class="mark-zh">粵語全書讀本</span>
         </span>
       </a>
 
-      <nav class="primary-desks" aria-label="Study desks">
+      <nav class="primary-desks" aria-label="主要分卷">
         {% for cat in config.extra.categories %}
         {% set cat_prefix = "/" ~ cat.slug ~ "/" %}
         <a class="desk-tab{% if current_path and current_path is starting_with(pat=cat_prefix) %} is-current{% endif %}" href="{{ cat_prefix }}"{% if current_path and current_path == cat_prefix %} aria-current="page"{% endif %}>
           <span class="desk-tab-en">{{ cat.title }}</span>
-          <span class="desk-tab-zh" lang="zh-Hant">{{ cat.zh }}</span>
+          <span class="desk-tab-zh">{{ cat.zh }}</span>
         </a>
         {% endfor %}
       </nav>
 
       <div class="masthead-actions">
         <a class="index-cta{% if current_path and current_path is starting_with(pat='/chapter-explorer/') %} is-current{% endif %}" href="/chapter-explorer/"{% if current_path and current_path == "/chapter-explorer/" %} aria-current="page"{% endif %}>
-          <span>33-Chapter Index</span>
+          <span>三十三篇總覽</span>
         </a>
 
         <details class="drawer-toggle">
-          <summary aria-label="Toggle study menu">Index ▾</summary>
-          <nav class="drawer-sheet" aria-label="Mobile navigation">
-            <a class="drawer-item" href="/">Frontispiece (Home)</a>
+          <summary aria-label="打開網站選單">目錄 ▾</summary>
+          <nav class="drawer-sheet" aria-label="手機版導航">
+            <a class="drawer-item" href="/">首頁（全書導覽）</a>
             {% for cat in config.extra.categories %}
-            <a class="drawer-item" href="/{{ cat.slug }}/">{{ cat.title }} · <span lang="zh-Hant">{{ cat.zh }}</span></a>
+            <a class="drawer-item" href="/{{ cat.slug }}/">{{ cat.title }}（{{ cat.zh }}）</a>
             {% endfor %}
-            <a class="drawer-item drawer-item-highlight" href="/chapter-explorer/">Complete 33-Chapter Concordance &amp; Dilemma Finder</a>
+            <a class="drawer-item drawer-item-highlight" href="/chapter-explorer/">三十三篇檢索及人生處境配對</a>
             <div class="drawer-divider"></div>
-            <a class="drawer-item" href="/about/">About &amp; Base Editions</a>
-            <a class="drawer-item" href="/editorial-policy/">Textual &amp; Editorial Policy</a>
-            <a class="drawer-item" href="/contact/">Contact &amp; Errata</a>
+            <a class="drawer-item" href="/about/">關於本站及底本</a>
+            <a class="drawer-item" href="/editorial-policy/">文本校勘及粵音原則</a>
+            <a class="drawer-item" href="/contact/">聯絡及勘誤</a>
           </nav>
         </details>
       </div>
@@ -105,72 +105,74 @@
 
   <footer class="codex-footer">
     <div class="wrap">
-      <div class="codex-neipian-bar" aria-label="Direct links to the Seven Inner Chapters">
-        <span class="neipian-bar-label">Seven Inner Chapters (<span lang="zh-Hant">內篇直達</span>):</span>
+      <div class="codex-neipian-bar" aria-label="內篇七篇直達連結">
+        <span class="neipian-bar-label">內篇七篇粵語朗讀直達：</span>
         <div class="neipian-bar-links">
-          <a href="/inner-chapters/xiaoyaoyou-free-and-easy-wandering-chapter-1/">1. <span lang="zh-Hant">逍遙遊</span> Xiaoyaoyou</a>
-          <a href="/inner-chapters/qiwulun-equalizing-assessments-of-things-chapter-2/">2. <span lang="zh-Hant">齊物論</span> Qiwulun</a>
-          <a href="/inner-chapters/yangshengzhu-nourishing-the-lord-of-life-chapter-3/">3. <span lang="zh-Hant">養生主</span> Yangshengzhu</a>
-          <a href="/inner-chapters/renjianshi-in-the-human-world-chapter-4/">4. <span lang="zh-Hant">人間世</span> Renjianshi</a>
-          <a href="/inner-chapters/dechongfu-markers-of-full-virtue-chapter-5/">5. <span lang="zh-Hant">德充符</span> Dechongfu</a>
-          <a href="/inner-chapters/dazongshi-and-yingdiwang-great-teacher-chapter-6-7/">6–7. <span lang="zh-Hant">大宗師・應帝王</span> Dazongshi &amp; Yingdiwang</a>
+          <a href="/neipian/01-xiaoyaoyou/">一・逍遙遊</a>
+          <a href="/neipian/02-qiwulun/">二・齊物論</a>
+          <a href="/neipian/03-yangshengzhu/">三・養生主</a>
+          <a href="/neipian/04-renjianshi/">四・人間世</a>
+          <a href="/neipian/05-dechongfu/">五・德充符</a>
+          <a href="/neipian/06-dazongshi/">六・大宗師</a>
+          <a href="/neipian/07-yingdiwang/">七・應帝王</a>
         </div>
       </div>
 
       <div class="codex-footer-cols">
         <div class="codex-col-brand">
           <a class="monograph-mark" href="/">
-            <span class="chop-stamp chop-stamp-sm" aria-hidden="true" lang="zh-Hant">莊</span>
+            <span class="chop-stamp chop-stamp-sm" aria-hidden="true">莊</span>
             <span class="mark-lockup">
-              <span class="mark-en">Zhuangzi</span>
-              <span class="mark-zh" lang="zh-Hant">莊子</span>
+              <span class="mark-en">莊子</span>
+              <span class="mark-zh">粵語全書讀本</span>
             </span>
           </a>
           <p class="footer-blurb">
-            Dedicated bilingual commentary across all 33 chapters of the <em>Zhuangzi</em> (<span lang="zh-Hant">《莊子》</span>)—uniting Warring States Classical Chinese philology and traditional commentators with clear, non-mystical cognitive practice for modern work and life.
+            完整收錄《莊子》內篇、外篇、雜篇全書三十三篇（共 1,529 句繁體原文），每句配備真人級香港粵語朗讀音檔、香港語言學學會粵拼（Jyutping）及地道廣東話白話譯解與現代心法導讀。
           </p>
           <p class="footer-imprint">
-            Authored in {{ config.extra.author_location }} by <strong>{{ config.extra.author_name }}</strong> · <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a> · Companion to <a href="{{ config.extra.parent_site_url }}" rel="noopener">whs.hk</a>
+            由 <strong>{{ config.extra.author_name }}</strong> 於{{ config.extra.author_location }}編撰校對 · <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a> · <a href="{{ config.extra.parent_site_url }}" rel="noopener">whs.hk</a> 系列網站
           </p>
         </div>
 
         <div>
-          <p class="codex-col-head">Four Study Desks</p>
+          <p class="codex-col-head">全書分卷</p>
           <ul class="codex-link-list">
             {% for cat in config.extra.categories %}
-            <li><a href="/{{ cat.slug }}/">{{ cat.title }} (<span lang="zh-Hant">{{ cat.zh }}</span>)</a></li>
+            <li><a href="/{{ cat.slug }}/">{{ cat.title }}（{{ cat.zh }}）</a></li>
             {% endfor %}
-            <li><a href="/chapter-explorer/">33-Chapter Interactive Concordance</a></li>
+            <li><a href="/chapter-explorer/">三十三篇全文檢索及處境索引</a></li>
           </ul>
         </div>
 
         <div>
-          <p class="codex-col-head">High-Impact Guides</p>
+          <p class="codex-col-head">必讀名篇與心法</p>
           <ul class="codex-link-list">
-            <li><a href="/applied-practice/cook-ding-wuwei-vs-modern-flow-state-skill-mastery/">Cook Ding vs. Modern Flow State</a></li>
-            <li><a href="/applied-practice/usefulness-of-uselessness-burnout-career-optionality/">The Use of Uselessness &amp; Burnout</a></li>
-            <li><a href="/applied-practice/empty-boat-protocol-cognitive-reframing-anger-conflict/">The Empty Boat Conflict Protocol</a></li>
-            <li><a href="/parables-commentary/butterfly-dream-zhuang-zhou-meng-die-wuhua/">Butterfly Dream vs. Descartes</a></li>
-            <li><a href="/parables-commentary/comparing-english-translations-zhuangzi-watson-ziporyn-mair-graham/">5 English Translations Compared</a></li>
+            <li><a href="/neipian/01-xiaoyaoyou/">《逍遙遊》鯤鵬與無用之樹</a></li>
+            <li><a href="/neipian/02-qiwulun/">《齊物論》道樞與莊周夢蝶</a></li>
+            <li><a href="/neipian/03-yangshengzhu/">《養生主》庖丁解牛養生之道</a></li>
+            <li><a href="/waipian/17-qiushui/">《秋水》井底之蛙與濠梁魚樂</a></li>
+            <li><a href="/waipian/20-shanmu/">《山木》虛舟之喻與材不材之間</a></li>
+            <li><a href="/topics/paoding-flow-wuwei/">庖丁解牛與現代「心流」心法</a></li>
           </ul>
         </div>
 
         <div>
-          <p class="codex-col-head">Editions &amp; Governance</p>
+          <p class="codex-col-head">底本說明與網站政策</p>
           <ul class="codex-link-list">
-            <li><a href="/about/">About &amp; Base Editions</a></li>
-            <li><a href="/editorial-policy/">Textual &amp; Editorial Policy</a></li>
-            <li><a href="/contact/">Contact &amp; Philological Errata</a></li>
-            <li><a href="/privacy/">Privacy &amp; Cookie Policy</a></li>
-            <li><a href="/terms/">Terms of Use &amp; Disclaimer</a></li>
-            <li><a href="/atom.xml">Atom / RSS Syndication</a></li>
+            <li><a href="/about/">關於本站及底本版本</a></li>
+            <li><a href="/editorial-policy/">文本校勘及粵音審訂原則</a></li>
+            <li><a href="/contact/">聯絡作者及字音勘誤</a></li>
+            <li><a href="/privacy/">私隱及 Cookie 政策</a></li>
+            <li><a href="/terms/">使用條款及免責聲明</a></li>
+            <li><a href="/atom.xml">Atom 更新訂閱</a></li>
           </ul>
         </div>
       </div>
 
       <div class="codex-legal-bar">
-        <span>&copy; 2026 {{ config.extra.author_name }} (Zhuangzi · zhuangzi.whs.hk). Classical citations verified against Guo Qingfan's <em>Zhuangzi Jishi</em> (<span lang="zh-Hant">《莊子集釋》</span>).</span>
-        <span>Original bilingual humanities &amp; cognitive-practice monograph.</span>
+        <span>&copy; 2026 {{ config.extra.author_name }}（莊子粵語讀本 · zhuangzi.whs.hk）。原文底本依郭慶藩《莊子集釋》校勘。</span>
+        <span>香港繁體中文・全廣東話逐句有聲古籍研讀平台。</span>
       </div>
     </div>
   </footer>

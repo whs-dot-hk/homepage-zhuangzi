@@ -17,10 +17,10 @@
   --rule-strong: #c5b69c;
   --code-bg: #191816;
   --code-ink: #f3ede2;
-  --font-display: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
-  --font-prose: "Source Serif 4", "Noto Serif TC", Georgia, Cambria, serif;
-  --font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-zh: "Noto Serif TC", "Songti TC", "PMingLiU", "SimSun", Georgia, serif;
+  --font-display: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+  --font-prose: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+  --font-ui: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang HK", "Microsoft JhengHei", sans-serif;
+  --font-zh: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --wrap: min(76rem, calc(100% - 2rem));
 }
@@ -1924,4 +1924,227 @@ img, svg {
     border: 0 !important;
     padding: 0 !important;
   }
+}
+
+/* Cantonese Audio Console & Sentence-by-Sentence Reader */
+.audio-console {
+  position: sticky;
+  top: 3.6rem;
+  z-index: 35;
+  background: var(--pine-deep);
+  color: #f3ede2;
+  border: 2px solid var(--bronze);
+  padding: 0.85rem 1.15rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 8px 22px rgba(14, 38, 30, 0.16);
+}
+
+.audio-console-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+}
+
+.audio-console-btns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.audio-primary-btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.95rem;
+  background: var(--cinnabar);
+  color: #fff;
+  border: 1px solid #d46a5a;
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.audio-primary-btn:hover,
+.audio-primary-btn.is-playing {
+  background: #b93322;
+}
+
+.audio-ctrl-btn {
+  cursor: pointer;
+  padding: 0.44rem 0.78rem;
+  background: rgba(255, 253, 249, 0.1);
+  color: #f3ede2;
+  border: 1px solid rgba(223, 192, 130, 0.4);
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.audio-ctrl-btn:hover {
+  background: rgba(255, 253, 249, 0.2);
+}
+
+.audio-console-jumps {
+  display: flex;
+  gap: 0.9rem;
+  font-size: 0.82rem;
+}
+
+.audio-console-jumps a {
+  color: var(--gold-accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.audio-console-jumps a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.audio-status-line {
+  margin: 0.5rem 0 0;
+  font-size: 0.79rem;
+  color: #cbd8d2;
+}
+
+.section-flag-bar {
+  padding-bottom: 0.55rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 3px double var(--rule-strong);
+}
+
+.sentence-reader-section {
+  margin-top: 2.6rem;
+  padding-top: 1.85rem;
+  border-top: 3px double var(--rule-strong);
+}
+
+.reader-section-head {
+  margin-bottom: 1.25rem;
+}
+
+.reader-h2 {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1.28;
+}
+
+.sentence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.sentence-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  padding: 1.15rem 1.2rem;
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--pine);
+  scroll-margin-top: 9.5rem;
+  break-inside: avoid;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+@media (min-width: 640px) {
+  .sentence-card {
+    grid-template-columns: 5.4rem minmax(0, 1fr);
+    gap: 1.1rem;
+    align-items: start;
+  }
+}
+
+.sentence-card.is-active-sentence {
+  background: #fff9ec;
+  border-color: var(--bronze);
+  border-left: 4px solid var(--cinnabar);
+  box-shadow: 0 6px 20px rgba(158, 42, 27, 0.09);
+}
+
+.sentence-rail {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+@media (min-width: 640px) {
+  .sentence-rail {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.sent-num {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-decoration: none;
+  text-align: center;
+}
+
+.sent-play-btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.42rem 0.6rem;
+  background: var(--pine);
+  color: #fffdf9;
+  border: 1px solid var(--pine-deep);
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.sent-play-btn:hover,
+.sent-play-btn.is-playing {
+  background: var(--cinnabar);
+  border-color: var(--cinnabar-deep);
+}
+
+.sent-zh {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-zh);
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.sent-jp {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--cinnabar-deep);
+}
+
+.sent-yue {
+  margin: 0;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--rule-strong);
+  font-family: var(--font-ui);
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+
+.sentence-list.hide-jyutping .sent-jp {
+  display: none;
+}
+
+.sentence-list.hide-translation .sent-yue {
+  display: none;
 }
