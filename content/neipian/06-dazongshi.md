@@ -189,7 +189,7 @@ audio = "/media/zhuangzi/ch06/s022.mp3"
 [[extra.sentences]]
 id = 23
 zh = "彭祖得之，上及有虞，下及五伯；傅說得之，以相武丁，奄有天下，乘東維，騎箕尾，而比於列星。"
-jyutping = "paang4 zou2 dak1 zi1, soeng6 kap6 jau5 jyu4, haa6 kap6 ng5 baa3; fu6 jyut6 dak1 zi1, ji5 soeng3 mou5 ding1, jim2 jau5 tin1 haa6, sing4 dung1 wai4, ke4 gei1 mei5, ji4 bei6 jyu1 lit6 sing1."
+jyutping = "paang4 zou2 dak1 zi1, soeng6 kap6 jau5 jyu4, haa6 kap6 ng5 baai3; fu6 jyut6 dak1 zi1, ji5 soeng3 mou5 ding1, jim2 jau5 tin1 haa6, sing4 dung1 wai4, ke4 gei1 mei5, ji4 bei6 jyu1 lit6 sing1."
 yue = "彭祖得到大道，壽命上至堯舜有虞氏，下至春秋五霸時期；殷商賢相傅說得到大道，輔佐商王武丁統一治理天下，死後仲乘駕東方維星、騎著箕星同尾星，並列成為天上嘅星宿。"
 audio = "/media/zhuangzi/ch06/s023.mp3"
 

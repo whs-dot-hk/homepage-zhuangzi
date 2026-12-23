@@ -469,7 +469,7 @@ audio = "/media/zhuangzi/ch17/s062.mp3"
 [[extra.sentences]]
 id = 63
 zh = "莊子與惠子遊於濠梁之上。莊子曰：「鯈魚出游從容，是魚樂也。」惠子曰：「子非魚，安知魚之樂？」莊子曰：「子非我，安知我不知魚之樂？」"
-jyutping = "zong1 zi2 jyu5 wai6 zi2 jau4 jyu1 hou4 loeng4 zi1 soeng6. zong1 zi2 jyut6: jau4 jyu4 ceot1 jau4 sung1 jung4, si6 jyu4 lok6 jaa5. wai6 zi2 jyut6: zi2 fei1 jyu4, on1 zi1 jyu4 zi1 lok6? zong1 zi2 jyut6: zi2 fei1 ngo5, on1 zi1 ngo5 bat1 zi1 jyu4 zi1 lok6?"
+jyutping = "zong1 zi2 jyu5 wai6 zi2 jau4 jyu1 hou4 loeng4 zi1 soeng6. zong1 zi2 jyut6: jau4 jyu4 ceot1 jau4 cung4 jung4, si6 jyu4 lok6 jaa5. wai6 zi2 jyut6: zi2 fei1 jyu4, on1 zi1 jyu4 zi1 lok6? zong1 zi2 jyut6: zi2 fei1 ngo5, on1 zi1 ngo5 bat1 zi1 jyu4 zi1 lok6?"
 yue = "莊子同惠施喺濠水上嘅橋樑上面散步。莊子講：「條白鯈魚游出嚟咁悠然自得，呢條魚真係好快樂呀。」惠施問：「你又唔係魚，點會知隻魚快唔快樂呢？」莊子答：「你又唔係我，點會知我唔知隻魚快樂呢？」"
 audio = "/media/zhuangzi/ch17/s063.mp3"
 

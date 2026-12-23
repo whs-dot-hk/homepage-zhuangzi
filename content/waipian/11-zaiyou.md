@@ -105,7 +105,7 @@ audio = "/media/zhuangzi/ch11/s010.mp3"
 [[extra.sentences]]
 id = 11
 zh = "故君子苟能無解其五藏，無擢其聰明，尸居而龍見，淵默而雷聲，神動而天隨，從容無為，而萬物吹纍焉。吾又何暇治天下哉？"
-jyutping = "gu3 gwan1 zi2 gau2 nang4 mou4 gaai2 kei4 ng5 zong6, mou4 zok6 kei4 cung1 ming4, si1 geoi1 ji4 lung4 jin6, jyun1 mak6 ji4 leoi4 sing1, san4 dung6 ji4 tin1 ceoi4, sung1 jung4 mou4 wai4, ji4 maan6 mat6 ceoi1 leoi4 jin4. ng4 jau6 ho4 haa6 zi6 tin1 haa6 zoi1?"
+jyutping = "gu3 gwan1 zi2 gau2 nang4 mou4 gaai2 kei4 ng5 zong6, mou4 zok6 kei4 cung1 ming4, si1 geoi1 ji4 lung4 jin6, jyun1 mak6 ji4 leoi4 sing1, san4 dung6 ji4 tin1 ceoi4, cung4 jung4 mou4 wai4, ji4 maan6 mat6 ceoi1 leoi4 jin4. ng4 jau6 ho4 haa6 zi6 tin1 haa6 zoi1?"
 yue = "所以君子如果能夠唔放縱勞損自己嘅五臟精氣，唔去刻意炫耀拔高自己嘅耳目聰明，靜坐嗰陣好似祭祀神像咁安穩，但威德就好似神龍現身咁顯現；沉默嗰陣好似深淵咁沉靜，但一發聲感應就好似春雷震動咁宏亮；心神一動而自然天道就相隨相應，從容無為，萬物就好似微塵被清風輕拂咁自然生化運行（吹纍）。我又點會有閒暇去刻意治理天下呢？"
 audio = "/media/zhuangzi/ch11/s011.mp3"
 

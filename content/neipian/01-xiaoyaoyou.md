@@ -35,7 +35,7 @@ a = "唔係叫人躺平逃避責任！莊子講「無用之用」，係反對將
 [[extra.sentences]]
 id = 1
 zh = "北冥有魚，其名為鯤。鯤之大，不知其幾千里也，化而為鳥，其名為鵬。鵬之背，不知其幾千里也，怒而飛，其翼若垂天之雲。"
-jyutping = "bak1 ming5 jau5 jyu4, kei4 ming4 wai4 gwan1. gwan1 zi1 daai6, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, faa3 ji4 wai4 niu5, kei4 ming4 wai4 paang4. paang4 zi1 bui3, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, nou6 ji4 fei1, kei4 jik6 joek6 seoi4 tin1 zi1 wan4."
+jyutping = "bak1 ming5 jau5 jyu4, kei4 ming4 wai4 kwan1. kwan1 zi1 daai6, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, faa3 ji4 wai4 niu5, kei4 ming4 wai4 paang4. paang4 zi1 bui3, bat1 zi1 kei4 gei2 cin1 lei5 jaa5, nou6 ji4 fei1, kei4 jik6 joek6 seoi4 tin1 zi1 wan4."
 yue = "北海（幽暗深邃嘅極北大海）有條大魚，名叫做「鯤」。條鯤究竟有幾大？真係唔知有幾千里長，後來佢變化成一隻大鳥，名叫做「鵬」。隻鵬嘅背脊唔知有幾千里闊，當佢振奮起飛嗰陣，對翼大到就好似掛喺天邊嘅雲彩咁。"
 audio = "/media/zhuangzi/ch01/s001.mp3"
 
@@ -105,7 +105,7 @@ audio = "/media/zhuangzi/ch01/s010.mp3"
 [[extra.sentences]]
 id = 11
 zh = "湯之問棘也是已。窮髮之北，有冥海者，天池也。有魚焉，其廣數千里，未有知其脩者，其名為鯤。"
-jyutping = "tong1 zi1 man6 gik1 jaa5 si6 ji5. kung4 faat3 zi1 bak1, jau5 ming5 hoi2 ze2, tin1 ci4 jaa5. jau5 jyu4 jin4, kei4 gwong2 sou3 cin1 lei5, mei6 jau5 zi1 kei4 sau1 ze2, kei4 ming4 wai4 gwan1."
+jyutping = "tong1 zi1 man6 gik1 jaa5 si6 ji5. kung4 faat3 zi1 bak1, jau5 ming5 hoi2 ze2, tin1 ci4 jaa5. jau5 jyu4 jin4, kei4 gwong2 sou3 cin1 lei5, mei6 jau5 zi1 kei4 sau1 ze2, kei4 ming4 wai4 kwan1."
 yue = "商湯當年問大夫夏革（棘）嘅對話，都係講緊呢件事啦。喺連草木都唔生嘅極北荒涼之地（窮髮之北），有個幽深大海，就係天然形成嘅天池。入面有條大魚，闊度都有幾千里，根本冇人知佢究竟有幾長，條魚名叫做「鯤」。"
 audio = "/media/zhuangzi/ch01/s011.mp3"
 

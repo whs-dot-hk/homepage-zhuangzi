@@ -84,7 +84,7 @@ audio = "/media/zhuangzi/ch21/s007.mp3"
 [[extra.sentences]]
 id = 8
 zh = "昔之見我者，進退一成規、一成矩，從容一若龍、一若虎，其諫我也似子，其導我也似父。是以歎也。」仲尼見之而不言。"
-jyutping = "sik1 zi1 gin3 ngo5 ze2, zeon3 teoi3 jat1 sing4 kwai1, jat1 sing4 geoi2, sung1 jung4 jat1 joek6 lung4, jat1 joek6 fu2, kei4 gaan3 ngo5 jaa5 ci5 zi2, kei4 dou6 ngo5 jaa5 ci5 fu6. si6 ji5 taan3 jaa5. zung6 nei4 gin3 zi1 ji4 bat1 jin4."
+jyutping = "sik1 zi1 gin3 ngo5 ze2, zeon3 teoi3 jat1 sing4 kwai1, jat1 sing4 geoi2, cung4 jung4 jat1 joek6 lung4, jat1 joek6 fu2, kei4 gaan3 ngo5 jaa5 ci5 zi2, kei4 dou6 ngo5 jaa5 ci5 fu6. si6 ji5 taan3 jaa5. zung6 nei4 gin3 zi1 ji4 bat1 jin4."
 yue = "啱啱見我嗰個人，進退舉止一板一眼好似圓規方矩咁，神態舉動一時威儀似龍、一時猛厲似虎；佢勸諫我嗰陣恭順到似個仔，引導我嗰陣又嚴肅到似老豆（全係刻意造作）。我係因為咁先至嘆氣呀。」後來孔子去見溫伯雪子，見咗面卻一句嘢都冇講。"
 audio = "/media/zhuangzi/ch21/s008.mp3"
 
