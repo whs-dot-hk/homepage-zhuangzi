@@ -8,7 +8,6 @@ template = "chapter.html"
 [extra]
 chapter_num = 9
 chapter_zh = "馬蹄"
-title_jyutping = "maa5 tai4"
 division_slug = "waipian"
 division_zh = "外篇"
 stratum = "原始派"
@@ -35,93 +34,67 @@ a = "〈馬蹄〉講嘅「無知」，並唔係叫人做無知識、唔思考嘅
 [[extra.sentences]]
 id = 1
 zh = "馬，蹄可以踐霜雪，毛可以禦風寒，齕草飲水，翹足而陸，此馬之真性也，雖有義臺路寢，無所用之。及至伯樂，曰：「我善治馬。」"
-jyutping = "maa5, tai4 ho2 ji5 cin5 soeng1 syut3, mou4 ho2 ji5 jyu6 fung1 hon4, hat6 cou2 jam2 seoi2, kiu4 zuk1 ji4 luk6, ci2 maa5 zi1 zan1 sing3 jaa5, seoi1 jau5 ji6 toi4 lou6 cam2, mou4 so2 jung6 zi1. kap6 zi3 baak3 lok6, jyut6: ngo5 sin6 zi6 maa5."
 yue = "馬嘅蹄天生可以踩踏霜雪，皮毛可以抵禦風寒，平時啃咬（齕，音核）青草、飲溪水，開心起嚟就豎起隻腳跳躍奔馳（陸，跳躍之意），呢啲就係馬嘅真實天性。就算畀座高大華麗嘅樓臺同天子正殿（義臺路寢）佢住，對佢嚟講都係得物無所用。直到後來出現咗相馬名家伯樂，佢話：「我最叻調教管治馬匹。」"
-audio = "/media/zhuangzi/ch09/s001.mp3"
 
 [[extra.sentences]]
 id = 2
 zh = "燒之剔之，刻之雒之，連之以羈馽，編之以皁棧，馬之死者十二三矣。"
-jyutping = "siu1 zi1 tik1 zi1, hak1 zi1 lok3 zi1, lin4 zi1 ji5 gei1 zap1, pin1 zi1 ji5 zou6 zaan6, maa5 zi1 sei2 ze2 sap6 ji6 saam1 ji5."
 yue = "於是佢就用烙鐵燒印馬身、剪剃馬毛（燒之剔之），削平馬蹄甲、再用繩索穿絡套住馬頭（刻之雒之；雒同絡），用籠頭同絆腳繩綁實佢哋（羈馽），又用木槽同木棚將馬匹編排關押起嚟（皁棧）。經過咁多折騰，馬匹已經死咗十分之二三。"
-audio = "/media/zhuangzi/ch09/s002.mp3"
 
 [[extra.sentences]]
 id = 3
 zh = "飢之渴之，馳之驟之，整之齊之，前有橛飾之患，而後有鞭筴之威，而馬之死者已過半矣。陶者曰：「我善治埴，圓者中規，方者中矩。」"
-jyutping = "gei1 zi1 hot3 zi1, ci4 zi1 zaau6 zi1, zing2 zi1 cai4 zi1, cin4 jau5 kyut3 sik1 zi1 waan6, ji4 hau6 jau5 bin1 caak3 zi1 wai1, ji4 maa5 zi1 sei2 ze2 ji5 gwo3 bun3 ji5. tou4 ze2 jyut6: ngo5 sin6 zi6 zik6, jyun4 ze2 zung3 kwai1, fong1 ze2 zung3 geoi2."
 yue = "接住又令佢哋挨餓口渴、迫佢哋狂奔急跑、強行訓練到隊形整齊劃一；前面口中咬住帶有裝飾嘅鐵銜（橛飾）受苦，後面又有皮鞭竹刺（鞭筴）嘅威嚇，結果馬匹死咗超過一半。整陶器嘅工匠亦話：「我最叻處理黏土（埴），整出嚟圓嘅啱晒圓規，方嘅啱晒曲尺。」"
-audio = "/media/zhuangzi/ch09/s003.mp3"
 
 [[extra.sentences]]
 id = 4
 zh = "匠人曰：「我善治木，曲者中鉤，直者應繩。」夫埴木之性，豈欲中規矩鉤繩哉？然且世世稱之曰：「伯樂善治馬，而陶匠善治埴木。」此亦治天下者之過也。"
-jyutping = "zoeng6 jan4 jyut6: ngo5 sin6 zi6 muk6, kuk1 ze2 zung3 ngau1, zik6 ze2 jing3 sing4. fu4 zik6 muk6 zi1 sing3, hei2 juk6 zung3 kwai1 geoi2 ngau1 sing4 zoi1? jin4 ce2 sai3 sai3 cing1 zi1 jyut6: baak3 lok6 sin6 zi6 maa5, ji4 tou4 zoeng6 sin6 zi6 zik6 muk6. ci2 jik6 zi6 tin1 haa6 ze2 zi1 gwo3 jaa5."
 yue = "木匠又話：「我最叻整治木材，彎嘅合乎曲尺（鉤），直嘅對準墨線（繩）。」試問黏土同木材嘅本性，又幾時想過要合乎規矩鉤繩呢？但係世世代代嘅人都讚頌話：「伯樂最識治馬，陶匠同木匠最識整治泥土同木材。」其實呢種做法，正正亦係統治天下嘅人所犯嘅過錯。"
-audio = "/media/zhuangzi/ch09/s004.mp3"
 
 [[extra.sentences]]
 id = 5
 zh = "吾意善治天下者不然。彼民有常性，織而衣，耕而食，是謂同德；一而不黨，命曰天放。故至德之世，其行塡塡，其視顚顚。"
-jyutping = "ng4 ji3 sin6 zi6 tin1 haa6 ze2 bat1 jin4. bei2 man4 jau5 soeng4 sing3, zik1 ji4 ji3, gaang1 ji4 sik6, si6 wai6 tung4 dak1; jat1 ji4 bat1 dong2, ming6 jyut6 tin1 fong3. gu3 zi3 dak1 zi1 sai3, kei4 hang4 tin4 tin4, kei4 si6 din1 din1."
 yue = "我認為真正識得治理天下嘅人並唔會咁做。百姓本身有恆常自然嘅天性，自己織布就有衫著，自己耕田就有飯食，呢種人我共通嘅自然生活就叫做「同德」；大家渾然一體而唔會結黨偏私，就叫做「天放」（順應天然、唔加拘束）。所以喺道德最醇厚嘅「至德之世」，人們行路步履穩重安詳（塡塡，音田），眼神專一質樸、唔機巧張望（顚顚）。"
-audio = "/media/zhuangzi/ch09/s005.mp3"
 
 [[extra.sentences]]
 id = 6
 zh = "當是時也，山無蹊隧，澤無舟梁，萬物羣生，連屬其鄉，禽獸成羣，草木遂長，是故禽獸可係羈而遊，鳥鵲之巢可攀援而闚。"
-jyutping = "dong1 si6 si4 jaa5, saan1 mou4 hai4 seoi6, zaak6 mou4 zau1 loeng4, maan6 mat6 kwan4 sang1, lin4 zuk1 kei4 hoeng1, kam4 sau3 sing4 kwan4, cou2 muk6 seoi6 zoeng2, si6 gu3 kam4 sau3 ho2 hai6 gei1 ji4 jau4, niu5 zoek3 zi1 caau4 ho2 paan1 wun4 ji4 kwai1."
 yue = "喺嗰個時代，山嶺之間冇人工開鑿嘅路徑隧道（蹊隧），湖澤上面冇船隻同橋樑（舟梁），世間萬物一齊生長，居處彼此相連而唔分界限，飛禽走獸成群結隊，草木亦順暢茂盛。正因如此，人可以輕輕牽住走獸（係羈）一齊遊玩而佢哋唔會驚慌，雀鳥嘅巢穴亦可以爬上樹去直接望入面（攀援而闚）而唔怕嚇親佢哋。"
-audio = "/media/zhuangzi/ch09/s006.mp3"
 
 [[extra.sentences]]
 id = 7
 zh = "夫至德之世，同與禽獸居，族與萬物並，惡乎知君子小人哉？同乎無知，其德不離，同乎無欲，是謂素樸，素樸而民性得矣。"
-jyutping = "fu4 zi3 dak1 zi1 sai3, tung4 jyu5 kam4 sau3 geoi1, zuk6 jyu5 maan6 mat6 bing6, wu1 fu4 zi1 gwan1 zi2 siu2 jan4 zoi1? tung4 fu4 mou4 zi3, kei4 dak1 bat1 lei4, tung4 fu4 mou4 juk6, si6 wai6 sou3 pok3, sou3 pok3 ji4 man4 sing3 dak1 ji5."
 yue = "喺至德之世，人類同禽獸共同居住，同萬物聚集並存，又點會分得出邊個係君子、邊個係小人呢？大家一齊保持無心機智巧（無知），本身嘅自然德性就唔會散失；大家一齊保持無私貪慾（無欲），呢種狀態就叫做「素樸」。唯有保持素樸，百姓嘅真實本性先至得以保全。"
-audio = "/media/zhuangzi/ch09/s007.mp3"
 
 [[extra.sentences]]
 id = 8
 zh = "及至聖人，蹩躠為仁，踶跂為義，而天下始疑矣；澶漫為樂，擿僻為禮，而天下始分矣。故純樸不殘，孰為犧樽？白玉不毀，孰為珪璋？"
-jyutping = "kap6 zi3 sing3 jan4, bit6 sit3 wai4 jan4, dai6 kei5 wai4 ji6, ji4 tin1 haa6 ci2 ji4 ji5; daan6 maan6 wai4 ngok6, tik1 pik1 wai4 lai5, ji4 tin1 haa6 ci2 fan1 ji5. gu3 seon4 pok3 bat1 caan4, suk6 wai4 hei1 zeon1? baak6 juk6 bat1 wai2, suk6 wai4 gwai1 zoeng1?"
 yue = "去到後來所謂「聖人」出現，勉力作狀咁（蹩躠，音別泄）推行仁愛，趷高腳刻意咁（踶跂，音弟企）標榜道義，天下人就開始互相猜疑虛偽；放縱繁瑣咁（澶漫，音但漫）制定音樂，刻意雕琢偏僻咁（擿僻，音剔辟）設立禮儀，天下人就開始分化對立。試諗下，如果純真嘅原木唔被殘毀鑿開，邊度會造出祭祀用嘅牛形酒樽（犧樽）？如果完整嘅白玉唔被毀壞切割，又點會造出禮儀用嘅玉器（珪璋）？"
-audio = "/media/zhuangzi/ch09/s008.mp3"
 
 [[extra.sentences]]
 id = 9
 zh = "道德不廢，安取仁義？情性不離，安用禮樂？五色不亂，孰為文采？五聲不亂，孰應六律？"
-jyutping = "dou6 dak1 bat1 fai3, on1 ceoi2 jan4 ji6? cing4 sing3 bat1 lei4, on1 jung6 lai5 ngok6? ng5 sik1 bat1 lyun6, suk6 wai4 man4 coi2? ng5 sing1 bat1 lyun6, suk6 jing3 luk6 leot6?"
 yue = "如果自然道德無被廢棄，又點會需要刻意去取用仁義？如果真實情性無被背離，又邊度用得著禮樂嚟規範？如果青赤黃白黑五種原色無被混亂交錯，邊個會去追求華麗紋飾（文采）？如果宮商角徵羽五音無被攪亂，又邊個需要制定六律嚟強行對應調和呢？"
-audio = "/media/zhuangzi/ch09/s009.mp3"
 
 [[extra.sentences]]
 id = 10
 zh = "夫殘樸以為器，工匠之罪也；毀道德以為仁義，聖人之過也。夫馬，陸居則食草飲水，喜則交頸相靡，怒則分背相踶，馬知已此矣。"
-jyutping = "fu4 caan4 pok3 ji5 wai4 hei3, gung1 zoeng6 zi1 zeoi6 jaa5; wai2 dou6 dak1 ji5 wai4 jan4 ji6, sing3 jan4 zi1 gwo3 jaa5. fu4 maa5, luk6 geoi1 zak1 sik6 cou2 jam2 seoi2, hei2 zak1 gaau1 geng2 soeng1 mei5, nou6 zak1 fan1 bui3 soeng1 dai6, maa5 zi1 ji5 ci2 ji5."
 yue = "摧殘天然原木嚟製造器物，係工匠嘅罪過；毀壞自然道德嚟標榜仁義，係聖人嘅過失。講返馬匹，佢哋喺平地生活就係食草飲水，開心嗰陣互相挨住條頸擦拭親近（交頸相靡），嬲嗰陣就背對背用後蹄互踢（分背相踶），馬嘅天生認知同本能，原本就係咁多㗎咋。"
-audio = "/media/zhuangzi/ch09/s010.mp3"
 
 [[extra.sentences]]
 id = 11
 zh = "夫加之以衡枙，齊之以月題，而馬知介倪、闉枙、騺曼、詭銜、竊轡，故馬之知而能至盜者，伯樂之罪也。"
-jyutping = "fu4 gaa1 zi1 ji5 hang4 ak1, cai4 zi1 ji5 jyut6 tai4, ji4 maa5 zi1 gaai3 ngai4, jan1 ak1, zi3 maan6, gwai2 haam4, sit3 bei3, gu3 maa5 zi1 zi3 ji4 nang4 zi3 dou6 ze2, baak3 lok6 zi1 zeoi6 jaa5."
 yue = "一旦幫馬套上車前橫木同頸軛（衡枙），又喺佢額頭綁上整齊嘅半月形飾物（月題），馬就學識斜眼抗拒（介倪）、屈頸頂住車軛（闉枙）、固執狂躁唔肯就範（騺曼）、偷偷吐出馬嚼子（詭銜）同咬斷掙脫韁繩（竊轡）。所以馬之所以變得咁多心機、甚至識得像賊仔咁逃脫反抗（至盜），全歸咎於伯樂嘅罪過。"
-audio = "/media/zhuangzi/ch09/s011.mp3"
 
 [[extra.sentences]]
 id = 12
 zh = "夫赫胥氏之時，民居不知所為，行不知所之，含哺而熙，鼓腹而遊，民能以此矣。"
-jyutping = "fu4 haak1 seoi1 si6 zi1 si4, man4 geoi1 bat1 zi1 so2 wai4, hang4 bat1 zi1 so2 zi1, ham4 bou6 ji4 hei1, gu2 fuk1 ji4 jau4, man4 nang4 ji5 ci2 ji5."
 yue = "喺遠古赫胥氏統治嘅時代，百姓安居而唔覺自己有咩刻意作為，出門行路亦唔使盤算要去邊度（不知所之），口度含住食物嬉戲（含哺而熙），食飽拍住脹卜卜個肚周圍悠閒遊玩（鼓腹而遊），百姓嘅生活能力原本就係咁簡單自在。"
-audio = "/media/zhuangzi/ch09/s012.mp3"
 
 [[extra.sentences]]
 id = 13
 zh = "及至聖人屈折禮樂以匡天下之形，縣企仁義以慰天下之心，而民乃始踶跂好知，爭歸於利，不可止也，此亦聖人之過也。"
-jyutping = "kap6 zi3 sing3 jan4 wat1 zit3 lai5 ngok6 ji5 hong1 tin1 haa6 zi1 jing4, jyun4 kei5 jan4 ji6 ji5 wai3 tin1 haa6 zi1 sam1, ji4 man4 naai5 ci2 dai6 kei5 hou3 zi3, zang1 gwai1 jyu1 lei6, bat1 ho2 zi2 jaa5, ci2 jik6 sing3 jan4 zi1 gwo3 jaa5."
 yue = "到後來聖人屈身折腰推行繁複禮樂去規範矯正天下人嘅行為（匡天下之形），又高高懸掛仁義做標竿，引誘天下人趷高腳去追逐嚟撫慰人心（縣企仁義；縣同懸），百姓先至開始爭先恐後、沉迷機智巧偽（踶跂好知），一窩蜂爭逐私利而再都停唔住——呢啲亦都係聖人造成嘅過失啊。"
-audio = "/media/zhuangzi/ch09/s013.mp3"
 
 +++
 

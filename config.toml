@@ -1,6 +1,6 @@
 base_url = "https://zhuangzi.whs.hk"
 title = "莊子"
-description = "《莊子》全書三十三篇粵語逐句朗讀網站：收錄內篇、外篇、雜篇完整繁體原文、香港語言學學會粵拼（Jyutping）、真人級廣東話語音逐句播放、地道廣東話白話譯解及現代心法導讀。"
+description = "《莊子》全書三十三篇粵語讀本網站：收錄內篇、外篇、雜篇完整繁體原文、地道廣東話白話譯解及現代心法導讀。"
 default_language = "zh-HK"
 compile_sass = false
 generate_feeds = true
@@ -24,28 +24,28 @@ author_role = "香港古典文獻研讀者・系統工程師"
 author_location = "香港"
 author_email = "contact@whs.hk"
 author_youtube = "https://www.youtube.com/@swimming-bookstore"
-author_bio = "Wong Heung Sang 居於香港，長期研讀先秦道家典籍與歷代注疏（郭象、成玄英、憨山德清、王夫之），致力以地道廣東話語音、粵拼及現代認知心法整理《莊子》全書三十三篇。"
+author_bio = "Wong Heung Sang 居於香港，長期研讀先秦道家典籍與歷代注疏（郭象、成玄英、憨山德清、王夫之），致力以地道廣東話白話譯解及現代認知心法整理《莊子》全書三十三篇。"
 
 [[extra.categories]]
 title = "內篇"
 slug = "neipian"
 zh = "第 1–7 篇"
 eyebrow = "莊周核心哲學・共七篇"
-desc = "莊周親撰嘅哲學核心：《逍遙遊》、《齊物論》、《養生主》、《人間世》、《德充符》、《大宗師》、《應帝王》全文逐句粵語朗讀及廣東話解讀。"
+desc = "莊周親撰嘅哲學核心：《逍遙遊》、《齊物論》、《養生主》、《人間世》、《德充符》、《大宗師》、《應帝王》全文原文及廣東話解讀。"
 
 [[extra.categories]]
 title = "外篇"
 slug = "waipian"
 zh = "第 8–22 篇"
 eyebrow = "莊學延伸與辯難・共十五篇"
-desc = "涵蓋《駢拇》、《馬蹄》、《胠篋》原始派批判，以及《秋水》濠梁之辯、《至樂》鼓盆而歌、《達生》梓慶削鐻、《山木》虛舟之喻等名篇逐句朗讀。"
+desc = "涵蓋《駢拇》、《馬蹄》、《胠篋》原始派批判，以及《秋水》濠梁之辯、《至樂》鼓盆而歌、《達生》梓慶削鐻、《山木》虛舟之喻等名篇原文及廣東話解讀。"
 
 [[extra.categories]]
 title = "雜篇"
 slug = "zapian"
 zh = "第 23–33 篇"
 eyebrow = "後學、重言與學術史・共十一篇"
-desc = "收錄《庚桑楚》、《徐無鬼》郢人運斤、《外物》無用之用、《寓言》三言理論、《讓王》、《漁父》及先秦哲學總結《天下》篇全文粵語朗讀。"
+desc = "收錄《庚桑楚》、《徐無鬼》郢人運斤、《外物》無用之用、《寓言》三言理論、《讓王》、《漁父》及先秦哲學總結《天下》篇全文原文及廣東話解讀。"
 
 [[extra.categories]]
 title = "莊子心法"
