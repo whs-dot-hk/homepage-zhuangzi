@@ -4,61 +4,61 @@
   var DILEMMAS = {
     burnout: {
       maxim: "人皆知有用之用，而莫知無用之用也。",
-      pinyin: "jan4 gaai1 zi1 jau5 jung6 zi1 jung6, ji4 mok6 zi1 mou4 jung6 zi1 jung6 jaa5. — 內篇第四《人間世》",
+      pinyin: "內篇第四《人間世》",
       translation: "「世人都識得『有用』嘅好處，偏偏唔識得『無用』先至係保命養神嘅大用。」",
       diagnosis: "山上面生得最筆直嘅樹木最先俾人斬去起屋，甜水井最先被人打乾。當你將每一分鐘都變成KPI可以榨取嘅工具，你就掘走咗腳板底四寸以外支撐你企穩嘅大地（《外物》容足之外）。留返唔標價嘅留白，先保得住長遠創造力同健康。",
       appliedUrl: "/neipian/04-renjianshi/",
-      appliedLabel: "收聽《人間世》粵語朗讀 →",
+      appliedLabel: "閱讀《人間世》全文 →",
       textUrl: "/topics/wuyong-burnout/",
       textLabel: "閱讀「無用之用」心法專題 →"
     },
     choking: {
       maxim: "以瓦注者巧，以鉤注者憚，以黃金注者惽……凡外重者內拙。",
-      pinyin: "ji5 ngaa5 zyu3 ze2 haau2, ji5 ngau1 zyu3 ze2 daan6, ji5 wong4 gam1 zyu3 ze2 fan1... faan4 ngoi6 cung5 ze2 noi6 zyut6. — 外篇第十九《達生》",
+      pinyin: "外篇第十九《達生》",
       translation: "「賭瓦片嗰陣射得又準又瀟灑；賭銅帶扣就開始手震；一賭黃金就頭腦一片空白。凡係將外在得失睇得太重，內在發揮就一定笨拙。」",
       diagnosis: "你嘅實力根本冇變過（其巧一也），失常係因為大腦工作記憶俾名利得失塞爆，搞到意識強行干預原本純熟嘅肌肉記憶。學似《達生》梓慶削鐻咁，落場前先放低獎賞同毀譽，專注返眼前每一下動作。",
       appliedUrl: "/waipian/19-dasheng/",
-      appliedLabel: "收聽《達生》粵語朗讀 →",
+      appliedLabel: "閱讀《達生》全文 →",
       textUrl: "/topics/archery-paradox-pressure/",
       textLabel: "閱讀「外重內拙」抗壓專題 →"
     },
     conflict: {
       maxim: "有虛船來觸舟，雖有惼心之人不怒……人能虛己以遊世，其孰能害之！",
-      pinyin: "jau5 heoi1 syun4 loi4 zuk1 zau1, seoi1 jau5 bin2 sam1 zi1 jan4 bat1 nou6... jan4 nang4 heoi1 gei2 ji5 jau4 sai3, kei4 suk6 nang4 hoi6 zi1! — 外篇第二十《山木》",
+      pinyin: "外篇第二十《山木》",
       translation: "「如果有一隻空船隨水飄埋嚟撞到你隻船，就算脾氣幾躁嘅人都唔會發火……人若果能夠放空自我喺世間游走，仲有邊個傷到佢？」",
       diagnosis: "撞擊本身唔會製造憤怒，真正令你慶合合嘅係大腦假設『對方特登唔尊重我』。看穿日常職場同人際磨擦入面好多人都係被慣性推住走嘅空船，冷靜撐開船身、修正航向，唔好白白燒乾自己幾個鐘頭心力。",
       appliedUrl: "/waipian/20-shanmu/",
-      appliedLabel: "收聽《山木》粵語朗讀 →",
+      appliedLabel: "閱讀《山木》全文 →",
       textUrl: "/topics/empty-boat-anger/",
       textLabel: "閱讀「虛舟效應」情緒專題 →"
     },
     overthinking: {
       maxim: "彼是莫得其偶，謂之道樞。樞始得其環中，以應無窮。",
-      pinyin: "bei2 si6 mok6 dak1 kei4 ngau5, wai6 zi1 dou6 syu1. syu1 ci2 dak1 kei4 waan4 zung1, ji5 jing3 mou4 kung4. — 內篇第二《齊物論》",
+      pinyin: "內篇第二《齊物論》",
       translation: "「當『彼』同『是』唔再死板對立，呢個位置就叫做『道樞』（道嘅門軸）。門軸企正圓環中心嘅空位，先能夠靈活轉動、應付無窮變化。」",
       diagnosis: "精神內耗往往源於預先定死咗『成心』（固有偏見），同埋『心止於符』（淨係識用腦入面套劇本去對號入座）。退返去門軸中心，用《人間世》嘅『心齋』先聽清楚實況再回應。",
       appliedUrl: "/neipian/02-qiwulun/",
-      appliedLabel: "收聽《齊物論》粵語朗讀 →",
+      appliedLabel: "閱讀《齊物論》全文 →",
       textUrl: "/topics/xinzhai-zuowang/",
       textLabel: "閱讀「心齋與坐忘」專題 →"
     },
     plateau: {
       maxim: "彼節者有間，而刀刃者無厚；以無厚入有間，恢恢乎其於遊刃必有餘地矣！",
-      pinyin: "bei2 zit3 ze2 jau5 gaan3, ji4 dou1 jan6 ze2 mou4 hau5; ji5 mou4 hau5 jap6 jau5 gaan3... — 內篇第三《養生主》",
+      pinyin: "內篇第三《養生主》",
       translation: "「牛骨關節之間本來有空隙，而刀鋒薄到冇厚度；用冇厚度嘅刀鋒切入有空隙嘅位，把刀游走自然綽綽有餘！」",
       diagnosis: "三流廚師一個月換一把刀，因為硬劈骨頭；真正高手順住事物天然結構（依乎天理）搵縫隙切入，遇到盤根錯節嘅難關反而識得放慢手勢（動刀甚微），做完即刻抹乾淨把刀收起（善刀而藏之）。",
       appliedUrl: "/neipian/03-yangshengzhu/",
-      appliedLabel: "收聽《養生主》粵語朗讀 →",
+      appliedLabel: "閱讀《養生主》全文 →",
       textUrl: "/topics/paoding-flow-wuwei/",
       textLabel: "閱讀「庖丁解牛與心流」專題 →"
     },
     grief: {
       maxim: "是其始死也，我獨何能無概然……適來，夫子時也；適去，夫子順也。",
-      pinyin: "si6 kei4 ci2 sei2 jaa5, ngo5 duk6 ho4 nang4 mou4 goi3 jin4... sik1 loi4, fu1 zi2 si4 jaa5; sik1 heoi3, fu1 zi2 seon6 jaa5. — 外篇第十八《至樂》及內篇《養生主》",
+      pinyin: "外篇第十八《至樂》及內篇《養生主》",
       translation: "「佢啱啱過身嗰陣，我又點會唔心酸難過呢！……只係睇通生命降臨係應時而生，離去亦係順應自然變化。」",
       diagnosis: "莊子從來唔係冷血麻木——妻子初逝時佢坦承自己一樣傷心慨嘆；但傷痛過後，佢將視野拉闊到天地四時嘅流轉（物化），唔再用抗拒無常嘅執念將自己倒吊折磨（縣解）。",
       appliedUrl: "/waipian/18-zhile/",
-      appliedLabel: "收聽《至樂》粵語朗讀 →",
+      appliedLabel: "閱讀《至樂》全文 →",
       textUrl: "/topics/grief-wuhua/",
       textLabel: "閱讀「生死與物化」專題 →"
     }
@@ -68,7 +68,6 @@
   {
     "n": 1,
     "zh": "逍遙遊",
-    "jp": "siu1 jiu4 jau4",
     "subtitle": "衝破世俗尺度，從「有所待」走入精神自由",
     "div": "內篇",
     "stratum": "莊周本派",
@@ -84,7 +83,6 @@
   {
     "n": 2,
     "zh": "齊物論",
-    "jp": "cai4 mat6 leon6",
     "subtitle": "破除成心是非：由天籟到物化嘅平等大觀",
     "div": "內篇",
     "stratum": "莊周本派",
@@ -100,7 +98,6 @@
   {
     "n": 3,
     "zh": "養生主",
-    "jp": "joeng5 sang1 zyu2",
     "subtitle": "順應天理安時處順，喺複雜世事入面遊刃有餘",
     "div": "內篇",
     "stratum": "莊周本派",
@@ -117,7 +114,6 @@
   {
     "n": 4,
     "zh": "人間世",
-    "jp": "jan4 gaan1 sai3",
     "subtitle": "喺亂世夾縫安頓身心：心齋處世同無用之用",
     "div": "內篇",
     "stratum": "莊周本派",
@@ -134,7 +130,6 @@
   {
     "n": 5,
     "zh": "德充符",
-    "jp": "dak1 cung1 fu4",
     "subtitle": "忘形守宗：殘缺外觀下嘅圓滿生命力",
     "div": "內篇",
     "stratum": "莊周本派",
@@ -149,7 +144,6 @@
   {
     "n": 6,
     "zh": "大宗師",
-    "jp": "daai6 zung1 si1",
     "subtitle": "大道為宗師：看破死生與得失嘅終極安頓",
     "div": "內篇",
     "stratum": "莊周本派",
@@ -165,7 +159,6 @@
   {
     "n": 7,
     "zh": "應帝王",
-    "jp": "jing3 dai3 wong4",
     "subtitle": "無為而治嘅帝王心法：順應自然，用心若鏡",
     "div": "內篇",
     "stratum": "莊周本派",
@@ -180,7 +173,6 @@
   {
     "n": 8,
     "zh": "駢拇",
-    "jp": "pin4 mou5",
     "subtitle": "拆穿禮教同慾望迷思：活出自然自適嘅本性",
     "div": "外篇",
     "stratum": "原始派",
@@ -195,7 +187,6 @@
   {
     "n": 9,
     "zh": "馬蹄",
-    "jp": "maa5 tai4",
     "subtitle": "唔使伯樂操刀：還原野馬天性嘅素樸哲學",
     "div": "外篇",
     "stratum": "原始派",
@@ -210,7 +201,6 @@
   {
     "n": 10,
     "zh": "胠篋",
-    "jp": "keoi1 hip3",
     "subtitle": "拆穿制度面具：越講仁義，大盜越猖狂？",
     "div": "外篇",
     "stratum": "原始派",
@@ -225,7 +215,6 @@
   {
     "n": 11,
     "zh": "在宥",
-    "jp": "zoi6 jau6",
     "subtitle": "放手畀萬物自化：無為治理同養心嘅極致境界",
     "div": "外篇",
     "stratum": "原始派",
@@ -240,7 +229,6 @@
   {
     "n": 12,
     "zh": "天地",
-    "jp": "tin1 dei6",
     "subtitle": "順道無為定天下，洗淨機心返純真",
     "div": "外篇",
     "stratum": "黃老合流派",
@@ -255,7 +243,6 @@
   {
     "n": 13,
     "zh": "天道",
-    "jp": "tin1 dou6",
     "subtitle": "從虛靜天樂到輪扁斲輪：道法自然嘅治世真諦",
     "div": "外篇",
     "stratum": "黃老合流派",
@@ -271,7 +258,6 @@
   {
     "n": 14,
     "zh": "天運",
-    "jp": "tin1 wan6",
     "subtitle": "順應時變、與化為人嘅破執心法",
     "div": "外篇",
     "stratum": "黃老合流派",
@@ -286,7 +272,6 @@
   {
     "n": 15,
     "zh": "刻意",
-    "jp": "hak1 ji3",
     "subtitle": "唔使刻意逞強：從五類偏執走到純素養神之道",
     "div": "外篇",
     "stratum": "黃老合流派",
@@ -301,7 +286,6 @@
   {
     "n": 16,
     "zh": "繕性",
-    "jp": "sin6 sing3",
     "subtitle": "以恬養知守本真，莫做本末倒置嘅俗人",
     "div": "外篇",
     "stratum": "黃老合流派",
@@ -316,7 +300,6 @@
   {
     "n": 17,
     "zh": "秋水",
-    "jp": "cau1 seoi2",
     "subtitle": "跳出井底見大海，萬物齊一得大自在",
     "div": "外篇",
     "stratum": "莊學後學",
@@ -333,7 +316,6 @@
   {
     "n": 18,
     "zh": "至樂",
-    "jp": "zi3 lok6",
     "subtitle": "無為先係真快樂：看透生死氣化與適性之道",
     "div": "外篇",
     "stratum": "莊學後學",
@@ -348,7 +330,6 @@
   {
     "n": 19,
     "zh": "達生",
-    "jp": "daat6 sang1",
     "subtitle": "養形不如養神：超越外重內拙嘅自在心法",
     "div": "外篇",
     "stratum": "莊學後學",
@@ -364,7 +345,6 @@
   {
     "n": 20,
     "zh": "山木",
-    "jp": "saan1 muk6",
     "subtitle": "處材與不材之間：唔受外物牽累嘅自在心法",
     "div": "外篇",
     "stratum": "莊學後學",
@@ -380,7 +360,6 @@
   {
     "n": 21,
     "zh": "田子方",
-    "jp": "tin4 zi2 fong1",
     "subtitle": "心不隨物轉：從解衣槃礴到忘懷得失嘅真性情",
     "div": "外篇",
     "stratum": "莊學後學",
@@ -395,7 +374,6 @@
   {
     "n": 22,
     "zh": "知北遊",
-    "jp": "zi3 bak1 jau4",
     "subtitle": "屎溺都有道：放低思慮與執著嘅極致智慧",
     "div": "外篇",
     "stratum": "莊學後學",
@@ -411,7 +389,6 @@
   {
     "n": 23,
     "zh": "庚桑楚",
-    "jp": "gang1 song1 co2",
     "subtitle": "全形抱生解心結，赤子靈臺見天門",
     "div": "雜篇",
     "stratum": "莊學後學",
@@ -426,7 +403,6 @@
   {
     "n": 24,
     "zh": "徐無鬼",
-    "jp": "ceoi4 mou4 gwai2",
     "subtitle": "從相馬到忘言之境：拆解世俗名利執念嘅覺醒之書",
     "div": "雜篇",
     "stratum": "莊學後學",
@@ -442,7 +418,6 @@
   {
     "n": 25,
     "zh": "則陽",
-    "jp": "zak1 joeng4",
     "subtitle": "看破蝸角之爭：莊學後學嘅大道與政治智慧",
     "div": "雜篇",
     "stratum": "莊學後學",
@@ -457,7 +432,6 @@
   {
     "n": 26,
     "zh": "外物",
-    "jp": "ngoi6 mat6",
     "subtitle": "外物難料莫強求，留白心神得天遊",
     "div": "雜篇",
     "stratum": "莊學後學",
@@ -473,7 +447,6 @@
   {
     "n": 27,
     "zh": "寓言",
-    "jp": "jyu6 jin4",
     "subtitle": "巵言無心：借寓言消解成見，喺變化中活出從容",
     "div": "雜篇",
     "stratum": "莊學後學",
@@ -488,7 +461,6 @@
   {
     "n": 28,
     "zh": "讓王",
-    "jp": "joeng6 wong4",
     "subtitle": "貴生輕物：寧棄天下不傷一身嘅自由哲學",
     "div": "雜篇",
     "stratum": "楊朱重生派",
@@ -503,7 +475,6 @@
   {
     "n": 29,
     "zh": "盜跖",
-    "jp": "dou6 zik3",
     "subtitle": "痛斥虛偽禮教與名利枷鎖，回歸自然生命本真",
     "div": "雜篇",
     "stratum": "楊朱重生派",
@@ -518,7 +489,6 @@
   {
     "n": 30,
     "zh": "說劍",
-    "jp": "seoi3 gim3",
     "subtitle": "假劍服開門說理，三劍高低破執養生",
     "div": "雜篇",
     "stratum": "楊朱重生派",
@@ -533,7 +503,6 @@
   {
     "n": 31,
     "zh": "漁父",
-    "jp": "jyu4 fu2",
     "subtitle": "法天貴真：卸下虛禮枷鎖嘅醒世對話",
     "div": "雜篇",
     "stratum": "楊朱重生派",
@@ -548,7 +517,6 @@
   {
     "n": 32,
     "zh": "列禦寇",
-    "jp": "lit6 jyu6 kau3",
     "subtitle": "收斂鋒芒與生死齊觀：莊學後學嘅處世覺醒",
     "div": "雜篇",
     "stratum": "莊學後學",
@@ -564,7 +532,6 @@
   {
     "n": 33,
     "zh": "天下",
-    "jp": "tin1 haa6",
     "subtitle": "道術分裂下嘅百家畫像：尋回內聖外王嘅大體",
     "div": "雜篇",
     "stratum": "黃老合流派",
@@ -644,7 +611,7 @@
         if (q) {
           var hay = (
             "第" + c.n + "篇 " + c.n + " " +
-            c.zh + " " + c.jp + " " + c.subtitle + " " +
+            c.zh + " " + c.subtitle + " " +
             c.concepts + " " + c.summary + " " + c.stratum + " " + c.div
           ).toLowerCase();
           if (hay.indexOf(q) === -1) return false;
@@ -666,18 +633,18 @@
           '<article class="ch-card">' +
             '<div>' +
               '<div class="ch-card-head">' +
-                '<span class="ch-num">第 ' + ch.n + ' 篇 · 🔊 ' + ch.sents + ' 句粵語</span>' +
+                '<span class="ch-num">第 ' + ch.n + ' 篇 · ' + ch.sents + ' 句</span>' +
                 '<div class="ch-badges">' +
                   '<span class="ch-div-pill">' + escapeHtml(ch.div) + '</span>' +
                   '<span class="ch-strata-pill">' + escapeHtml(ch.stratum) + '</span>' +
                 '</div>' +
               '</div>' +
-              '<h3 class="ch-title-line">《' + escapeHtml(ch.zh) + '》<span style="font-size:0.84rem;color:var(--muted);font-family:var(--font-mono);margin-left:0.4rem;">' + escapeHtml(ch.jp) + '</span></h3>' +
+              '<h3 class="ch-title-line">《' + escapeHtml(ch.zh) + '》</h3>' +
               '<p style="margin:0 0 0.45rem;font-weight:700;font-size:0.93rem;color:var(--pine-deep);">' + escapeHtml(ch.subtitle) + '</p>' +
               '<p class="ch-summary">' + escapeHtml(ch.summary) + '</p>' +
               '<p class="ch-meta-line"><strong>核心概念：</strong>' + escapeHtml(ch.concepts) + '</p>' +
             '</div>' +
-            '<a class="ch-guide-link" href="' + escapeHtml(ch.url) + '">進入全文粵語逐句朗讀及譯解 →</a>' +
+            '<a class="ch-guide-link" href="' + escapeHtml(ch.url) + '">進入全文及譯解 →</a>' +
           '</article>';
       }
       html += "</div>";

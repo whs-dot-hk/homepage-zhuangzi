@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 
-{% block title %}{{ page.title }} — 粵語逐句朗讀、粵拼及廣東話白話譯解 | {{ config.title }}{% endblock %}
+{% block title %}{{ page.title }} — 原文及廣東話白話譯解 | {{ config.title }}{% endblock %}
 {% block description %}{{ page.description }}{% endblock %}
-{% block og_title %}{{ page.title }} — 粵語逐句朗讀及廣東話白話譯解{% endblock %}
+{% block og_title %}{{ page.title }} — 原文及廣東話白話譯解{% endblock %}
 {% block og_description %}{{ page.description }}{% endblock %}
 {% block og_type %}article{% endblock %}
-{% block tw_title %}{{ page.title }} — 莊子粵語逐句朗讀{% endblock %}
+{% block tw_title %}{{ page.title }} — 莊子廣東話譯解{% endblock %}
 {% block tw_description %}{{ page.description }}{% endblock %}
 
 {% block progress_bar %}
@@ -77,8 +77,7 @@
   <header class="essay-masthead">
     <div class="essay-rubric-row">
       <a class="rubric-desk-link" href="/{{ page.extra.division_slug }}/">《莊子・{{ page.extra.division_zh }}》第 {{ page.extra.chapter_num }} 篇</a>
-      <span class="slip-tag">粵拼：{{ page.extra.title_jyutping }}</span>
-      <span class="slip-tag">🔊 全篇 {{ page.extra.sentence_count }} 句粵語有聲</span>
+      <span class="slip-tag">全篇 {{ page.extra.sentence_count }} 句原文</span>
     </div>
 
     <h1 class="essay-h1">{{ page.title }}</h1>
@@ -91,37 +90,29 @@
       </div>
       <div class="meta-cell">
         <dt>原文規模</dt>
-        <dd>全篇 {{ page.extra.char_count }} 字 · 分 {{ page.extra.sentence_count }} 句朗讀</dd>
+        <dd>全篇 {{ page.extra.char_count }} 字 · 共 {{ page.extra.sentence_count }} 句</dd>
       </div>
       <div class="meta-cell">
         <dt>核心概念</dt>
         <dd>{{ page.extra.key_concepts }}</dd>
       </div>
       <div class="meta-cell">
-        <dt>底本與粵音</dt>
-        <dd><code>莊子集釋 · 香港粵拼</code></dd>
+        <dt>底本來源</dt>
+        <dd><code>郭慶藩《莊子集釋》</code></dd>
       </div>
     </dl>
   </header>
 
-  <section class="audio-console" aria-label="粵語朗讀控制列">
+  <section class="audio-console" aria-label="閱讀控制列">
     <div class="audio-console-row">
       <div class="audio-console-btns">
-        <button type="button" class="audio-primary-btn" id="play-all-btn">
-          <span aria-hidden="true">▶</span> 全篇連續朗讀
-        </button>
-        <button type="button" class="audio-ctrl-btn" id="speed-toggle-btn">語速：1.0×</button>
-        <button type="button" class="audio-ctrl-btn" id="jyutping-toggle-btn" aria-pressed="true">粵拼：顯示中</button>
         <button type="button" class="audio-ctrl-btn" id="trans-toggle-btn" aria-pressed="true">白話譯解：顯示中</button>
       </div>
       <div class="audio-console-jumps">
-        <a href="#fulltext-reader">逐句原文朗讀 ↓</a>
+        <a href="#fulltext-reader">逐句原文 ↓</a>
         <a href="#chapter-guide">廣東話篇章導讀 ↓</a>
       </div>
     </div>
-    <p class="audio-status-line" id="audio-status-text" aria-live="polite">
-      點擊下方任何一句「▶ 粵語」或上方「全篇連續朗讀」，即可收聽香港廣東話逐句發音。
-    </p>
   </section>
 
   <div class="monograph-columns">
@@ -129,33 +120,20 @@
       <section id="fulltext-reader" class="sentence-reader-section" style="margin-top:0;padding-top:0;border-top:0;" aria-labelledby="reader-heading">
         <div class="reader-section-head">
           <div>
-            <span class="monograph-kicker" style="margin:0;">壹 · 全文逐句粵語朗讀（共 {{ page.extra.sentence_count }} 句）</span>
-            <h2 id="reader-heading" class="reader-h2">《{{ page.extra.chapter_zh }}》原文、香港粵拼及廣東話白話譯解</h2>
+            <span class="monograph-kicker" style="margin:0;">壹 · 全文逐句對讀（共 {{ page.extra.sentence_count }} 句）</span>
+            <h2 id="reader-heading" class="reader-h2">《{{ page.extra.chapter_zh }}》原文及廣東話白話譯解</h2>
           </div>
         </div>
 
         <div class="sentence-list" id="sentence-reader-list">
-          {% set total_sents = page.extra.sentences | length %}
           {% for s in page.extra.sentences %}
           <div class="sentence-card" id="s{{ s.id }}">
             <div class="sentence-rail">
               <a class="sent-num" href="#s{{ s.id }}" title="第 {{ s.id }} 句固定連結">#{{ s.id }}</a>
-              <button
-                type="button"
-                class="sent-play-btn"
-                data-audio="{{ s.audio }}?v=9"
-                data-idx="{{ s.id }}"
-                data-total="{{ total_sents }}"
-                data-zh="{{ s.zh }}"
-                aria-label="以粵語朗讀第 {{ s.id }} 句">
-                <span class="sent-play-icon" aria-hidden="true">▶</span>
-                <span class="sent-play-label">粵語</span>
-              </button>
             </div>
 
             <div class="sentence-body">
               <p class="sent-zh">{{ s.zh }}</p>
-              <p class="sent-jp">{{ s.jyutping }}</p>
               <p class="sent-yue">{{ s.yue }}</p>
             </div>
           </div>
@@ -216,7 +194,7 @@
         </div>
         <p>{{ config.extra.author_bio }}</p>
         <p class="colophon-fine">
-          原文依郭慶藩《莊子集釋》校勘，粵拼採用香港語言學學會（LSHK）方案並校訂古漢語破讀字音。如發現字音或譯解勘誤，歡迎參閱<a href="/editorial-policy/">文本校勘原則</a>或電郵至 <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a>。
+          原文依郭慶藩《莊子集釋》校勘。如發現校對或譯解勘誤，歡迎參閱<a href="/editorial-policy/">文本校勘原則</a>或電郵至 <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a>。
         </p>
       </footer>
     </article>
@@ -225,7 +203,7 @@
       <div class="rail-card rail-card-accent">
         <p class="rail-label">本篇快速跳轉</p>
         <ul class="rail-mini-links">
-          <li><a href="#fulltext-reader">壹 · 全文 {{ page.extra.sentence_count }} 句粵語朗讀</a></li>
+          <li><a href="#fulltext-reader">壹 · 全文 {{ page.extra.sentence_count }} 句對讀</a></li>
           <li><a href="#chapter-guide">貳 · 廣東話篇章導讀</a></li>
           {% if page.extra.faqs %}<li><a href="#qa-title">叁 · 常見學習問答</a></li>{% endif %}
         </ul>
@@ -257,9 +235,17 @@
 {% endblock %}
 
 {% block scripts %}
-<script src="/js/cantonese-audio.js?v=4" defer></script>
 <script>
 (function(){
+  var transBtn = document.getElementById("trans-toggle-btn");
+  var readerRoot = document.getElementById("sentence-reader-list");
+  if (transBtn && readerRoot) {
+    transBtn.addEventListener("click", function(){
+      var hidden = readerRoot.classList.toggle("hide-translation");
+      transBtn.setAttribute("aria-pressed", hidden ? "false" : "true");
+      transBtn.textContent = hidden ? "白話譯解：已隱藏" : "白話譯解：顯示中";
+    });
+  }
   var bar = document.getElementById("reading-meter-fill");
   if (!bar) return;
   var ticking = false;

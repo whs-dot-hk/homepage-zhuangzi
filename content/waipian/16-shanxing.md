@@ -8,7 +8,6 @@ template = "chapter.html"
 [extra]
 chapter_num = 16
 chapter_zh = "繕性"
-title_jyutping = "sin6 sing3"
 division_slug = "waipian"
 division_zh = "外篇"
 stratum = "黃老合流派"
@@ -35,107 +34,77 @@ a = "絕對唔係叫人消極躺平。莊子喺第十一句講得好清楚，遇
 [[extra.sentences]]
 id = 1
 zh = "繕性於俗，俗學以求復其初，滑欲於俗，思以求致其明，謂之蔽蒙之民。古之治道者，以恬養知。生而無以知為也，謂之以知養恬。"
-jyutping = "sin6 sing3 jyu1 zuk6, zuk6 hok6 ji5 kau4 fuk6 kei4 co1, gwat1 juk6 jyu1 zuk6, si1 ji5 kau4 zi3 kei4 ming4, wai6 zi1 bai3 mung4 zi1 man4. gu2 zi1 zi6 dou6 ze2, ji5 tim4 joeng5 zi3. sang1 ji4 mou4 ji5 zi3 wai4 jaa5, wai6 zi1 ji5 zi3 joeng5 tim4."
 yue = "用世俗嘅名利標準去「修補」天性（繕性），靠世俗學問想返歸本真；又被世俗欲望攪亂心神（「滑」讀骨，攪亂），卻想靠思慮智巧去達到清明透徹，呢種人就叫做心智被蒙蔽嘅愚民。古代修習大道嘅人，會用恬淡寧靜去涵養真知；天生具備智慧而唔刻意用智巧去造作，就叫做用真知來滋養恬靜。"
-audio = "/media/zhuangzi/ch16/s001.mp3"
 
 [[extra.sentences]]
 id = 2
 zh = "知與恬交相養，而和理出其性。夫德，和也；道，理也。德無不容，仁也；道無不理，義也；義明而物親，中也；中純實而反乎情，樂也；信行容體而順乎文，禮也。"
-jyutping = "zi3 jyu5 tim4 gaau1 soeng1 joeng5, ji4 wo4 lei5 ceot1 kei4 sing3. fu4 dak1, wo4 jaa5; dou6, lei5 jaa5. dak1 mou4 bat1 jung4, jan4 jaa5; dou6 mou4 bat1 lei5, ji6 jaa5; ji6 ming4 ji4 mat6 can1, zung1 jaa5; zung1 seon4 sat6 ji4 faan2 fu4 cing4, ngok6 jaa5; seon3 hang6 jung4 tai2 ji4 seon6 fu4 man4, lai5 jaa5."
 yue = "真知同恬靜互相滋養，咁樣祥和之氣同自然條理就會從本性入面自然流露出來。所謂「德」，就係和順；所謂「道」，就係條理。德性寬大到無物唔包容，呢個就係「仁」；大道運行到無物唔順理成章，呢個就係「義」；義理清明而萬物自然親近依附，呢個就係「中」（中正和順，亦通「忠」字，指誠信忠實）；內心純厚篤實而返歸真情，呢個就係「樂」（和樂與音樂）；言行誠信、表現喺儀容舉止而又合乎禮節文采，呢個就係「禮」。"
-audio = "/media/zhuangzi/ch16/s002.mp3"
 
 [[extra.sentences]]
 id = 3
 zh = "禮樂徧行，則天下亂矣。彼正而蒙己，德德則不冒，冒則物必失其性也。"
-jyutping = "lai5 ngok6 pin3 hang4, zak1 tin1 haa6 lyun6 ji5. bei2 zing3 ji4 mung4 gei2, dak1 dak1 zak1 bat1 mou6, mou6 zak1 mat6 bit1 sat1 kei4 sing3 jaa5."
 yue = "（但如果本末倒置）禮樂教化偏頗過度咁強行推廣，天下就會大亂喇。聖人各自端正自己而令萬物蒙受佢嘅德澤（按古注多斷句為「彼正而蒙己德，德則不冒」），真正嘅「德」係唔會將人為規範強行覆蓋（「冒」）喺萬物身上嘅；一旦強加覆蓋干預，萬物就一定會失去佢哋原本嘅天性。"
-audio = "/media/zhuangzi/ch16/s003.mp3"
 
 [[extra.sentences]]
 id = 4
 zh = "古之人，在混芒之中，與一世而得澹漠焉。當是時也，陰陽和靜，鬼神不擾，四時得節，萬物不傷，羣生不夭，人雖有知，無所用之，此之謂至一。"
-jyutping = "gu2 zi1 jan4, zoi6 wan6 mong4 zi1 zung1, jyu5 jat1 sai3 ji4 dak1 daam6 mok6 jin4. dong1 si6 si4 jaa5, jam1 joeng4 wo4 zing6, gwai2 san4 bat1 jiu2, sei3 si4 dak1 zit3, maan6 mat6 bat1 soeng1, kwan4 sang1 bat1 jiu2, jan4 seoi1 jau5 zi3, mou4 so2 jung6 zi1, ci2 zi1 wai6 zi3 jat1."
 yue = "上古嘅人，處於混沌純樸（混芒）未經雕琢嘅狀態之中，同成個世代一齊得到恬淡寂寞（澹漠）嘅境界。喺嗰陣時，天地陰陽和順平靜，鬼神唔會作祟干擾，四季運行合乎節度，萬物唔會受到傷害，眾生唔會早夭（夭折），人雖然天生有智慧，但根本無需要用嚟計較造作，呢種境界就叫做「至一」（渾然純一）。"
-audio = "/media/zhuangzi/ch16/s004.mp3"
 
 [[extra.sentences]]
 id = 5
 zh = "當是時也，莫之為而常自然。逮德下衰，及燧人、伏戲始為天下，是故順而不一。德又下衰，及神農、黃帝始為天下，是故安而不順。"
-jyutping = "dong1 si6 si4 jaa5, mok6 zi1 wai4 ji4 soeng4 zi6 jin4. dai6 dak1 haa6 seoi1, kap6 seoi6 jan4, fuk6 hei1 ci2 wai4 tin1 haa6, si6 gu3 seon6 ji4 bat1 jat1. dak1 jau6 haa6 seoi1, kap6 san4 nung4, wong4 dai3 ci2 wai4 tin1 haa6, si6 gu3 on1 ji4 bat1 seon6."
 yue = "嗰個時候，無任何人為刻意作為，一切都係自然而然。去到大道之德衰退，輪到燧人氏（教民用火）、伏羲氏（畫八卦、制網罟）開始治理天下，所以雖然仲算順應民性，但已經無辦法保持渾然「至一」嘅境界。道德再一步衰落，去到神農氏（教民耕種）、黃帝（立制度、行征伐）開始治理天下，所以只能夠做到表面安定，連順應自然都做唔到。"
-audio = "/media/zhuangzi/ch16/s005.mp3"
 
 [[extra.sentences]]
 id = 6
 zh = "德又下衰，及唐、虞始為天下，興治化之流，澆醇散朴，離道以善，險德以行，然後去性而從於心。"
-jyutping = "dak1 jau6 haa6 seoi1, kap6 tong4, jyu4 ci2 wai4 tin1 haa6, hing1 zi6 faa3 zi1 lau4, giu1 seon4 saan3 pok3, lei4 dou6 ji5 sin6, him2 dak1 ji5 hang6, jin4 hau6 heoi3 sing3 ji4 cung4 jyu1 sam1."
 yue = "道德又再衰落，去到唐堯、虞舜開始治理天下，興起政治教化嘅風潮，沖淡咗醇厚民風、拆散咗純樸本性（澆醇散朴），背離大道去刻意追求所謂「善名」，毀傷天然德性去標榜所謂「德行」（險，損害、危殆），然後人就離棄咗天然本性，轉而跟從充滿分別計較嘅機心。"
-audio = "/media/zhuangzi/ch16/s006.mp3"
 
 [[extra.sentences]]
 id = 7
 zh = "心與心識，知而不足以定天下，然後附之以文，益之以博。文滅質，博溺心，然後民始惑亂，無以反其性情而復其初。"
-jyutping = "sam1 jyu5 sam1 sik1, zi3 ji4 bat1 zuk1 ji5 ding6 tin1 haa6, jin4 hau6 fu6 zi1 ji5 man4, jik1 zi1 ji5 bok3. man4 mit6 zat1, bok3 nik6 sam1, jin4 hau6 man4 ci2 waak6 lyun6, mou4 ji5 faan2 kei4 sing3 cing4 ji4 fuk6 kei4 co1."
 yue = "人心同人心之間互相窺測計較（心與心識），單靠呢種心智已經唔足以安定天下，於是統治者就加上繁瑣嘅禮文規範（文），再增添廣博繁雜嘅知識學問（博）。結果過度嘅文飾消滅咗真樸本質，繁雜嘅博學淹沒咗純淨本心（文滅質，博溺心），跟住百姓先至開始迷惑混亂，再無辦法返歸原本嘅性情同初始本真。"
-audio = "/media/zhuangzi/ch16/s007.mp3"
 
 [[extra.sentences]]
 id = 8
 zh = "由是觀之，世喪道矣，道喪世矣，世與道交相喪也。"
-jyutping = "jau4 si6 gun1 zi1, sai3 song3 dou6 ji5, dou6 song3 sai3 ji5, sai3 jyu5 dou6 gaau1 soeng1 song3 jaa5."
 yue = "由呢啲演變睇來，係世俗失落背離咗大道，大道亦都隱沒遺棄咗世俗，世俗同大道就係咁互相遺棄、一齊喪失（交相喪）。"
-audio = "/media/zhuangzi/ch16/s008.mp3"
 
 [[extra.sentences]]
 id = 9
 zh = "道之人何由興乎世？世亦何由興乎道哉？道無以興乎世，世無以興乎道，雖聖人不在山林之中，其德隱矣。隱，故不自隱。"
-jyutping = "dou6 zi1 jan4 ho4 jau4 hing1 fu4 sai3? sai3 jik6 ho4 jau4 hing1 fu4 dou6 zoi1? dou6 mou4 ji5 hing1 fu4 sai3, sai3 mou4 ji5 hing1 fu4 dou6, seoi1 sing3 jan4 bat1 zoi6 saan1 lam4 zi1 zung1, kei4 dak1 jan2 ji5. jan2, gu3 bat1 zi6 jan2."
 yue = "體道之人點樣可以喺呢個世道顯達興起呢？世俗又點樣可以靠大道而振興起來呢？既然大道無辦法喺世俗興盛，世俗亦無辦法靠大道振興，咁就算聖人唔係避居喺深山老林之中（即係身處俗世朝廷），佢嘅大道德行其實都已經被埋沒隱藏咗。佢之所以隱沒，本來就唔係自己刻意隱藏起來嘅（只係時勢唔容）。"
-audio = "/media/zhuangzi/ch16/s009.mp3"
 
 [[extra.sentences]]
 id = 10
 zh = "古之所謂隱士者，非伏其身而弗見也，非閉其言而不出也，非藏其知而不發也，時命大謬也。"
-jyutping = "gu2 zi1 so2 wai6 jan2 si6 ze2, fei1 fuk6 kei4 san1 ji4 fat1 jin6 jaa5, fei1 bai3 kei4 jin4 ji4 bat1 ceot1 jaa5, fei1 cong4 kei4 zi3 ji4 bat1 faat3 jaa5, si4 ming6 daai6 mau6 jaa5."
 yue = "古代所講嘅「隱士」，並唔係刻意匿埋自己個身唔見人，唔係故意封住把口唔講嘢，亦唔係收埋自己嘅智慧唔肯發揮，只係因為時代同命運同大道實在太背道而馳（時命大謬）啫。"
-audio = "/media/zhuangzi/ch16/s010.mp3"
 
 [[extra.sentences]]
 id = 11
 zh = "當時命而大行乎天下，則反一無迹；不當時命而大窮乎天下，則深根寧極而待。此存身之道也。"
-jyutping = "dong1 si4 ming6 ji4 daai6 hang4 fu4 tin1 haa6, zak1 faan2 jat1 mou4 zik1; bat1 dong1 si4 ming6 ji4 daai6 kung4 fu4 tin1 haa6, zak1 sam1 gan1 ning4 gik6 ji4 doi6. ci2 cyun4 san1 zi1 dou6 jaa5."
 yue = "遇到合時嘅命運而能夠喺天下大行其道，就會引領天下返歸「至一」純樸而且唔留低人為功業嘅痕跡（反一無迹）；如果生不逢時、喺天下處於窮困厄境，就會深深扎穩根本、安守寧靜至極嘅境界去靜待時機（深根寧極而待）。呢個就係保全性命、安頓自身嘅正道。"
-audio = "/media/zhuangzi/ch16/s011.mp3"
 
 [[extra.sentences]]
 id = 12
 zh = "古之行身者，不以辯飾知，不以知窮天下，不以知窮德，危然處其所，而反其性已，又何為哉？道固不小行，德固不小識；小識傷德，小行傷道。故曰：「正己而已矣。」"
-jyutping = "gu2 zi1 hang4 san1 ze2, bat1 ji5 bin6 sik1 zi3, bat1 ji5 zi3 kung4 tin1 haa6, bat1 ji5 zi3 kung4 dak1, ngai4 jin4 cyu2 kei4 so2, ji4 faan2 kei4 sing3 ji5, jau6 ho4 wai4 zoi1? dou6 gu3 bat1 siu2 hang4, dak1 gu3 bat1 siu2 sik1; siu2 sik1 soeng1 dak1, siu2 hang4 soeng1 dou6. gu3 jyut6: zing3 gei2 ji4 ji5 ji5."
 yue = "古代懂得修身處世嘅人，唔會用花言巧語嘅辯論去粉飾聰明，唔會用智巧去追逐窮盡天下萬物，亦唔會用計較之心去耗盡天然德性；佢哋只係獨自安泰鎮定咁安守本分（「危然」，獨立穩固、唔動搖嘅樣），返歸自己嘅天然本性就夠喇，仲有乜嘢要刻意造作呢？大道本來就唔會喺細枝末節嘅小行為度展現，大德本來就唔係靠零碎繁雜嘅小知識去認識；瑣碎嘅小聰明會傷害大德，拘泥於細微末節嘅小行為會損害大道。所以古語話：「端正自己嘅本性就夠喇。」"
-audio = "/media/zhuangzi/ch16/s012.mp3"
 
 [[extra.sentences]]
 id = 13
 zh = "樂全之謂得志。古之所謂得志者，非軒冕之謂也，謂其無以益其樂而已矣。今之所謂得志者，軒冕之謂也。軒冕在身，非性命也，物之儻來寄也。"
-jyutping = "lok6 cyun4 zi1 wai6 dak1 zi3. gu2 zi1 so2 wai6 dak1 zi3 ze2, fei1 hin1 min5 zi1 wai6 jaa5, wai6 kei4 mou4 ji5 jik1 kei4 lok6 ji4 ji5 ji5. gam1 zi1 so2 wai6 dak1 zi3 ze2, hin1 min5 zi1 wai6 jaa5. hin1 min5 zoi6 san1, fei1 sing3 ming6 jaa5, mat6 zi1 tong2 loi4 gei3 jaa5."
 yue = "內心嘅快樂圓滿無缺，先至叫做「得志」（樂全）。古代所講嘅「得志」，並唔係指坐高車戴官帽（軒冕，代指高官厚祿同權位名利），而係指內在自足到無嘢可以再增添佢嗰份快樂啫。今時今日啲人所講嘅「得志」，就係指升官發財、坐高車戴官帽。但係權位名利加喺身上，根本唔係你本性生命固有嘅嘢，只係外物偶然飛來（儻來，意外降臨）暫時寄託喺你度嘅過客。"
-audio = "/media/zhuangzi/ch16/s013.mp3"
 
 [[extra.sentences]]
 id = 14
 zh = "寄之，其來，不可圉，其去，不可止。故不為軒冕肆志，不為窮約趨俗，其樂，彼與此同，故無憂而已矣。今寄去則不樂，由是觀之，雖樂，未嘗不荒也。"
-jyutping = "gei3 zi1, kei4 loi4, bat1 ho2 jyu5, kei4 heoi3, bat1 ho2 zi2. gu3 bat1 wai6 hin1 min5 si3 zi3, bat1 wai6 kung4 joek3 ceoi1 zuk6, kei4 lok6, bei2 jyu5 ci2 tung4, gu3 mou4 jau1 ji4 ji5 ji5. gam1 gei3 heoi3 zak1 bat1 lok6, jau4 si6 gun1 zi1, seoi1 lok6, mei6 soeng4 bat1 fong1 jaa5."
 yue = "既然只係暫時寄託嘅身外物，佢要來嘅時候，你擋唔住（「圉」通禦，阻擋）；佢要走嘅時候，你亦都留唔住。所以有道之人唔會因為得到高官厚祿而放縱心志，亦唔會因為窮困潦倒而去迎合流俗；佢嗰份快樂，無論身處顯貴定貧賤（彼與此）都係一樣圓滿，所以心入面自然無憂無慮囉。而家啲人一旦呢啲暫寄嘅名利離去就唔開心，由此睇來，佢哋平時就算表面好似好快樂，其實心靈從來都無一刻唔係空虛荒蕪（「荒」，荒廢失落本真）嘅。"
-audio = "/media/zhuangzi/ch16/s014.mp3"
 
 [[extra.sentences]]
 id = 15
 zh = "故曰：「喪己於物，失性於俗者，謂之倒置之民。」"
-jyutping = "gu3 jyut6: song3 gei2 jyu1 mat6, sat1 sing3 jyu1 zuk6 ze2, wai6 zi1 dou2 zi3 zi1 man4."
 yue = "所以話：「喺追逐外物之中迷失自我，喺隨波逐流之中喪失天性嘅人，就叫做本末倒置嘅愚民。」"
-audio = "/media/zhuangzi/ch16/s015.mp3"
 
 +++
 

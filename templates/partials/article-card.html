@@ -8,7 +8,7 @@
       <span class="slip-tag">{{ item.extra.chinese_focus }}</span>
       {% endif %}
       {% if item.extra.sentence_count %}
-      <span class="read-time">🔊 共 {{ item.extra.sentence_count }} 句粵語朗讀</span>
+      <span class="read-time">共 {{ item.extra.sentence_count }} 句原文</span>
       {% else %}
       <span class="read-time">閱讀約 {{ item.reading_time }} 分鐘</span>
       {% endif %}
@@ -20,6 +20,6 @@
   </div>
   <div class="ledger-meta">
     <span>{% if item.extra.stratum %}{{ item.extra.stratum }} · {% endif %}{% if item.extra.key_concepts %}{{ item.extra.key_concepts }}{% endif %}</span>
-    <a class="ledger-arrow" href="{{ item.path | safe }}" aria-hidden="true" tabindex="-1">進入朗讀 →</a>
+    <a class="ledger-arrow" href="{{ item.path | safe }}" aria-hidden="true" tabindex="-1">進入閱讀 →</a>
   </div>
 </article>

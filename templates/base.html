@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% block robots %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endblock %}
-  <title>{% block title %}{{ config.title }} — 全書三十三篇粵語逐句朗讀、粵拼及廣東話白話解讀{% endblock %}</title>
+  <title>{% block title %}{{ config.title }} — 全書三十三篇原文及廣東話白話解讀{% endblock %}</title>
   <meta name="description" content="{% block description %}{{ config.description }}{% endblock %}">
   <meta name="author" content="{{ config.extra.author_name }}">
   <meta name="theme-color" content="#163a2e">
-  <meta property="og:site_name" content="莊子 · 粵語逐句朗讀與白話解讀 (zhuangzi.whs.hk)">
+  <meta property="og:site_name" content="莊子 · 粵語全書讀本 (zhuangzi.whs.hk)">
   <meta property="og:locale" content="zh_HK">
-  <meta property="og:title" content="{% block og_title %}{{ config.title }} — 全書三十三篇粵語逐句朗讀及白話解讀{% endblock %}">
+  <meta property="og:title" content="{% block og_title %}{{ config.title }} — 全書三十三篇原文及廣東話白話解讀{% endblock %}">
   <meta property="og:description" content="{% block og_description %}{{ config.description }}{% endblock %}">
   <meta property="og:type" content="{% block og_type %}website{% endblock %}">
   <meta property="og:image" content="{{ config.extra.site_url }}/images/og-zhuangzi.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="莊子全書三十三篇・粵語逐句朗讀與廣東話白話解讀 (zhuangzi.whs.hk)">
+  <meta property="og:image:alt" content="莊子全書三十三篇・原文與廣東話白話解讀 (zhuangzi.whs.hk)">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% block tw_title %}{{ config.title }} — 全書三十三篇粵語逐句朗讀{% endblock %}">
+  <meta name="twitter:title" content="{% block tw_title %}{{ config.title }} — 全書三十三篇原文及廣東話白話解讀{% endblock %}">
   <meta name="twitter:description" content="{% block tw_description %}{{ config.description }}{% endblock %}">
   <meta name="twitter:image" content="{{ config.extra.site_url }}/images/og-zhuangzi.png">
   {% if config.extra.site_url and current_path %}
@@ -45,7 +45,7 @@
 
   <div class="colophon-ribbon" role="region" aria-label="快速章節導航">
     <div class="wrap ribbon-flex">
-      <span class="ribbon-tagline">《莊子》全書三十三篇 · 粵語真人級逐句朗讀 · 香港粵拼 · 廣東話白話解讀</span>
+      <span class="ribbon-tagline">《莊子》全書三十三篇 · 原文校勘 · 廣東話白話解讀</span>
       <nav class="ribbon-jumps" aria-label="名篇直達">
         <a href="/neipian/01-xiaoyaoyou/">第一篇・逍遙遊</a>
         <a href="/neipian/02-qiwulun/">第二篇・齊物論</a>
@@ -91,7 +91,7 @@
             <a class="drawer-item drawer-item-highlight" href="/chapter-explorer/">三十三篇檢索及人生處境配對</a>
             <div class="drawer-divider"></div>
             <a class="drawer-item" href="/about/">關於本站及底本</a>
-            <a class="drawer-item" href="/editorial-policy/">文本校勘及粵音原則</a>
+            <a class="drawer-item" href="/editorial-policy/">文本校勘及編譯原則</a>
             <a class="drawer-item" href="/contact/">聯絡及勘誤</a>
           </nav>
         </details>
@@ -106,7 +106,7 @@
   <footer class="codex-footer">
     <div class="wrap">
       <div class="codex-neipian-bar" aria-label="內篇七篇直達連結">
-        <span class="neipian-bar-label">內篇七篇粵語朗讀直達：</span>
+        <span class="neipian-bar-label">內篇七篇直達：</span>
         <div class="neipian-bar-links">
           <a href="/neipian/01-xiaoyaoyou/">一・逍遙遊</a>
           <a href="/neipian/02-qiwulun/">二・齊物論</a>
@@ -128,7 +128,7 @@
             </span>
           </a>
           <p class="footer-blurb">
-            完整收錄《莊子》內篇、外篇、雜篇全書三十三篇（共 1,529 句繁體原文），每句配備真人級香港粵語朗讀音檔、香港語言學學會粵拼（Jyutping）及地道廣東話白話譯解與現代心法導讀。
+            完整收錄《莊子》內篇、外篇、雜篇全書三十三篇（共 1,529 句繁體原文），每句配備地道廣東話白話譯解與現代心法導讀。
           </p>
           <p class="footer-imprint">
             由 <strong>{{ config.extra.author_name }}</strong> 於{{ config.extra.author_location }}編撰校對 · <a href="mailto:{{ config.extra.author_email }}">{{ config.extra.author_email }}</a> · <a href="{{ config.extra.parent_site_url }}" rel="noopener">whs.hk</a> 系列網站
@@ -161,8 +161,8 @@
           <p class="codex-col-head">底本說明與網站政策</p>
           <ul class="codex-link-list">
             <li><a href="/about/">關於本站及底本版本</a></li>
-            <li><a href="/editorial-policy/">文本校勘及粵音審訂原則</a></li>
-            <li><a href="/contact/">聯絡作者及字音勘誤</a></li>
+            <li><a href="/editorial-policy/">文本校勘及編譯原則</a></li>
+            <li><a href="/contact/">聯絡作者及勘誤</a></li>
             <li><a href="/privacy/">私隱及 Cookie 政策</a></li>
             <li><a href="/terms/">使用條款及免責聲明</a></li>
             <li><a href="/atom.xml">Atom 更新訂閱</a></li>
@@ -172,7 +172,7 @@
 
       <div class="codex-legal-bar">
         <span>&copy; 2026 {{ config.extra.author_name }}（莊子粵語讀本 · zhuangzi.whs.hk）。原文底本依郭慶藩《莊子集釋》校勘。</span>
-        <span>香港繁體中文・全廣東話逐句有聲古籍研讀平台。</span>
+        <span>香港繁體中文・全廣東話古籍研讀平台。</span>
       </div>
     </div>
   </footer>
